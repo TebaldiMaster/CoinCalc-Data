@@ -1,0 +1,138 @@
+{
+  "currency": "PYG",
+  "excluded": [
+    {
+      "billing_currency": "PYG",
+      "entry_id": "py.continental.variante_a_identificar.a_confirmar",
+      "issuer_id": "py.continental",
+      "market_iso": "PY",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após encerramento da 05.05: API oficial bancontinental.com.py/api/documentos-tarifario (HTTP 200 JSON) e PDF oficial Tarifario_Diciembre_2026_085b8797d4.pdf (GET HTTP 200) auditados na íntegra sem percentual FX para compras com cartão de crédito.",
+      "source_ids": [
+        "src.56f003ed5917",
+        "src.f335241825bb"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "PYG",
+      "entry_id": "py.familiar.variante_a_identificar.a_confirmar",
+      "issuer_id": "py.familiar",
+      "market_iso": "PY",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Contrato Único 2024 V3 (PDF GET OK) converte operações no exterior em PYG pelo câmbio vendedor no mercado livre fluctuante na data de recepção (processadora Bancard), sem série pública reproduzível.",
+      "source_ids": [
+        "src.03fbd22c50cc",
+        "src.0b7eec2f557d"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "PYG",
+      "entry_id": "py.itau.variante_a_identificar.a_confirmar",
+      "issuer_id": "py.itau",
+      "market_iso": "PY",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato_tc.pdf (Cl. 4.b, GET OK) confirma dupla conversão (bandeira para USD e processadora Bancard para PYG sem intervenção do banco), sem série pública reproduzível da Bancard.",
+      "source_ids": [
+        "src.e49dbc2e64d0"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "PYG",
+      "entry_id": "py.sudameris.variante_a_identificar.a_confirmar",
+      "issuer_id": "py.sudameris",
+      "market_iso": "PY",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Contrato Único (PDF GET OK) determina conversão USD→PYG pelo câmbio utilizado localmente pela Administradora contratada na data do débito, sem série pública reproduzível.",
+      "source_ids": [
+        "src.f73e5e95e15e"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "PYG",
+      "condition_summary": "Operação em moeda estrangeira: a processadora cobra comissão de conversão de 1% sobre o valor da transação, conforme o Contrato Único Bancário de 03/07/2026. A forma de conversão e a cotação da cobrança em PYG seguem o contrato.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "py.gnb",
+      "market_iso": "PY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "py.gnb.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "py.gnb.mastercard.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8b5c5063b67e",
+        "src.c44bb8248dcd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PYG",
+      "condition_summary": "Operação em moeda estrangeira: a processadora cobra comissão de conversão de 1% sobre o valor da transação, conforme o Contrato Único Bancário de 03/07/2026. A forma de conversão e a cotação da cobrança em PYG seguem o contrato.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "py.gnb",
+      "market_iso": "PY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "py.gnb.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "py.gnb.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8b5c5063b67e",
+        "src.c44bb8248dcd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

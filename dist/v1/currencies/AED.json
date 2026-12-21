@@ -1,0 +1,195 @@
+{
+  "currency": "AED",
+  "excluded": [
+    {
+      "billing_currency": "AED",
+      "entry_id": "ae.hsbc.variante_a_identificar.a_confirmar",
+      "issuer_id": "ae.hsbc",
+      "market_iso": "AE",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: CBUAE sem API pública de tarifas (403); os 3 PDFs oficiais do HSBC UAE (KFS, Tariff Schedule e Credit Card Agreement, GET HTTP 200) fixam 2,1% do emissor mas publicam a parcela Visa/Mastercard apenas como teto ('up to 1.21% inclusive of VAT').",
+      "source_ids": [
+        "src.5ae7886afcbc",
+        "src.6f8e7f785860",
+        "src.c795a9e7c167"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "AED",
+      "condition_summary": "Margem do ADCB de 0% para compra em moeda estrangeira. Calcular separadamente o câmbio e eventual processamento da rede.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ae.adcb",
+      "market_iso": "AE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ae.adcb.traveller_world_elite",
+      "product_name": "Traveller World Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ae.adcb.mastercard.traveller_world_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.5177184b73e5",
+        "src.57d0b99f0028"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AED",
+      "condition_summary": "Em compras internacionais fora dos EAU, 1,99% mais a tarifa da rede (aproximadamente 1,15%). Usar câmbio do banco no lançamento. A parcela da rede é estimada até confirmação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ae.emirates_nbd",
+      "market_iso": "AE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ae.emirates_nbd.flexi",
+      "product_name": "Flexi",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ae.emirates_nbd.visa.flexi.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.813f2cb4a509"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AED",
+      "condition_summary": "Compra internacional: comissão internacional do FAB de 0% para esta edição Travel. A cotação da bandeira e custos de conversão feitos pelo estabelecimento são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ae.fab",
+      "market_iso": "AE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ae.fab.fab_travel",
+      "product_name": "FAB Travel",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ae.fab.mastercard.fab_travel.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1e533bab6c9f",
+        "src.30b8982b40c6"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AED",
+      "condition_summary": "Compra internacional em moeda diferente de AED: adicional de 2,89% do Mashreq, sem IVA sobre essa parcela, mais a cobrança de processamento Visa aplicável. O quadro trata separadamente a transação internacional em AED.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.89",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ae.mashreq",
+      "market_iso": "AE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ae.mashreq.io",
+      "product_name": "IO",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ae.mashreq.visa.io.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0bf09d60b2d8",
+        "src.b225b419a722"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ae.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AED",
+      "condition_summary": "Compra em moeda diferente de AED: 0% de tarifa do RAKBANK e 1,15% de processamento Mastercard. Aplicar o câmbio da operação; compras transfronteiriças em AED e DCC seguem condições próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ae.rakbank",
+      "market_iso": "AE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ae.rakbank.elevate",
+      "product_name": "Elevate",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ae.rakbank.mastercard.elevate.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.f3b6aa02c2f4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

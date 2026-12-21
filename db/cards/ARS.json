@@ -1,0 +1,342 @@
+{
+  "currency": "ARS",
+  "excluded": [
+    {
+      "billing_currency": "ARS",
+      "entry_id": "ar.bbva.variante_a_identificar.a_confirmar",
+      "issuer_id": "ar.bbva",
+      "market_iso": "AR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: regra oficial do BCRA limita a conversão em ARS ao câmbio vendedor próprio do banco no pagamento ('como máximo'), sem API/tabela pública reproduzível do cartão BBVA Argentina.",
+      "source_ids": [
+        "src.aa4b1c54d959"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "ARS",
+      "entry_id": "ar.galicia.variante_a_identificar.a_confirmar",
+      "issuer_id": "ar.galicia",
+      "market_iso": "AR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato oficial F5637-1 (baixado via GET) fixa conversão em ARS pelo 'tipo de cambio vendedor Banco Galicia' no pagamento/vencimento, sem série pública reproduzível de câmbio de cartão.",
+      "source_ids": [
+        "src.26d5a70b57a2",
+        "src.aa4b1c54d959"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "ARS",
+      "entry_id": "ar.mercado_pago.credito.mastercard",
+      "issuer_id": "ar.mercado_pago",
+      "market_iso": "AR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Crédito",
+      "reason_summary": "Indisponível após revisão com GET: páginas de termos e câmbio de mercadopago.com.ar retornam HTTP 403 e não há confirmação contratual pública de vinculação exclusiva à tabela BNA ou série aberta reproduzível.",
+      "source_ids": [
+        "src.11ddfe6ae45b",
+        "src.aa4b1c54d959"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "ARS",
+      "entry_id": "ar.santander.variante_a_identificar.a_confirmar",
+      "issuer_id": "ar.santander",
+      "market_iso": "AR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: central oficial ayuda.santander.com.ar (GET OK) confirma pesificação pela cotação interna do Santander no dia do pagamento/vencimento, sem série pública reproduzível de cartão.",
+      "source_ids": [
+        "src.35d60a2d61cd",
+        "src.aa4b1c54d959"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Para compra faturada diretamente em USD e quitada em ARS, usar a cotação vendedora USD/ARS do Banco Nación aplicável ao pagamento. O contrato não prevê outra comissão do emissor nessa etapa. Para compras abrangidas, calcular separadamente a percepção de 30% conforme a RG 5617/2024 (base e data próprias). A conversão inicial de outras moedas para USD e tributos específicos de determinados serviços ficam fora desta regra.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.banco_nacion",
+      "market_iso": "AR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.banco_nacion.platinum_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Platinum (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.banco_nacion.mastercard.platinum_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8e7148792d21",
+        "src.9f7d26b36dc2",
+        "src.aa4b1c54d959",
+        "src.b1e3fe864c5a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Para compra faturada diretamente em USD e quitada em ARS, usar a cotação vendedora USD/ARS do Banco Nación aplicável ao pagamento. O contrato não prevê outra comissão do emissor nessa etapa. Para compras abrangidas, calcular separadamente a percepção de 30% conforme a RG 5617/2024 (base e data próprias). A conversão inicial de outras moedas para USD e tributos específicos de determinados serviços ficam fora desta regra.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.banco_nacion",
+      "market_iso": "AR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.banco_nacion.platinum_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Platinum (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.banco_nacion.visa.platinum_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8e7148792d21",
+        "src.9f7d26b36dc2",
+        "src.aa4b1c54d959",
+        "src.b1e3fe864c5a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Compra à vista faturada diretamente em USD e quitação manual integral em ARS até o vencimento. O Banco Provincia aplica o câmbio vendedor USD/ARS do dia do pagamento no fluxo manual em pesos. Separar a percepção de 30% prevista na RG 5617/2024 quando aplicável, conforme a base e a data fiscais. Outras moedas de compra e o débito automático exigem as regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.banco_provincia",
+      "market_iso": "AR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.banco_provincia.platinum_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Platinum (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.banco_provincia.mastercard.platinum_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6f5605d9057b",
+        "src.8e7148792d21",
+        "src.98d342ef9be9",
+        "src.aa4b1c54d959",
+        "src.abfd1f921c8d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Compra à vista faturada diretamente em USD e quitação manual integral em ARS até o vencimento. O Banco Provincia aplica o câmbio vendedor USD/ARS do dia do pagamento no fluxo manual em pesos. Separar a percepção de 30% prevista na RG 5617/2024 quando aplicável, conforme a base e a data fiscais. Outras moedas de compra e o débito automático exigem as regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.banco_provincia",
+      "market_iso": "AR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.banco_provincia.platinum_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Platinum (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.banco_provincia.visa.platinum_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6f5605d9057b",
+        "src.8e7148792d21",
+        "src.98d342ef9be9",
+        "src.aa4b1c54d959",
+        "src.abfd1f921c8d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Compra à vista faturada diretamente em USD e quitação manual integral em ARS até o vencimento. O contrato aplica taxa vendedora Banco Macro. A instrução operacional Selecta para esse fluxo indica a taxa do dia útil anterior ao pagamento, após quitar o saldo em pesos. Separar a percepção de 30% prevista na RG 5617/2024 nas compras elegíveis. Outros fluxos de quitação e conversão de moedas diferentes de USD ficam fora deste perfil.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.macro",
+      "market_iso": "AR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.macro.selecta_icon_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Selecta Icon (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.macro.amex.selecta_icon_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cded102bb50",
+        "src.8e7148792d21",
+        "src.aa4b1c54d959",
+        "src.ef39047974f3",
+        "src.fc45a5ec4f04"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Compra à vista faturada diretamente em USD e quitação manual integral em ARS até o vencimento. O contrato aplica taxa vendedora Banco Macro. A instrução operacional Selecta para esse fluxo indica a taxa do dia útil anterior ao pagamento, após quitar o saldo em pesos. Separar a percepção de 30% prevista na RG 5617/2024 nas compras elegíveis. Outros fluxos de quitação e conversão de moedas diferentes de USD ficam fora deste perfil.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.macro",
+      "market_iso": "AR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.macro.selecta_black_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Selecta Black (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.macro.mastercard.selecta_black_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cded102bb50",
+        "src.8e7148792d21",
+        "src.aa4b1c54d959",
+        "src.ef39047974f3",
+        "src.fc45a5ec4f04"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ARS",
+      "condition_summary": "Compra à vista faturada diretamente em USD e quitação manual integral em ARS até o vencimento. O contrato aplica taxa vendedora Banco Macro. A instrução operacional Selecta para esse fluxo indica a taxa do dia útil anterior ao pagamento, após quitar o saldo em pesos. Separar a percepção de 30% prevista na RG 5617/2024 nas compras elegíveis. Outros fluxos de quitação e conversão de moedas diferentes de USD ficam fora deste perfil.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "30.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ar.macro",
+      "market_iso": "AR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ar.macro.selecta_signature_compra_em_usd_e_quitacao_em_ars",
+      "product_name": "Selecta Signature (compra em USD e quitação em ARS)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ar.macro.visa.selecta_signature_compra_em_usd_e_quitacao_em_ars.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cded102bb50",
+        "src.8e7148792d21",
+        "src.aa4b1c54d959",
+        "src.ef39047974f3",
+        "src.fc45a5ec4f04"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "ar.rg_arca.fx_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

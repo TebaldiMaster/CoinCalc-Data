@@ -1,0 +1,440 @@
+[
+  {
+    "billing_currency": "AED",
+    "default_tax_rule_ids": [],
+    "market_iso": "AE",
+    "name_pt_br": "Emirados Árabes Unidos",
+    "timezone": "Asia/Dubai"
+  },
+  {
+    "billing_currency": "ARS",
+    "default_tax_rule_ids": [
+      "ar.rg_arca.fx_intl"
+    ],
+    "market_iso": "AR",
+    "name_pt_br": "Argentina",
+    "timezone": "America/Argentina/Buenos_Aires"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "AT",
+    "name_pt_br": "Áustria",
+    "timezone": "Europe/Vienna"
+  },
+  {
+    "billing_currency": "AUD",
+    "default_tax_rule_ids": [],
+    "market_iso": "AU",
+    "name_pt_br": "Austrália",
+    "timezone": "Australia/Sydney"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "BE",
+    "name_pt_br": "Bélgica",
+    "timezone": "Europe/Brussels"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "BG",
+    "name_pt_br": "Bulgária",
+    "timezone": "Europe/Sofia"
+  },
+  {
+    "billing_currency": "BRL",
+    "default_tax_rule_ids": [
+      "br.iof.credit_intl"
+    ],
+    "market_iso": "BR",
+    "name_pt_br": "Brasil",
+    "timezone": "America/Sao_Paulo"
+  },
+  {
+    "billing_currency": "CAD",
+    "default_tax_rule_ids": [],
+    "market_iso": "CA",
+    "name_pt_br": "Canadá",
+    "timezone": "America/Toronto"
+  },
+  {
+    "billing_currency": "CHF",
+    "default_tax_rule_ids": [],
+    "market_iso": "CH",
+    "name_pt_br": "Suíça",
+    "timezone": "Europe/Zurich"
+  },
+  {
+    "billing_currency": "CLP",
+    "default_tax_rule_ids": [],
+    "market_iso": "CL",
+    "name_pt_br": "Chile",
+    "timezone": "America/Santiago"
+  },
+  {
+    "billing_currency": "CNY",
+    "default_tax_rule_ids": [],
+    "market_iso": "CN",
+    "name_pt_br": "China",
+    "timezone": "Asia/Shanghai"
+  },
+  {
+    "billing_currency": "COP",
+    "default_tax_rule_ids": [],
+    "market_iso": "CO",
+    "name_pt_br": "Colômbia",
+    "timezone": "America/Bogota"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "CY",
+    "name_pt_br": "Chipre",
+    "timezone": "Asia/Nicosia"
+  },
+  {
+    "billing_currency": "CZK",
+    "default_tax_rule_ids": [],
+    "market_iso": "CZ",
+    "name_pt_br": "Tchéquia",
+    "timezone": "Europe/Prague"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "DE",
+    "name_pt_br": "Alemanha",
+    "timezone": "Europe/Berlin"
+  },
+  {
+    "billing_currency": "DKK",
+    "default_tax_rule_ids": [],
+    "market_iso": "DK",
+    "name_pt_br": "Dinamarca",
+    "timezone": "Europe/Copenhagen"
+  },
+  {
+    "billing_currency": "USD",
+    "default_tax_rule_ids": [],
+    "market_iso": "EC",
+    "name_pt_br": "Equador",
+    "timezone": "America/Guayaquil"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "EE",
+    "name_pt_br": "Estônia",
+    "timezone": "Europe/Tallinn"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "ES",
+    "name_pt_br": "Espanha",
+    "timezone": "Europe/Madrid"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "FI",
+    "name_pt_br": "Finlândia",
+    "timezone": "Europe/Helsinki"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "FR",
+    "name_pt_br": "França",
+    "timezone": "Europe/Paris"
+  },
+  {
+    "billing_currency": "GBP",
+    "default_tax_rule_ids": [],
+    "market_iso": "GB",
+    "name_pt_br": "Reino Unido",
+    "timezone": "Europe/London"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "GR",
+    "name_pt_br": "Grécia",
+    "timezone": "Europe/Athens"
+  },
+  {
+    "billing_currency": "HKD",
+    "default_tax_rule_ids": [],
+    "market_iso": "HK",
+    "name_pt_br": "Hong Kong, RAE da China",
+    "timezone": "Asia/Hong_Kong"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "HR",
+    "name_pt_br": "Croácia",
+    "timezone": "Europe/Zagreb"
+  },
+  {
+    "billing_currency": "HUF",
+    "default_tax_rule_ids": [],
+    "market_iso": "HU",
+    "name_pt_br": "Hungria",
+    "timezone": "Europe/Budapest"
+  },
+  {
+    "billing_currency": "IDR",
+    "default_tax_rule_ids": [],
+    "market_iso": "ID",
+    "name_pt_br": "Indonésia",
+    "timezone": "Asia/Jakarta"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "IE",
+    "name_pt_br": "Irlanda",
+    "timezone": "Europe/Dublin"
+  },
+  {
+    "billing_currency": "ILS",
+    "default_tax_rule_ids": [],
+    "market_iso": "IL",
+    "name_pt_br": "Israel",
+    "timezone": "Asia/Jerusalem"
+  },
+  {
+    "billing_currency": "INR",
+    "default_tax_rule_ids": [],
+    "market_iso": "IN",
+    "name_pt_br": "Índia",
+    "timezone": "Asia/Kolkata"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "IT",
+    "name_pt_br": "Itália",
+    "timezone": "Europe/Rome"
+  },
+  {
+    "billing_currency": "JPY",
+    "default_tax_rule_ids": [],
+    "market_iso": "JP",
+    "name_pt_br": "Japão",
+    "timezone": "Asia/Tokyo"
+  },
+  {
+    "billing_currency": "KRW",
+    "default_tax_rule_ids": [],
+    "market_iso": "KR",
+    "name_pt_br": "Coreia do Sul",
+    "timezone": "Asia/Seoul"
+  },
+  {
+    "billing_currency": "CHF",
+    "default_tax_rule_ids": [],
+    "market_iso": "LI",
+    "name_pt_br": "Liechtenstein",
+    "timezone": "Europe/Vaduz"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "LT",
+    "name_pt_br": "Lituânia",
+    "timezone": "Europe/Vilnius"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "LU",
+    "name_pt_br": "Luxemburgo",
+    "timezone": "Europe/Luxembourg"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "LV",
+    "name_pt_br": "Letônia",
+    "timezone": "Europe/Riga"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "MT",
+    "name_pt_br": "Malta",
+    "timezone": "Europe/Malta"
+  },
+  {
+    "billing_currency": "MXN",
+    "default_tax_rule_ids": [],
+    "market_iso": "MX",
+    "name_pt_br": "México",
+    "timezone": "America/Mexico_City"
+  },
+  {
+    "billing_currency": "MYR",
+    "default_tax_rule_ids": [],
+    "market_iso": "MY",
+    "name_pt_br": "Malásia",
+    "timezone": "Asia/Kuala_Lumpur"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "NL",
+    "name_pt_br": "Países Baixos",
+    "timezone": "Europe/Amsterdam"
+  },
+  {
+    "billing_currency": "NOK",
+    "default_tax_rule_ids": [],
+    "market_iso": "NO",
+    "name_pt_br": "Noruega",
+    "timezone": "Europe/Oslo"
+  },
+  {
+    "billing_currency": "NZD",
+    "default_tax_rule_ids": [],
+    "market_iso": "NZ",
+    "name_pt_br": "Nova Zelândia",
+    "timezone": "Pacific/Auckland"
+  },
+  {
+    "billing_currency": "USD",
+    "default_tax_rule_ids": [],
+    "market_iso": "PA",
+    "name_pt_br": "Panamá",
+    "timezone": "America/Panama"
+  },
+  {
+    "billing_currency": "PEN",
+    "default_tax_rule_ids": [],
+    "market_iso": "PE",
+    "name_pt_br": "Peru",
+    "timezone": "America/Lima"
+  },
+  {
+    "billing_currency": "PHP",
+    "default_tax_rule_ids": [],
+    "market_iso": "PH",
+    "name_pt_br": "Filipinas",
+    "timezone": "Asia/Manila"
+  },
+  {
+    "billing_currency": "PLN",
+    "default_tax_rule_ids": [],
+    "market_iso": "PL",
+    "name_pt_br": "Polônia",
+    "timezone": "Europe/Warsaw"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "PT",
+    "name_pt_br": "Portugal",
+    "timezone": "Europe/Lisbon"
+  },
+  {
+    "billing_currency": "PYG",
+    "default_tax_rule_ids": [],
+    "market_iso": "PY",
+    "name_pt_br": "Paraguai",
+    "timezone": "America/Asuncion"
+  },
+  {
+    "billing_currency": "RUB",
+    "default_tax_rule_ids": [],
+    "market_iso": "RU",
+    "name_pt_br": "Rússia",
+    "timezone": "Europe/Moscow"
+  },
+  {
+    "billing_currency": "SAR",
+    "default_tax_rule_ids": [],
+    "market_iso": "SA",
+    "name_pt_br": "Arábia Saudita",
+    "timezone": "Asia/Riyadh"
+  },
+  {
+    "billing_currency": "SEK",
+    "default_tax_rule_ids": [],
+    "market_iso": "SE",
+    "name_pt_br": "Suécia",
+    "timezone": "Europe/Stockholm"
+  },
+  {
+    "billing_currency": "SGD",
+    "default_tax_rule_ids": [],
+    "market_iso": "SG",
+    "name_pt_br": "Singapura",
+    "timezone": "Asia/Singapore"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "SI",
+    "name_pt_br": "Eslovênia",
+    "timezone": "Europe/Ljubljana"
+  },
+  {
+    "billing_currency": "EUR",
+    "default_tax_rule_ids": [],
+    "market_iso": "SK",
+    "name_pt_br": "Eslováquia",
+    "timezone": "Europe/Bratislava"
+  },
+  {
+    "billing_currency": "USD",
+    "default_tax_rule_ids": [],
+    "market_iso": "SV",
+    "name_pt_br": "El Salvador",
+    "timezone": "America/El_Salvador"
+  },
+  {
+    "billing_currency": "THB",
+    "default_tax_rule_ids": [],
+    "market_iso": "TH",
+    "name_pt_br": "Tailândia",
+    "timezone": "Asia/Bangkok"
+  },
+  {
+    "billing_currency": "TRY",
+    "default_tax_rule_ids": [],
+    "market_iso": "TR",
+    "name_pt_br": "Turquia",
+    "timezone": "Europe/Istanbul"
+  },
+  {
+    "billing_currency": "TWD",
+    "default_tax_rule_ids": [],
+    "market_iso": "TW",
+    "name_pt_br": "Taiwan",
+    "timezone": "Asia/Taipei"
+  },
+  {
+    "billing_currency": "USD",
+    "default_tax_rule_ids": [],
+    "market_iso": "US",
+    "name_pt_br": "Estados Unidos",
+    "timezone": "America/New_York"
+  },
+  {
+    "billing_currency": "UYU",
+    "default_tax_rule_ids": [],
+    "market_iso": "UY",
+    "name_pt_br": "Uruguai",
+    "timezone": "America/Montevideo"
+  },
+  {
+    "billing_currency": "ZAR",
+    "default_tax_rule_ids": [],
+    "market_iso": "ZA",
+    "name_pt_br": "África do Sul",
+    "timezone": "Africa/Johannesburg"
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "currency": "RUB",
+  "excluded": [
+    {
+      "billing_currency": "RUB",
+      "entry_id": "ru.alfa_bank.variante_a_identificar.a_confirmar",
+      "issuer_id": "ru.alfa_bank",
+      "market_iso": "RU",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Sancionado por sanções internacionais: o Alfa-Bank suspendeu a emissão de UnionPay e concentra operações em Mir, fora das 8 bandeiras elegíveis do CoinCalc.",
+      "source_ids": [
+        "src.1d844a94dd72",
+        "src.4b2b21ce58f8"
+      ],
+      "status": "sanctioned",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "RUB",
+      "entry_id": "ru.sber.variante_a_identificar.a_confirmar",
+      "issuer_id": "ru.sber",
+      "market_iso": "RU",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Sancionado por sanções internacionais: banco estatal russo sujeito a sanções internacionais, com operação restrita à rede Mir fora das 8 bandeiras elegíveis.",
+      "source_ids": [
+        "src.1a7bf47fd342"
+      ],
+      "status": "sanctioned",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "RUB",
+      "entry_id": "ru.sovcombank.variante_a_identificar.a_confirmar",
+      "issuer_id": "ru.sovcombank",
+      "market_iso": "RU",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Sancionado por sanções internacionais: o Sovcombank concentra emissões na rede Mir, fora das 8 bandeiras elegíveis do CoinCalc.",
+      "source_ids": [
+        "src.74fb1f9c5071",
+        "src.7cfb7ac0cf5c",
+        "src.7f53115cbf37",
+        "src.8ca1beb5b441",
+        "src.acc753fb7405",
+        "src.cddac5c7da40",
+        "src.edb005ab6b81"
+      ],
+      "status": "sanctioned",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "RUB",
+      "entry_id": "ru.t_bank_tinkoff.variante_a_identificar.a_confirmar",
+      "issuer_id": "ru.t_bank_tinkoff",
+      "market_iso": "RU",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Sancionado por sanções internacionais: o T-Bank (Tinkoff) suspendeu a emissão de UnionPay e concentra cartões na rede Mir, fora das 8 bandeiras elegíveis.",
+      "source_ids": [
+        "src.4ef444353676",
+        "src.58a758c57a62",
+        "src.a6e858fed782"
+      ],
+      "status": "sanctioned",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "RUB",
+      "entry_id": "ru.vtb.karta_vozmozhnostey.mir",
+      "issuer_id": "ru.vtb",
+      "market_iso": "RU",
+      "network_id": null,
+      "network_label": "Mir",
+      "product_name": "Karta Vozmozhnostey",
+      "reason_summary": "Sancionado por sanções internacionais: banco estatal russo sob sanções; cartão Karta Vozmozhnostey emitido na rede Mir, fora das 8 bandeiras elegíveis do CoinCalc.",
+      "source_ids": [
+        "src.1385091f301e",
+        "src.141e2fad19ee",
+        "src.72f440c7dd97",
+        "src.e05cb0d7d792"
+      ],
+      "status": "sanctioned",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [],
+  "schema_version": 1
+}

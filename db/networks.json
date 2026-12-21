@@ -1,0 +1,66 @@
+[
+  {
+    "alliance": null,
+    "default_selected": false,
+    "display_name": "Visa",
+    "network_id": "visa",
+    "rate_feed_status": "public_calculator",
+    "scope": "global"
+  },
+  {
+    "alliance": null,
+    "default_selected": true,
+    "display_name": "Mastercard",
+    "network_id": "mastercard",
+    "rate_feed_status": "public_calculator",
+    "scope": "global"
+  },
+  {
+    "alliance": null,
+    "default_selected": false,
+    "display_name": "American Express",
+    "network_id": "amex",
+    "rate_feed_status": "reference_fallback",
+    "scope": "global"
+  },
+  {
+    "alliance": null,
+    "default_selected": false,
+    "display_name": "JCB",
+    "network_id": "jcb",
+    "rate_feed_status": "reference_fallback",
+    "scope": "global"
+  },
+  {
+    "alliance": null,
+    "default_selected": false,
+    "display_name": "UnionPay",
+    "network_id": "unionpay",
+    "rate_feed_status": "public_calculator",
+    "scope": "global"
+  },
+  {
+    "alliance": "discover_diners",
+    "default_selected": false,
+    "display_name": "Discover",
+    "network_id": "discover",
+    "rate_feed_status": "reference_fallback",
+    "scope": "global"
+  },
+  {
+    "alliance": "discover_diners",
+    "default_selected": false,
+    "display_name": "Diners Club",
+    "network_id": "diners",
+    "rate_feed_status": "reference_fallback",
+    "scope": "global"
+  },
+  {
+    "alliance": "discover_diners",
+    "default_selected": false,
+    "display_name": "Elo",
+    "network_id": "elo",
+    "rate_feed_status": "reference_fallback",
+    "scope": "international_only"
+  }
+]

@@ -1,0 +1,193 @@
+{
+  "currency": "GBP",
+  "excluded": [
+    {
+      "billing_currency": "GBP",
+      "entry_id": "gb.capital_one.variante_a_identificar.a_confirmar",
+      "issuer_id": "gb.capital_one",
+      "market_iso": "GB",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: ausente do UK Open Banking Open Data participant_store.json (HTTP 200); developer.capitalone.co.uk é mTLS-only; página oficial support/foreign-fees (HTTP 200) cita 2,75% apenas como exemplo e remete ao Credit Card Agreement individual.",
+      "source_ids": [
+        "src.0dd81b111906",
+        "src.4b24033de47c",
+        "src.adf1f71edd95"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "Compras no exterior sem adicional sobre o câmbio Visa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.barclaycard",
+      "market_iso": "GB",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.barclaycard.rewards",
+      "product_name": "Rewards",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.barclaycard.visa.rewards.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.d4f2ed416884"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "2,99% sobre compras em moeda diferente de GBP.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.99",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.hsbc",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.hsbc.premier_world_elite",
+      "product_name": "Premier World Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.hsbc.mastercard.premier_world_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7babbc8a2bd4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "Compra em moeda estrangeira com fatura em GBP e sem DCC. 0% de comissão internacional do Lloyds. A publicidade do emissor da edição Ultra identifica a bandeira Visa. Para estimar, use o câmbio Visa para GBP com comissão de 0%.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.lloyds",
+      "market_iso": "GB",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.lloyds.ultra",
+      "product_name": "Ultra",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.lloyds.visa.ultra.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c43fb66225a1",
+        "src.d7e1a6b44264",
+        "src.f2ab15aed81b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "Compra em moeda diferente de GBP: 0% de comissão de transação estrangeira do NatWest. Aplica-se a cotação Visa e as condições específicas da compra. Tarifas de saque e DCC são separadas.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.natwest",
+      "market_iso": "GB",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.natwest.travel_reward",
+      "product_name": "Travel Reward",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.natwest.visa.travel_reward.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.a5d5e22e7ace",
+        "src.f0a9afbe506d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "Dorothy Perkins, nas emissões com uso internacional habilitado. Câmbio Mastercard mais 2,75% em compras em moeda diferente de GBP.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.newday",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.newday.dorothy_perkins",
+      "product_name": "Dorothy Perkins",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.newday.mastercard.dorothy_perkins.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.580993840bca"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

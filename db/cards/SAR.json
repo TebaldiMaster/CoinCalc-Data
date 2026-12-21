@@ -1,0 +1,851 @@
+{
+  "currency": "SAR",
+  "excluded": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Tarifa adicional de 2% sobre a compra internacional para o Platinum. Separar tributos sobre serviços e verificar o câmbio efetivo.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.al_rajhi",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.al_rajhi.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.al_rajhi.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.52c0efac418b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Compra internacional: comissão do anb de 2,75% sobre o valor da transação, com IVA incidente sobre a comissão conforme tabela contratual. A conversão ao valor da fatura em SAR segue a taxa da bandeira e a rota vigente para a operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.arab_national_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.arab_national_bank.world",
+      "product_name": "World",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.arab_national_bank.mastercard.world.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2318d2ff56f0",
+        "src.ce68478936f2",
+        "src.fee9c7faa741"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Compra internacional: comissão do anb de 2,75% sobre o valor da transação, com IVA incidente sobre a comissão conforme tabela contratual. A conversão ao valor da fatura em SAR segue a taxa da bandeira e a rota vigente para a operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.arab_national_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.arab_national_bank.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.arab_national_bank.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2318d2ff56f0",
+        "src.ce68478936f2",
+        "src.fee9c7faa741"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Compra internacional: comissão do anb de 2,75% sobre o valor da transação, com IVA incidente sobre a comissão conforme tabela contratual. A conversão ao valor da fatura em SAR segue a taxa da bandeira e a rota vigente para a operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.arab_national_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.arab_national_bank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.arab_national_bank.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2318d2ff56f0",
+        "src.ce68478936f2",
+        "src.fee9c7faa741"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Compra internacional: comissão do anb de 2,75% sobre o valor da transação, com IVA incidente sobre a comissão conforme tabela contratual. A conversão ao valor da fatura em SAR segue a taxa da bandeira e a rota vigente para a operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.arab_national_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.arab_national_bank.signature",
+      "product_name": "Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.arab_national_bank.visa.signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2318d2ff56f0",
+        "src.ce68478936f2",
+        "src.fee9c7faa741"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.al_hilal_platinum",
+      "product_name": "Al-Hilal Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.mastercard.al_hilal_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.al_hilal_world_elite",
+      "product_name": "Al-Hilal World Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.mastercard.al_hilal_world_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.world",
+      "product_name": "World",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.mastercard.world.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "1,90% de adicional para compras internacionais nas tabelas de contratos anteriores e novos a partir de 06/11/2026. Usar a conversão efetiva para SAR e separar eventual conversão pelo lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.90",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.world_elite",
+      "product_name": "World Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.mastercard.world_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.alfursan_infinite",
+      "product_name": "Alfursan Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.visa.alfursan_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.alfursan_signature",
+      "product_name": "Alfursan Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.visa.alfursan_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.signature",
+      "product_name": "Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.visa.signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "2% de adicional em compras em comerciantes internacionais conforme tabela de contratos novos a partir de 06/11/2026 e colunas equivalentes dos contratos anteriores. Usar conversão a SAR aplicável e separar eventual conversão do lojista.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.riyad_bank",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.riyad_bank.signature_cashback",
+      "product_name": "Signature Cashback",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.riyad_bank.visa.signature_cashback.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28d3501bb9bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.titanium",
+      "product_name": "Titanium",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.mastercard.titanium.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.advance",
+      "product_name": "Advance",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.visa.advance.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.cashback_platinum",
+      "product_name": "Cashback Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.visa.cashback_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.classic",
+      "product_name": "Classic",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.visa.classic.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Adicional de 2% em compra internacional nas variantes listadas, segundo o aviso que substitui 2,75% após 18/07/2025. Aplicar conversão efetiva para SAR e apurar o IVA sobre a tarifa conforme as condições aplicáveis.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.sab",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.sab.signature",
+      "product_name": "Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.sab.visa.signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c51cec4d95dc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "sa.vat.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Tarifa internacional de 2% além do câmbio da rede para SAR. Aplicar às emissões Platinum do contrato AlAhli e confirmar tratamento tributário da operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.snb",
+      "market_iso": "SA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.snb.alahli_platinum",
+      "product_name": "AlAhli Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.snb.mastercard.alahli_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.617e5f8afc62",
+        "src.f7d354b63eea"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SAR",
+      "condition_summary": "Tarifa internacional de 2% além do câmbio da rede para SAR. Aplicar às emissões Platinum do contrato AlAhli e confirmar tratamento tributário da operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "sa.snb",
+      "market_iso": "SA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "sa.snb.alahli_platinum",
+      "product_name": "AlAhli Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "sa.snb.visa.alahli_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.617e5f8afc62",
+        "src.f7d354b63eea"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

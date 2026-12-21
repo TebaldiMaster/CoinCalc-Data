@@ -1,0 +1,399 @@
+{
+  "currency": "CHF",
+  "excluded": [
+    {
+      "billing_currency": "CHF",
+      "entry_id": "ch.cornercard.variante_a_identificar.a_confirmar",
+      "issuer_id": "ch.cornercard",
+      "market_iso": "CH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: PDFs oficiais 11.2026 (terms_tab_gen_en.pdf e terms_credit_pers_en.pdf, GET OK) informam apenas teto ('max. 1,2%') sobre taxa de câmbio proprietária do Cornèr Bank, sem série pública aberta.",
+      "source_ids": [
+        "src.6c7ea809a7f3",
+        "src.c824a7874d72"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "CHF",
+      "entry_id": "li.llb_corner_europe.variante_a_identificar.a_confirmar",
+      "issuer_id": "li.llb_corner_europe",
+      "market_iso": "LI",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após encerramento da 05.05: AGB_Liechtenstein_Personal_EN.pdf (Cl. 6.3, GET HTTP 200) remete a tarifa FX à página 2 do formulário de solicitação do cartão (não público) e Fee_Tables_EN.pdf (05/2026) não publica FX%.",
+      "source_ids": [
+        "src.0980add43685",
+        "src.09fbb1992f93",
+        "src.26c931ff5f8b"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "CHF",
+      "entry_id": "li.vp_bank.variante_a_identificar.a_confirmar",
+      "issuer_id": "li.vp_bank",
+      "market_iso": "LI",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: developer.vpbank.com é PSD2 mTLS-only e FMA-LI 403; brochura oficial Broschueren_50_Konto_und_Zahlungsverkehr_de.pdf (GET HTTP 200) delega tarifas de cartões de crédito às AGB do emissor terceiro e ao atendimento individual.",
+      "source_ids": [
+        "src.130ef47f8c32",
+        "src.1543c3fe5106",
+        "src.da95cb25ea15"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "1,5% sobre a compra convertida para CHF. O tarifário também prevê 1,5% para pagamentos em CHF no exterior; distinguir as duas operações.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.cembra",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.cembra.tcs_member",
+      "product_name": "TCS Member",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.cembra.mastercard.tcs_member.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.830c1ff2379a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "1,5% sobre a compra convertida para CHF. O tarifário também prevê 1,5% para pagamentos em CHF no exterior; distinguir as duas operações.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.cembra",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.cembra.tcs_travel_gold",
+      "product_name": "TCS Travel Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.cembra.mastercard.tcs_travel_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.830c1ff2379a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "World Standard e World Gold em CHF: 2,5%. World Platinum em CHF: 2%. Abrange conversão e transações transfronteiriças conforme tabela Swisscard.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.swisscard",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.swisscard.world_gold",
+      "product_name": "World Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.swisscard.mastercard.world_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.439fba63fc53",
+        "src.87e47b96f108"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "World Standard e World Gold em CHF: 2,5%. World Platinum em CHF: 2%. Abrange conversão e transações transfronteiriças conforme tabela Swisscard.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.swisscard",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.swisscard.world_platinum",
+      "product_name": "World Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.swisscard.mastercard.world_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.439fba63fc53",
+        "src.87e47b96f108"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "World Standard e World Gold em CHF: 2,5%. World Platinum em CHF: 2%. Abrange conversão e transações transfronteiriças conforme tabela Swisscard.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.swisscard",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.swisscard.world_standard",
+      "product_name": "World Standard",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.swisscard.mastercard.world_standard.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.439fba63fc53",
+        "src.87e47b96f108"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "Compra em moeda estrangeira convertida pela Mastercard com acréscimo de 0,50%. Sem tarifa adicional de processamento para compra no exterior em CHF.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ch.ubs",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.ubs.key4_credito",
+      "product_name": "key4 crédito",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.ubs.mastercard.key4_credito.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28c81b0e7b72",
+        "src.47c5cb09b168",
+        "src.d857ff440611"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "Compras em moeda estrangeira com fatura em CHF. Câmbio da bandeira acrescido de 1,75% de encargo de processamento. Compras internacionais em CHF têm encargo de processamento de 1,75%, sem conversão pela UBS.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ch.ubs",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.ubs.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.ubs.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28c81b0e7b72",
+        "src.47c5cb09b168",
+        "src.d857ff440611"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "Compras em moeda estrangeira com fatura em CHF. Câmbio da bandeira acrescido de 1,75% de encargo de processamento. Compras internacionais em CHF têm encargo de processamento de 1,75%, sem conversão pela UBS.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "ch.ubs",
+      "market_iso": "CH",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.ubs.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.ubs.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28c81b0e7b72",
+        "src.47c5cb09b168",
+        "src.d857ff440611"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "1,75% sobre transações em moeda estrangeira para o Gold em CHF. Cobrança prevista também em CHF no exterior.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.viseca",
+      "market_iso": "CH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.viseca.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.viseca.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6a8b99b321c1",
+        "src.feb200f4adb9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "CHF",
+      "condition_summary": "1,75% sobre transações em moeda estrangeira para o Gold em CHF. Cobrança prevista também em CHF no exterior.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ch.viseca",
+      "market_iso": "CH",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "ch.viseca.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ch.viseca.visa.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6a8b99b321c1",
+        "src.feb200f4adb9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

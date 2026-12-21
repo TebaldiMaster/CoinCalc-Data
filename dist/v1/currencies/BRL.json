@@ -1,0 +1,3551 @@
+{
+  "currency": "BRL",
+  "excluded": [
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.banco_do_brasil.altus.visa",
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "network_label": "Visa",
+      "product_name": "Altus",
+      "reason_summary": "Indisponível após encerramento da 05.05: Open Finance BB (HTTP 200) confirma CARTAO ALTUS VISA sem vigência pública de IOF zero e bb.com.br/site/private/cartoes/altus/ segue em Cloudflare 403.",
+      "source_ids": [
+        "src.9220f36f8ed7",
+        "src.97651dc6985a",
+        "src.9b44e4ab0298"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.banco_do_brasil.altus_liv.visa",
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "network_label": "Visa",
+      "product_name": "Altus Liv",
+      "reason_summary": "Indisponível após encerramento da 05.05: Open Finance BB (31 páginas, HTTP 200) não lista Altus Liv nem vigência de IOF zero, e bb.com.br/site/estilo/cartoes/altus-liv/ segue em Cloudflare 403.",
+      "source_ids": [
+        "src.7a43fd2c103e",
+        "src.9220f36f8ed7",
+        "src.97651dc6985a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.azul_platinum.a_confirmar",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Azul Platinum",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.azul_skyline.mastercard",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Azul Skyline",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.click.mastercard",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Click",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.click.visa",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "network_label": "Visa",
+      "product_name": "Click",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.itau_platinum.a_confirmar",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Itaú Platinum",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.latam_pass_familia.a_confirmar",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "LATAM Pass (família)",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.personnalite_the_essential.mastercard",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Personnalité The Essential",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.personnalite_the_one.mastercard",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Personnalité The One",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "BRL",
+      "entry_id": "br.itau.personnalite_the_world_legend.mastercard",
+      "issuer_id": "br.itau",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "network_label": "Mastercard",
+      "product_name": "Personnalité The World Legend",
+      "reason_summary": "Indisponível após revisão com GET: BCB DASFN (api.itau.com.br/dadosabertos/taxasCartoes/taxas/itens e /ultimo) e itau.com.br/cartoes/dolar retornam HTTP 403; Open Finance Brasil (273 cartões PF) não contém taxa de câmbio/spread; e o Contrato de Cartão de Crédito Itaú 2026 (p. 5, GET OK) não fixa spread sobre PTAX, remetendo à taxa própria de conversão do banco no dia da transação.",
+      "source_ids": [
+        "src.262713a57b6d",
+        "src.65d2ef8ad9f1",
+        "src.8627fdd06d04",
+        "src.97377825022a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Conversão na data da compra com a taxa diária USD/BRL do Banco BMG publicada em JSON HTTP 200 no BCB DASFN (Circular BCB 3.918 / Carta Circular 3.979) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_bmg",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_bmg.bmg_elo_mais",
+      "product_name": "Bmg Elo Mais",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_bmg.elo.bmg_elo_mais.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2641641484dd",
+        "src.4f8b9c331550",
+        "src.69c54a2d1c98",
+        "src.905d639a40e8",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Base ativa Mastercard Standard Internacional (novas emissões migradas para Elo). Conversão na data da compra com a taxa diária USD/BRL do Banco BMG publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_bmg",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_bmg.bmg_digital",
+      "product_name": "BMG Digital",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_bmg.mastercard.bmg_digital.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2641641484dd",
+        "src.4cc24035e76f",
+        "src.905d639a40e8",
+        "src.ec1fb740348c",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Base ativa Mastercard Standard Internacional (novas emissões migradas para Elo). Conversão na data da compra com a taxa diária USD/BRL do Banco BMG publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_bmg",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_bmg.cartao_mais",
+      "product_name": "Cartão Mais",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_bmg.mastercard.cartao_mais.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2641641484dd",
+        "src.4cc24035e76f",
+        "src.905d639a40e8",
+        "src.ec1fb740348c",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Base ativa Mastercard Standard Internacional (novas emissões migradas para Elo). Conversão na data da compra com a taxa diária USD/BRL do Banco BMG publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_bmg",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_bmg.cartao_multi",
+      "product_name": "Cartão Multi",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_bmg.mastercard.cartao_multi.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2641641484dd",
+        "src.4cc24035e76f",
+        "src.905d639a40e8",
+        "src.ec1fb740348c",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Para compra à vista denominada em USD com fatura em BRL, usar a coluna Crédito da série pública do BB para o dia do gasto e aplicar IOF de 3,5% sobre o convertido. O tarifário vigente desde 02/12/2026 discrimina as retiradas no exterior. Compras em outras moedas passam primeiro para USD pela bandeira no processamento e podem ter tarifa de conversão da rede. Limitar o cálculo automático a USD→BRL até confirmar a etapa adicional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.estilo_grafite",
+      "product_name": "Estilo Grafite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.elo.estilo_grafite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.45d4e0f37fab",
+        "src.53fe5c558e82",
+        "src.76c948f080d8",
+        "src.d3fc0bb8c553",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Para compra à vista denominada em USD com fatura em BRL, usar a coluna Crédito da série pública do BB para o dia do gasto e aplicar IOF de 3,5% sobre o convertido. O tarifário vigente desde 02/12/2026 discrimina as retiradas no exterior. Compras em outras moedas passam primeiro para USD pela bandeira no processamento e podem ter tarifa de conversão da rede. Limitar o cálculo automático a USD→BRL até confirmar a etapa adicional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.grafite",
+      "product_name": "Grafite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.elo.grafite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.53fe5c558e82",
+        "src.76c948f080d8",
+        "src.99b131a20f59",
+        "src.d3fc0bb8c553",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard elegível. Converter via USD e usar a cotação USD/BRL do BB no dia da compra. O BB anuncia custo efetivo de IOF de 1,1% ao cobrir a diferença. Aplicar separadamente o IOF legal e o benefício vigente da conta. Distinguir custo líquido de débito em fatura. Elo Internacional habilitada no catálogo (8 bandeiras suportadas).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.nanquim",
+      "product_name": "Nanquim",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.elo.nanquim.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard elegível. Converter via USD e usar a cotação USD/BRL do BB no dia da compra. O BB anuncia custo efetivo de IOF de 1,1% ao cobrir a diferença. Aplicar separadamente o IOF legal e o benefício vigente da conta. Distinguir custo líquido de débito em fatura. Elo Internacional habilitada no catálogo (8 bandeiras suportadas).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.nanquim_diners_club",
+      "product_name": "Nanquim Diners Club",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.elo.nanquim_diners_club.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard elegível. Converter via USD e usar a cotação USD/BRL do BB no dia da compra. O BB anuncia custo efetivo de IOF de 1,1% ao cobrir a diferença. Aplicar separadamente o IOF legal e o benefício vigente da conta. Distinguir custo líquido de débito em fatura. ",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.mastercard.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Para compra à vista denominada em USD com fatura em BRL, usar a coluna Crédito da série pública do BB para o dia do gasto e aplicar IOF de 3,5% sobre o convertido. O tarifário vigente desde 02/12/2026 discrimina as retiradas no exterior. Compras em outras moedas passam primeiro para USD pela bandeira no processamento e podem ter tarifa de conversão da rede. Limitar o cálculo automático a USD→BRL até confirmar a etapa adicional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4dccb1ec64c1",
+        "src.53fe5c558e82",
+        "src.76c948f080d8",
+        "src.d3fc0bb8c553",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Para compra à vista denominada em USD com fatura em BRL, usar a coluna Crédito da série pública do BB para o dia do gasto e aplicar IOF de 3,5% sobre o convertido. O tarifário vigente desde 02/12/2026 discrimina as retiradas no exterior. Compras em outras moedas passam primeiro para USD pela bandeira no processamento e podem ter tarifa de conversão da rede. Limitar o cálculo automático a USD→BRL até confirmar a etapa adicional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.visa.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.53fe5c558e82",
+        "src.76c948f080d8",
+        "src.c155fe45186a",
+        "src.d3fc0bb8c553",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard elegível. Converter via USD e usar a cotação USD/BRL do BB no dia da compra. O BB anuncia custo efetivo de IOF de 1,1% ao cobrir a diferença. Aplicar separadamente o IOF legal e o benefício vigente da conta. Distinguir custo líquido de débito em fatura. ",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard Fácil sob regra comum, com a cotação Ourocard do dia. Gold, Platinum e Grafite precisam de confirmação de enquadramento e benefícios por variante. Para os cartões com custo anunciado de 1,1%, faltam condições para discriminar cobrança e benefício. Altus tem informações divergentes e Altus Liv requer regra própria. Usar Outros nesses casos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.ourocard_facil",
+      "product_name": "Ourocard Fácil",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.visa.ourocard_facil.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9b44e4ab0298",
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Para compra à vista denominada em USD com fatura em BRL, usar a coluna Crédito da série pública do BB para o dia do gasto e aplicar IOF de 3,5% sobre o convertido. O tarifário vigente desde 02/12/2026 discrimina as retiradas no exterior. Compras em outras moedas passam primeiro para USD pela bandeira no processamento e podem ter tarifa de conversão da rede. Limitar o cálculo automático a USD→BRL até confirmar a etapa adicional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4dccb1ec64c1",
+        "src.53fe5c558e82",
+        "src.76c948f080d8",
+        "src.d3fc0bb8c553",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "effective_tax_pct": "1.10",
+        "kind": "effective_tax_cap",
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Ourocard elegível. Converter via USD e usar a cotação USD/BRL do BB no dia da compra. O BB anuncia custo efetivo de IOF de 1,1% ao cobrir a diferença. Aplicar separadamente o IOF legal e o benefício vigente da conta. Distinguir custo líquido de débito em fatura. ",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banco_do_brasil",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banco_do_brasil.smiles_infinite",
+      "product_name": "Smiles Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banco_do_brasil.visa.smiles_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ab3e9f4172ef"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_black",
+      "product_name": "Mastercard Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_gold",
+      "product_name": "Mastercard Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_libre",
+      "product_name": "Mastercard Libre",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_libre.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_platinum",
+      "product_name": "Mastercard Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_standard",
+      "product_name": "Mastercard Standard",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_standard.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.mastercard_universitario",
+      "product_name": "Mastercard Universitário",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.mastercard.mastercard_universitario.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.visa_classic",
+      "product_name": "Visa Classic",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.visa.visa_classic.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.visa_gold",
+      "product_name": "Visa Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.visa.visa_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.visa_infinite",
+      "product_name": "Visa Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.visa.visa_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.visa_platinum",
+      "product_name": "Visa Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.visa.visa_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Conversão na data da compra/saque (Carta Circular BCB 3.979/2019); converter via USD usando a taxa diária USD/BRL do Banrisul publicada em JSON HTTP 200 no BCB DASFN (~+3,00% sobre PTAX) + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.banrisul",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.banrisul.visa_universitario",
+      "product_name": "Visa Universitário",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.banrisul.visa.visa_universitario.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0e1708fe3dd1",
+        "src.4013d554a0c5",
+        "src.9248fbeae196",
+        "src.94a91bfd8396",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.amex.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.green",
+      "product_name": "Green",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.amex.green.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.platinum_credit",
+      "product_name": "Platinum Credit",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.amex.platinum_credit.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Prime Platinum American Express, com a cotação efetivamente praticada para o produto e a data. O guia indica consulta no dia seguinte. As demais variantes do levantamento ficam em Outros enquanto faltar vínculo entre produto e série de câmbio.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.prime_platinum",
+      "product_name": "Prime Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.amex.prime_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7692f78ca7d0"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.the_platinum_card",
+      "product_name": "The Platinum Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.amex.the_platinum_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Cartão Bradesco Elo Diners Club (Elo Internacional, aceitação internacional via Discover/Diners Club, preservando identidade Elo com marca Diners). Regra de câmbio aplicável aos cartões internacionais Bradesco: conversão via USD para BRL pela taxa do dia da compra, consultável no dia seguinte, mais IOF legal de 3,5%. Exigir cotação da operação e eventual benefício vigente do produto. Exclui saque e DCC.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.diners_club",
+      "product_name": "Diners Club",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.elo.diners_club.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.88aa7f2930fd",
+        "src.b5d91eab6d77",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Cartão Bradesco Elo Mais (Elo Internacional, aceitação internacional via Discover/Diners Club). Regra de câmbio aplicável aos cartões internacionais Bradesco: conversão via USD para BRL pela taxa efetiva do dia da despesa, consultável no dia seguinte, mais IOF legal de 3,5%. Exigir cotação da operação e eventual benefício vigente do produto. Exclui saque e DCC.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.elo_mais",
+      "product_name": "Elo Mais",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.elo.elo_mais.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.88aa7f2930fd",
+        "src.b5d91eab6d77",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Cartão Bradesco Elo Grafite (Elo Internacional, aceitação internacional via Discover/Diners Club). Regra de câmbio aplicável aos cartões internacionais Bradesco: conversão via USD para BRL pela taxa do dia da compra, consultável no dia seguinte, mais IOF legal de 3,5%. Exigir cotação da operação e eventual benefício vigente do produto. Exclui saque e DCC.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.grafite",
+      "product_name": "Grafite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.elo.grafite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.88aa7f2930fd",
+        "src.b5d91eab6d77",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Cartão Bradesco Elo Nanquim (Elo Internacional, aceitação internacional via Discover/Diners Club). Regra de câmbio aplicável aos cartões internacionais Bradesco: conversão via USD para BRL pela taxa do dia da compra, consultável no dia seguinte, mais IOF legal de 3,5%. Exigir cotação da operação e eventual benefício vigente do produto. Exclui saque e DCC.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.nanquim",
+      "product_name": "Nanquim",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.elo.nanquim.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.88aa7f2930fd",
+        "src.b5d91eab6d77",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "A ficha do Visa Aeternum remete ao regulamento Bradesco de cartões de crédito para pessoa física. Para compra à vista em USD com fatura em BRL, usar a taxa de conversão efetiva do Bradesco na data da despesa, consultável nos canais de cartões do banco, e IOF de 3,5% sobre o convertido. Cotação de referência gera estimativa. Para compras em outra moeda existe etapa adicional para USD, fora da cobertura calculável atual.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.aeternum",
+      "product_name": "Aeternum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.visa.aeternum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4d9c0ceceae6",
+        "src.9514aed11fb8",
+        "src.e611f9138bf6",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Regra de câmbio aplicável a todos os cartões internacionais Bradesco das quatro redes. Via USD a BRL à taxa do dia da compra, consultável no dia seguinte. Exigir cotação da operação, tributo e eventual benefício do produto.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.bradesco",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.bradesco.signature",
+      "product_name": "Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.bradesco.visa.signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2983026f1834",
+        "src.f5901390b492"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compras no crédito faturadas em BRL com conversão na data da transação (Contrato PF Cláusula 6.9.1); converter via USD usando a taxa diária USD/BRL do C6 Bank publicada em JSON HTTP 200 no BCB DASFN (inclui spread oficial de 5,25%) + IOF legal de 3,5% (Decreto 12.499/2025). Exclui C6 Conta Global e C6 Crédito Dólar.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.c6_bank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.c6_bank.c6_black",
+      "product_name": "C6 Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.c6_bank.mastercard.c6_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07ab4ae85de0",
+        "src.2e16927ecd8f",
+        "src.4fe7dfbdfcd5",
+        "src.d7882ef5fc81",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compras no crédito faturadas em BRL com conversão na data da transação (Contrato PF Cláusula 6.9.1); converter via USD usando a taxa diária USD/BRL do C6 Bank publicada em JSON HTTP 200 no BCB DASFN (inclui spread oficial de 5,25%) + IOF legal de 3,5% (Decreto 12.499/2025). Exclui C6 Conta Global e C6 Crédito Dólar.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.c6_bank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.c6_bank.c6_carbon",
+      "product_name": "C6 Carbon",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.c6_bank.mastercard.c6_carbon.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07ab4ae85de0",
+        "src.2e16927ecd8f",
+        "src.4fe7dfbdfcd5",
+        "src.d7882ef5fc81",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compras no crédito faturadas em BRL com conversão na data da transação (Contrato PF Cláusula 6.9.1); converter via USD usando a taxa diária USD/BRL do C6 Bank publicada em JSON HTTP 200 no BCB DASFN (inclui spread oficial de 5,25%) + IOF legal de 3,5% (Decreto 12.499/2025). Exclui C6 Conta Global e C6 Crédito Dólar.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.c6_bank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.c6_bank.c6_graphene",
+      "product_name": "C6 Graphene",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.c6_bank.mastercard.c6_graphene.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07ab4ae85de0",
+        "src.2e16927ecd8f",
+        "src.4fe7dfbdfcd5",
+        "src.d7882ef5fc81",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compras no crédito faturadas em BRL com conversão na data da transação (Contrato PF Cláusula 6.9.1); converter via USD usando a taxa diária USD/BRL do C6 Bank publicada em JSON HTTP 200 no BCB DASFN (inclui spread oficial de 5,25%) + IOF legal de 3,5% (Decreto 12.499/2025). Exclui C6 Conta Global e C6 Crédito Dólar.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.c6_bank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.c6_bank.c6_platinum",
+      "product_name": "C6 Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.c6_bank.mastercard.c6_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07ab4ae85de0",
+        "src.2e16927ecd8f",
+        "src.4fe7dfbdfcd5",
+        "src.d7882ef5fc81",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compras no crédito faturadas em BRL com conversão na data da transação (Contrato PF Cláusula 6.9.1); converter via USD usando a taxa diária USD/BRL do C6 Bank publicada em JSON HTTP 200 no BCB DASFN (inclui spread oficial de 5,25%) + IOF legal de 3,5% (Decreto 12.499/2025). Exclui C6 Conta Global e C6 Crédito Dólar.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.c6_bank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.c6_bank.cartao_c6",
+      "product_name": "Cartão C6",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.c6_bank.mastercard.cartao_c6.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07ab4ae85de0",
+        "src.2e16927ecd8f",
+        "src.4fe7dfbdfcd5",
+        "src.d7882ef5fc81",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_elo_diners_club",
+      "product_name": "CAIXA Elo Diners Club",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_elo_diners_club.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_elo_grafite",
+      "product_name": "CAIXA Elo Grafite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_elo_grafite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_elo_mais",
+      "product_name": "CAIXA Elo Mais",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_elo_mais.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_elo_nanquim",
+      "product_name": "CAIXA Elo Nanquim",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_elo_nanquim.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_elo_sim",
+      "product_name": "CAIXA Elo Sim",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_elo_sim.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Elo Internacional (via aliança Discover/Diners Club). Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "elo",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_tem_elo",
+      "product_name": "CAIXA TEM Elo",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.elo.caixa_tem_elo.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.267b074be34b",
+        "src.2e7f62ae97ff",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_tem_visa",
+      "product_name": "CAIXA TEM Visa",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_tem_visa.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_gold",
+      "product_name": "CAIXA Visa Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_infinite",
+      "product_name": "CAIXA Visa Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_infinite_investidor",
+      "product_name": "CAIXA Visa Infinite Investidor",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_infinite_investidor.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_platinum",
+      "product_name": "CAIXA Visa Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_sim",
+      "product_name": "CAIXA Visa Sim",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_sim.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Modalidade padrão de conversão na data da compra (a CAIXA também permite optar pela data de pagamento da fatura na liberação internacional); converter via USD com a taxa diária USD/BRL da CAIXA publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.caixa_economica_federal",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.caixa_economica_federal.caixa_visa_universitario",
+      "product_name": "CAIXA Visa Universitário",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.caixa_economica_federal.visa.caixa_visa_universitario.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e7f62ae97ff",
+        "src.57888425d6b4",
+        "src.a2b4d0cf5509",
+        "src.b6a0d6cb47d4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold, Platinum, Prime e Win quando cobertos pelo histórico nacional de crédito Mastercard. Usar a cotação final do emissor para a data da compra e aplicar o imposto devido. Publicação no dia útil seguinte. Fins de semana e feriados usam o último dia útil. Somar novamente o spread duplicaria a margem.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.inter",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.inter.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.inter.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cc35a0481cb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold, Platinum, Prime e Win quando cobertos pelo histórico nacional de crédito Mastercard. Usar a cotação final do emissor para a data da compra e aplicar o imposto devido. Publicação no dia útil seguinte. Fins de semana e feriados usam o último dia útil. Somar novamente o spread duplicaria a margem.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.inter",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.inter.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.inter.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cc35a0481cb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold, Platinum, Prime e Win quando cobertos pelo histórico nacional de crédito Mastercard. Usar a cotação final do emissor para a data da compra e aplicar o imposto devido. Publicação no dia útil seguinte. Fins de semana e feriados usam o último dia útil. Somar novamente o spread duplicaria a margem.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.inter",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.inter.prime",
+      "product_name": "Prime",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.inter.mastercard.prime.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cc35a0481cb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold, Platinum, Prime e Win quando cobertos pelo histórico nacional de crédito Mastercard. Usar a cotação final do emissor para a data da compra e aplicar o imposto devido. Publicação no dia útil seguinte. Fins de semana e feriados usam o último dia útil. Somar novamente o spread duplicaria a margem.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.inter",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.inter.win",
+      "product_name": "Win",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.inter.mastercard.win.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3cc35a0481cb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Visa Gold crédito usa a última PTAX venda publicada no dia da autorização e IOF de 3,5% sobre o convertido. A margem de 2% do débito fica fora desta fórmula.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "central_bank_ptax",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "authorization_date"
+      },
+      "issuer_id": "br.mercado_pago",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.mercado_pago.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.mercado_pago.visa.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.bacb84b6b434"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Os termos Croma complementam expressamente o contrato do Cartão de Crédito Nubank. Para compra à vista em USD com fatura em BRL, aplicar PTAX de venda do dia da autorização × 1,04, com IOF de 3,5% sobre o valor convertido. Compras em outra moeda passam primeiro por USD. Cashback e uso da Conta Global seguem regras distintas.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "central_bank_ptax",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "4.00",
+        "quote_timing": "authorization_date"
+      },
+      "issuer_id": "br.nubank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.nubank.croma_platinum",
+      "product_name": "Croma Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.nubank.mastercard.croma_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8bf6b326e4d3",
+        "src.a2009aafa346",
+        "src.f3ac83505026",
+        "src.fc092e8e74de"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "central_bank_ptax",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "4.00",
+        "quote_timing": "authorization_date"
+      },
+      "issuer_id": "br.nubank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.nubank.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.nubank.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1d7ed1774069",
+        "src.6017914089cd",
+        "src.8bf6b326e4d3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "central_bank_ptax",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "4.00",
+        "quote_timing": "authorization_date"
+      },
+      "issuer_id": "br.nubank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.nubank.platinum_comum",
+      "product_name": "Platinum comum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.nubank.mastercard.platinum_comum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1d7ed1774069",
+        "src.6017914089cd",
+        "src.8bf6b326e4d3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": {
+        "kind": "tax_cashback",
+        "rebate_pct": "100.00",
+        "settlement_days": 7,
+        "target_tax_rule_id": "br.iof.credit_intl"
+      },
+      "billing_currency": "BRL",
+      "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "central_bank_ptax",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "3.50",
+        "quote_timing": "authorization_date"
+      },
+      "issuer_id": "br.nubank",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.nubank.ultravioleta_black",
+      "product_name": "Ultravioleta Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.nubank.mastercard.ultravioleta_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1d7ed1774069",
+        "src.6017914089cd",
+        "src.8bf6b326e4d3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista com contrato PF. Usar taxa Santander USD/BRL da transação e IOF vigente; outros pares exigem a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.aadvantage_black",
+      "product_name": "AAdvantage Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.aadvantage_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.52f246764fdf",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista com contrato PF. Usar taxa Santander USD/BRL da transação e IOF vigente; outros pares exigem a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.aadvantage_platinum",
+      "product_name": "AAdvantage Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.aadvantage_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.bdb9d4a2a6ae",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista com contrato PF. Usar taxa Santander USD/BRL da transação e IOF vigente; outros pares exigem a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.aadvantage_quartz",
+      "product_name": "AAdvantage Quartz",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.aadvantage_quartz.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.bdb9d4a2a6ae",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista no contrato PF, cláusula 9. Converter via USD se necessário e usar a taxa USD/BRL da transação praticada pelo Santander. Separar IOF vigente e eventual condição individual; não usar taxa de referência como valor liquidado.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.elite",
+      "product_name": "Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.903c5d2d9605",
+        "src.ce498826e7b1",
+        "src.db524bb73cb4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista no contrato PF, cláusula 9. Converter via USD se necessário e usar a taxa USD/BRL da transação praticada pelo Santander. Separar IOF vigente e eventual condição individual; não usar taxa de referência como valor liquidado.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.free",
+      "product_name": "Free",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.free.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7784058eaa78",
+        "src.ce498826e7b1",
+        "src.db524bb73cb4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Unique e Unlimited sob o contrato PF, com a cotação aplicada à compra na data da transação. Para Free, Elite, AAdvantage e Smiles exigir vínculo documentado com a mesma regra e eventuais condições especiais. Histórico indicado pelo emissor. Exigir valor recuperado para a data e cobertura do cartão.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.unique",
+      "product_name": "Unique",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.unique.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6e6854008cd4",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Unique e Unlimited sob o contrato PF, com a cotação aplicada à compra na data da transação. Para Free, Elite, AAdvantage e Smiles exigir vínculo documentado com a mesma regra e eventuais condições especiais. Histórico indicado pelo emissor. Exigir valor recuperado para a data e cobertura do cartão.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.unlimited",
+      "product_name": "Unlimited",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.mastercard.unlimited.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6e6854008cd4",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista no contrato PF, cláusula 9. Converter via USD se necessário e usar a taxa USD/BRL da transação praticada pelo Santander. Separar IOF vigente e eventual condição individual; não usar taxa de referência como valor liquidado.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.elite",
+      "product_name": "Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.903c5d2d9605",
+        "src.ce498826e7b1",
+        "src.db524bb73cb4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Compra internacional à vista no contrato PF, cláusula 9. Converter via USD se necessário e usar a taxa USD/BRL da transação praticada pelo Santander. Separar IOF vigente e eventual condição individual; não usar taxa de referência como valor liquidado.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.free",
+      "product_name": "Free",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.free.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7784058eaa78",
+        "src.ce498826e7b1",
+        "src.db524bb73cb4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "GOL Smiles Gold Visa. Compras internacionais PF usam a cotação Santander USD/BRL da transação mais IOF vigente. Para outra moeda exigir a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.gol_smiles_gold",
+      "product_name": "GOL Smiles Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.gol_smiles_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8ab15ff4f752",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "GOL Smiles Infinite Visa. Compras internacionais PF usam a cotação Santander USD/BRL da transação mais IOF vigente. Para outra moeda exigir a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.gol_smiles_infinite",
+      "product_name": "GOL Smiles Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.gol_smiles_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8ab15ff4f752",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "GOL Smiles Platinum Visa. Compras internacionais PF usam a cotação Santander USD/BRL da transação mais IOF vigente. Para outra moeda exigir a conversão intermediária.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.gol_smiles_platinum",
+      "product_name": "GOL Smiles Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.gol_smiles_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ce498826e7b1",
+        "src.fba537f8315e"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Unique e Unlimited sob o contrato PF, com a cotação aplicada à compra na data da transação. Para Free, Elite, AAdvantage e Smiles exigir vínculo documentado com a mesma regra e eventuais condições especiais. Histórico indicado pelo emissor. Exigir valor recuperado para a data e cobertura do cartão.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.unique",
+      "product_name": "Unique",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.unique.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6e6854008cd4",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Unique e Unlimited sob o contrato PF, com a cotação aplicada à compra na data da transação. Para Free, Elite, AAdvantage e Smiles exigir vínculo documentado com a mesma regra e eventuais condições especiais. Histórico indicado pelo emissor. Exigir valor recuperado para a data e cobertura do cartão.",
+      "fallback_notice": "waf_daily_collection_fallback_to_estimate",
+      "fx_model": {
+        "base_rate_kind": "issuer_waf_fallback",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "embedded",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.santander",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.santander.unlimited",
+      "product_name": "Unlimited",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.santander.visa.unlimited.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6e6854008cd4",
+        "src.ce498826e7b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_classic",
+      "product_name": "Visa Classic",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_classic.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_gold",
+      "product_name": "Visa Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_impar",
+      "product_name": "Visa Ímpar",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_impar.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_infinite_black",
+      "product_name": "Visa Infinite Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_infinite_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_infinite_perolado",
+      "product_name": "Visa Infinite Perolado",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_infinite_perolado.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_platinum",
+      "product_name": "Visa Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "BRL",
+      "condition_summary": "Política oficial Spread Zero (0%) sobre a cotação oficial do dólar (PTAX) na data da compra; converter via USD usando a taxa diária USD/BRL da Unicred publicada em JSON HTTP 200 no BCB DASFN + IOF legal de 3,5% (Decreto 12.499/2025).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "br.unicred",
+      "market_iso": "BR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "br.unicred.visa_universitario",
+      "product_name": "Visa Universitário",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "br.unicred.visa.visa_universitario.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.76a9ccd4bc10",
+        "src.8a534ee9d4cc",
+        "src.a4bb6b211eb0",
+        "src.a4fe69457c8a",
+        "src.c86e0d5f94f4",
+        "src.f3ac83505026"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "br.iof.credit_intl"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

@@ -1,0 +1,153 @@
+{
+  "currency": "THB",
+  "excluded": [
+    {
+      "billing_currency": "THB",
+      "entry_id": "th.bangkok_bank.variante_a_identificar.a_confirmar",
+      "issuer_id": "th.bangkok_bank",
+      "market_iso": "TH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: BOT Open API (403) e BOT 1213 MCPD (em manutenção) sem tarifas abertas; divulgação oficial do Bangkok Bank fixa apenas teto ('not exceeding 2.5%'), sem percentual efetivo fixo.",
+      "source_ids": [
+        "src.6cae76e21827",
+        "src.89de927cb593"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "THB",
+      "entry_id": "th.cardx.variante_a_identificar.a_confirmar",
+      "issuer_id": "th.cardx",
+      "market_iso": "TH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: BOT 1213 MCPD em manutenção; Fee Book oficial CardX (GET HTTP 200, Item 16 e Remark 3) qualifica expressamente o encargo cambial como teto ('at the rate of no more than 2.5%').",
+      "source_ids": [
+        "src.6289e2e0dc50"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "THB",
+      "entry_id": "th.krungsri.variante_a_identificar.a_confirmar",
+      "issuer_id": "th.krungsri",
+      "market_iso": "TH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: BOT 1213 MCPD em manutenção; página oficial krungsricard.com/th/article/foreign-spending (GET HTTP 200) publica apenas teto ('ไม่เกินร้อยละ 2.5' / não excedendo 2,5%).",
+      "source_ids": [
+        "src.d10637098aa2"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "THB",
+      "entry_id": "th.ktc.variante_a_identificar.a_confirmar",
+      "issuer_id": "th.ktc",
+      "market_iso": "TH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: BOT 1213 MCPD em manutenção; tabela oficial KTC032025-Table-of-Interest-Rate-CreditCard-EN.pdf (GET HTTP 200) publica apenas teto ('not over than 2.0%').",
+      "source_ids": [
+        "src.1f05e5c0ff35"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "THB",
+      "entry_id": "th.uob.variante_a_identificar.a_confirmar",
+      "issuer_id": "th.uob",
+      "market_iso": "TH",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: BOT 1213 MCPD em manutenção; ambos os PDFs oficiais UOB Tailândia (Sale Sheet set/2025 e Credit Card Manual EN, GET HTTP 200) publicam apenas teto ('ไม่เกิน 2.5%' / 'no more than 2.5%').",
+      "source_ids": [
+        "src.71ddffae8fc1",
+        "src.a9bcafe28af3"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "THB",
+      "condition_summary": "Platinum, margem de proteção cambial de 2,5% em compra em moeda estrangeira. Moedas diferentes de USD passam por USD antes de THB.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "th.kasikornbank",
+      "market_iso": "TH",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "th.kasikornbank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "th.kasikornbank.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.33924fa31ec2",
+        "src.cb23c759a820"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "THB",
+      "condition_summary": "Platinum, margem de proteção cambial de 2,5% em compra em moeda estrangeira. Moedas diferentes de USD passam por USD antes de THB.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "th.kasikornbank",
+      "market_iso": "TH",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "th.kasikornbank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "th.kasikornbank.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.33924fa31ec2",
+        "src.cb23c759a820"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

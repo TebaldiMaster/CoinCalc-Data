@@ -1,0 +1,303 @@
+{
+  "currency": "INR",
+  "excluded": [
+    {
+      "billing_currency": "INR",
+      "entry_id": "in.icici_bank.emeralde_private.a_confirmar",
+      "issuer_id": "in.icici_bank",
+      "market_iso": "IN",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Emeralde Private",
+      "reason_summary": "Indisponível após revisão com GET e APIs: sem API pública RBI/ICICI de markup; páginas oficiais icici.bank.in (HTTP 200) confirmam inexistência de variante ativa separada Emeralde Private sem Metal (apenas Emeralde Private Metal Mastercard e Emeralde plástico, ambos já Verificado).",
+      "source_ids": [
+        "src.28861af5b910",
+        "src.82000180439a"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "O MITC fixa margem cambial do emissor de 0% para PRIMUS nas compras em moeda estrangeira. Usar câmbio efetivo da rede; DCC e tributos aplicáveis têm tratamento separado.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.axis_bank",
+      "market_iso": "IN",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.axis_bank.primus",
+      "product_name": "PRIMUS",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.axis_bank.visa.primus.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.96e00016af4a",
+        "src.e23fbaf7b88a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "Adicional cambial de 2% sobre compras em moeda estrangeira. Usar câmbio na data de liquidação. Separar GST aplicável e confirmar as condições de outras edições, inclusive Metal.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "in.hdfc_bank",
+      "market_iso": "IN",
+      "network_id": "diners",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.hdfc_bank.diners_club_black",
+      "product_name": "Diners Club Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.hdfc_bank.diners.diners_club_black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.cbf7b91f01bd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "in.gst.forex_markup"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "2% de margem cambial para o Emeralde. Aplicar GST à comissão conforme vigência. Também documentada a emissão American Express.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.icici_bank",
+      "market_iso": "IN",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.icici_bank.emeralde",
+      "product_name": "Emeralde",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.icici_bank.amex.emeralde.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28861af5b910",
+        "src.28b27f42c753"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "in.gst.forex_markup"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "2% de margem cambial para o Emeralde. Aplicar GST à comissão conforme vigência. Também documentada a emissão American Express.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.icici_bank",
+      "market_iso": "IN",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.icici_bank.emeralde",
+      "product_name": "Emeralde",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.icici_bank.mastercard.emeralde.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.28861af5b910",
+        "src.28b27f42c753"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "in.gst.forex_markup"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "Margem cambial de 2% no Private Metal Mastercard. Exigir câmbio de liquidação e GST aplicável à comissão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "in.icici_bank",
+      "market_iso": "IN",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.icici_bank.emeralde_private_metal",
+      "product_name": "Emeralde Private Metal",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.icici_bank.mastercard.emeralde_private_metal.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.5565153892df"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "in.gst.forex_markup"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "Margem cambial do emissor zero no FIRST WOW! Visa Infinite. Exigir câmbio de liquidação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "in.idfc_first_bank",
+      "market_iso": "IN",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.idfc_first_bank.first_wow",
+      "product_name": "FIRST WOW!",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.idfc_first_bank.visa.first_wow.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.24a6179dc02c",
+        "src.f640d34f12ae"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "Compras internacionais: margem cambial do Kotak de 0% para o cartão Solitaire. A cotação da Visa e os custos de DCC eventualmente oferecido pelo estabelecimento são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.kotak_mahindra",
+      "market_iso": "IN",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.kotak_mahindra.solitaire",
+      "product_name": "Solitaire",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.kotak_mahindra.visa.solitaire.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1908b2adee5b",
+        "src.692d8c3b4592",
+        "src.b28624d8b625"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
+      "condition_summary": "Compra em moeda estrangeira com adicional de 3,5% mais tributos aplicáveis, conforme o contrato SimplySAVE. Confirmar que a emissão é Visa e que a função internacional está habilitada.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.sbi_card",
+      "market_iso": "IN",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.sbi_card.south_indian_bank_simplysave",
+      "product_name": "South Indian Bank SimplySAVE",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.sbi_card.visa.south_indian_bank_simplysave.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7afa7fc68204",
+        "src.fc39af00c1ba"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

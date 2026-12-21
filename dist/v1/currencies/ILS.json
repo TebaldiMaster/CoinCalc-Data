@@ -1,0 +1,180 @@
+{
+  "currency": "ILS",
+  "excluded": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "ILS",
+      "condition_summary": "Fatura em ILS e tarifa padrão de 3% sobre a compra em moeda estrangeira. Usa a cotação representativa do Banco de Israel quando disponível. Para moedas sem cotação representativa, a bandeira converte primeiro a USD, antes da conversão para ILS. Regras de contas em USD ou EUR e benefícios do emissor parceiro são próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "il.cal",
+      "market_iso": "IL",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "il.cal.cal_mastercard_tarifa_padrao",
+      "product_name": "Cal Mastercard (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "il.cal.mastercard.cal_mastercard_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7872f43a6d33",
+        "src.7a7565d3287c",
+        "src.8ee2ac607f6b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ILS",
+      "condition_summary": "Fatura em ILS e tarifa padrão de 3% sobre a compra em moeda estrangeira. Usa a cotação representativa do Banco de Israel quando disponível. Para moedas sem cotação representativa, a bandeira converte primeiro a USD, antes da conversão para ILS. Regras de contas em USD ou EUR e benefícios do emissor parceiro são próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "il.cal",
+      "market_iso": "IL",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "il.cal.cal_visa_tarifa_padrao",
+      "product_name": "Cal Visa (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "il.cal.visa.cal_visa_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7872f43a6d33",
+        "src.7a7565d3287c",
+        "src.8ee2ac607f6b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ILS",
+      "condition_summary": "A ficha do BASIC mostra a bandeira Mastercard e confirma desconto de 100% da comissão para compras em moeda estrangeira (incluindo online), com cobrança em ILS à taxa representativa. Cobertura automática limitada a compras em moedas com taxa representativa publicada pelo Banco de Israel. Saques, moedas sem taxa representativa e a emissão Mehadrin não estão abrangidos nesta verificação. A cotação disponível antes da liquidação é estimativa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "100.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "il.isracard",
+      "market_iso": "IL",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "il.isracard.basic",
+      "product_name": "BASIC",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "il.isracard.mastercard.basic.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.447a1fcd84bb",
+        "src.7b317a17b53b",
+        "src.91644f6b8cd1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ILS",
+      "condition_summary": "Tarifa padrão de 3,00% para compras em moeda estrangeira. Se disponível, usar a taxa representativa do Banco de Israel conforme o tarifário. Sem taxa representativa, Visa converte via USD e Mastercard via EUR, depois para ILS pela taxa representativa no processamento. Benefícios elegíveis podem reduzir a tarifa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "il.max",
+      "market_iso": "IL",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "il.max.max_back_total_pessoal",
+      "product_name": "MAX Back Total (pessoal)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "il.max.mastercard.max_back_total_pessoal.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.57c75dd4899a",
+        "src.6a7d4d19a917"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ILS",
+      "condition_summary": "Tarifa padrão de 3,00% para compras em moeda estrangeira. Se disponível, usar a taxa representativa do Banco de Israel conforme o tarifário. Sem taxa representativa, Visa converte via USD e Mastercard via EUR, depois para ILS pela taxa representativa no processamento. Benefícios elegíveis podem reduzir a tarifa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "il.max",
+      "market_iso": "IL",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "il.max.max_back_total_pessoal",
+      "product_name": "MAX Back Total (pessoal)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "il.max.visa.max_back_total_pessoal.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.57c75dd4899a",
+        "src.6a7d4d19a917"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

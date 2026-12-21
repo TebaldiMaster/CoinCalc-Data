@@ -1,0 +1,100 @@
+{
+  "currency": "IDR",
+  "excluded": [
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.bank_mega.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.bank_mega",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Bank Mega aplica taxa/margem proprietária interna de conversão sem percentual fixo publicado nem série pública de câmbio de cartão (PDF direto em HTTP 403).",
+      "source_ids": [
+        "src.e8bc49d75675"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.bca.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.bca",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: S&K Kartu Kredit BCA (PDF GET OK) aplica taxa própria determinada pelo BCA na recepção da cobrança; bca.co.id/id/informasi/kurs publica apenas e-Rate, TT Counter e Bank Notes, sem série de cartão de crédito.",
+      "source_ids": [
+        "src.2a9e00d2342d",
+        "src.73cfdb648a55"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.bni.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.bni",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: BNI Indonésia ajusta a conversão pela política cambial interna do banco na data de processamento, sem tabela pública de câmbio de cartão de crédito nem markup percentual fixo.",
+      "source_ids": [
+        "src.f4cd9811593f"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.bri.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.bri",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: BRI RIPLAY determina faturamento conforme a taxa interna vigente no sistema BRI ('kurs yang berlaku di sistem BRI'), sem série pública de câmbio de cartão nem markup fixo.",
+      "source_ids": [
+        "src.d3dc2c4413ad"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.cimb_niaga.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.cimb_niaga",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: RIPLAY oficial (MC WORLD REV.pdf, GET OK) informa apenas 'nilai tukar mata uang asing yang kompetitif' sem percentual fixo nem compromisso de 0% de markup bancário para cartões de crédito.",
+      "source_ids": [
+        "src.382d5ab4bb1f",
+        "src.96d12a18a1ac"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "IDR",
+      "entry_id": "id.mandiri.variante_a_identificar.a_confirmar",
+      "issuer_id": "id.mandiri",
+      "market_iso": "ID",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Bank Mandiri utiliza taxa da bandeira e/ou taxa interna do banco sem markup fixo publicado; a página pública de câmbio lista apenas Special Rate, TT Counter e Bank Notes (sem série de cartão).",
+      "source_ids": [
+        "src.a47187d9f9eb",
+        "src.b4eef95d172d"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [],
+  "schema_version": 1
+}

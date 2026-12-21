@@ -1,0 +1,242 @@
+{
+  "currency": "SEK",
+  "excluded": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "Adicional de conversão de 2% para compra em moeda diferente de SEK na emissão sueca de crédito. Usar a data de processamento do emissor.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "se.american_express",
+      "market_iso": "SE",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.american_express.gold_card",
+      "product_name": "Gold Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.american_express.amex.gold_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2981b2c69d11",
+        "src.7728978cdd63"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "Bank Norwegian Visa. Acréscimo de 1,99% nas compras em moeda diferente de SEK.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.99",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.bank_norwegian",
+      "market_iso": "SE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.bank_norwegian.credito",
+      "product_name": "Crédito",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.bank_norwegian.visa.credito.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.5565cdea1631"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "Margem cambial de 1,65% para cartão pessoal em compra em moeda estrangeira. Aplicar o câmbio de conversão para SEK e distinguir DCC.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.handelsbanken",
+      "market_iso": "SE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.handelsbanken.allkort",
+      "product_name": "Allkort",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.handelsbanken.mastercard.allkort.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.13f129aa0cb5",
+        "src.f8be296b3d00"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "Margem cambial de 1,65% para cartão pessoal em compra em moeda estrangeira. Aplicar o câmbio de conversão para SEK e distinguir DCC.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.handelsbanken",
+      "market_iso": "SE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.handelsbanken.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.handelsbanken.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.13f129aa0cb5",
+        "src.f8be296b3d00"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "Para compra em moeda estrangeira, 1,65% sobre a conversão Mastercard para SEK, conforme o tarifário sueco Nordea Gold.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.nordea",
+      "market_iso": "SE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.nordea.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.nordea.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ee7cab3054e"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "1,65% de margem na conversão de compras em moeda estrangeira segundo a seção SEB Credit.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.seb",
+      "market_iso": "SE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.seb.seb_credit",
+      "product_name": "SEB Credit",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.seb.mastercard.seb_credit.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3aee4f91fb8f",
+        "src.ffa2c77c6953"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "SEK",
+      "condition_summary": "1,65% sobre compras em moeda estrangeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "se.swedbank",
+      "market_iso": "SE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "se.swedbank.betal_och_kreditkort_mastercard",
+      "product_name": "Betal- och kreditkort Mastercard",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "se.swedbank.mastercard.betal_och_kreditkort_mastercard.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.791f01546512"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

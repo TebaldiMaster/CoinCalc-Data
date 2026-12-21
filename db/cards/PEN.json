@@ -1,0 +1,288 @@
+{
+  "currency": "PEN",
+  "excluded": [
+    {
+      "billing_currency": "PEN",
+      "entry_id": "pe.banco_falabella.variante_a_identificar.a_confirmar",
+      "issuer_id": "pe.banco_falabella",
+      "market_iso": "PE",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Contrato 2026 e Hoja Resumen (GET OK) confirmam taxa de conversão de 3% em compras não-USD, mas remetem o câmbio USD/PEN à taxa proprietária vigente do banco ('tipo de cambio vigente para operaciones similares de EL BANCO'), sem série pública de cartão.",
+      "source_ids": [
+        "src.a111e1633b16",
+        "src.d994d2e79dfb"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "PEN",
+      "entry_id": "pe.interbank.variante_a_identificar.a_confirmar",
+      "issuer_id": "pe.interbank",
+      "market_iso": "PE",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Contrato/Hoja Resumen BIP-4221.pdf (GET OK) confirma 3% em não-USD, mas aplica taxa proprietária de cartão ('tipo de cambio vigente para la Tarjeta') consultável apenas em canais fechados (App/Banca/Tiendas).",
+      "source_ids": [
+        "src.88ff5738ecdc"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "PEN",
+      "entry_id": "pe.scotiabank.variante_a_identificar.a_confirmar",
+      "issuer_id": "pe.scotiabank",
+      "market_iso": "PE",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Hoja Resumen S_1751.pdf (Nota 4, GET OK) aplica taxa proprietária vigente no banco e/ou no operador na data de processamento, sem série pública reproduzível USD/PEN de cartão.",
+      "source_ids": [
+        "src.46e429fe2c84"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Compra autorizada em moeda diferente de PEN: comissão de conversão de 3% sobre o importe da operação, segundo a nota 11 da folha-resumo Ripley Mastercard. A cotação aplicável à fatura continua separada.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "pe.banco_ripley",
+      "market_iso": "PE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.banco_ripley.ripley",
+      "product_name": "Ripley",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.banco_ripley.mastercard.ripley.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2aaed162ec51",
+        "src.a2c84e29aab3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Compra processada no exterior em moeda diferente de USD: 3% do valor da operação por conversão de moeda, conforme nota 10 da folha-resumo. A regra está publicada para a edição Visa. A cotação de conversão e o faturamento em PEN ou USD são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "pe.bbva",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bbva.bfree",
+      "product_name": "BFREE",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bbva.visa.bfree.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.05a29210f4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Compra processada no exterior em moeda diferente de USD: 3% do valor da operação por conversão de moeda, conforme nota 10 da folha-resumo. A regra está publicada para a edição Visa. A cotação de conversão e o faturamento em PEN ou USD são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "pe.bbva",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bbva.cero_bbva",
+      "product_name": "Cero BBVA",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bbva.visa.cero_bbva.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.05a29210f4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Compra processada no exterior em moeda diferente de USD: 3% do valor da operação por conversão de moeda, conforme nota 10 da folha-resumo. A regra está publicada para a edição Visa. A cotação de conversão e o faturamento em PEN ou USD são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "pe.bbva",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bbva.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bbva.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.05a29210f4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Compra processada no exterior em moeda diferente de USD: 3% do valor da operação por conversão de moeda, conforme nota 10 da folha-resumo. A regra está publicada para a edição Visa. A cotação de conversão e o faturamento em PEN ou USD são separados.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "pe.bbva",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bbva.signature",
+      "product_name": "Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bbva.visa.signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.05a29210f4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Parcela documentada de 3% em compras presenciais ou digitais no exterior em moeda diferente de USD. Para total em PEN exigir conversão aplicável à liquidação da fatura.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "pe.bcp",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bcp.clasica",
+      "product_name": "Clásica",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bcp.visa.clasica.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.46775eda1512",
+        "src.4fe9409f4d7b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "PEN",
+      "condition_summary": "Parcela documentada de 3% em compras presenciais ou digitais no exterior em moeda diferente de USD. Para total em PEN exigir conversão aplicável à liquidação da fatura.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "pe.bcp",
+      "market_iso": "PE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "pe.bcp.platinum_qore",
+      "product_name": "Platinum Qore",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "pe.bcp.visa.platinum_qore.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.46775eda1512",
+        "src.4fe9409f4d7b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

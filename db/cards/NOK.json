@@ -1,0 +1,175 @@
+{
+  "currency": "NOK",
+  "excluded": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "NOK",
+      "condition_summary": "Margem de 1,75% na conversão em NOK.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "no.bank_norwegian",
+      "market_iso": "NO",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "no.bank_norwegian.credito",
+      "product_name": "Crédito",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "no.bank_norwegian.visa.credito.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.acf67007a89b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "NOK",
+      "condition_summary": "Valutapåslag fixo de 1,99% sobre a taxa de liquidação da Mastercard em compras no exterior (confirmado via GET nas páginas oficiais dnb.no/kort/priser e dnb.no/kort/valutapaslag; nenhuma ocorrência vigente de 1,95%).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.99",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "no.dnb",
+      "market_iso": "NO",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "no.dnb.dnb_mastercard",
+      "product_name": "DNB Mastercard",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "no.dnb.mastercard.dnb_mastercard.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1702370cc29b",
+        "src.815a00d4190c",
+        "src.e78044d67209"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "NOK",
+      "condition_summary": "Adicional de 1,75% nas transações no exterior com o cartão de crédito.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "no.morrow_bank",
+      "market_iso": "NO",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "no.morrow_bank.morrow_bank_kredittkort",
+      "product_name": "Morrow Bank kredittkort",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "no.morrow_bank.mastercard.morrow_bank_kredittkort.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.702ff84f4161",
+        "src.a95216e62b08"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "NOK",
+      "condition_summary": "Acréscimo de 2% sobre a conversão para NOK em pagamentos no exterior.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "no.nordea",
+      "market_iso": "NO",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "no.nordea.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "no.nordea.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.70d1efb006ea"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "NOK",
+      "condition_summary": "Kredittbanken ASA fornece o produto. Usar câmbio Mastercard do dia da liquidação mais 2% em NOK.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "no.sparebank_1",
+      "market_iso": "NO",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "no.sparebank_1.kredittkort",
+      "product_name": "Kredittkort",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "no.sparebank_1.mastercard.kredittkort.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.5aaf8c989487"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

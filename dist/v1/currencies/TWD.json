@@ -1,0 +1,264 @@
+{
+  "currency": "TWD",
+  "excluded": [
+    {
+      "billing_currency": "TWD",
+      "entry_id": "tw.taipei_fubon.variante_a_identificar.a_confirmar",
+      "issuer_id": "tw.taipei_fubon",
+      "market_iso": "TW",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET e APIs: Open API do Taipei Fubon (public_info_OpenAPI.htm, HTTP 200) cobre apenas 2 TSPs sem tarifas de cartão; 3 PDFs oficiais (incl. termos vigentes jan/2026, GET HTTP 200) fixam 0,5% do emissor mas deixam a parcela da bandeira flutuante sem total fixo.",
+      "source_ids": [
+        "src.02140c8fd915",
+        "src.8d200aafccd9",
+        "src.f4573dff22a8"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "A FAQ informa 1% da rede e 0,5% do emissor para compra internacional. Para a CUBE Visa com fatura TWD, o contrato fixa 0,5% do banco e limite total de 1,5%; verificar a parcela da rede na operação, inclusive para pagamentos processados fora de Taiwan em TWD.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.cathay_united",
+      "market_iso": "TW",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.cathay_united.cube_signature",
+      "product_name": "CUBE Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.cathay_united.visa.cube_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.06db272e6f1b",
+        "src.913e4c492c25",
+        "src.f16e79be23bc"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "1,5% nas compras internacionais abrangidas: 1% da Visa e 0,5% da CTBC sobre o equivalente em TWD. O emissor também prevê cobrança em certos pagamentos transfronteiriços denominados em TWD.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.ctbc",
+      "market_iso": "TW",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.ctbc.line_pay_infinite",
+      "product_name": "LINE Pay Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.ctbc.visa.line_pay_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.133cff6c8781",
+        "src.878882c0a867"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "1,5% nas compras internacionais abrangidas: 1% da Visa e 0,5% da CTBC sobre o equivalente em TWD. O emissor também prevê cobrança em certos pagamentos transfronteiriços denominados em TWD.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.ctbc",
+      "market_iso": "TW",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.ctbc.line_pay_signature",
+      "product_name": "LINE Pay Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.ctbc.visa.line_pay_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.133cff6c8781",
+        "src.878882c0a867"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "Na emissão com fatura TWD, tarifa de 1,5% na compra liquidada em moeda estrangeira pela rede JCB. Verificar separadamente eventual benefício ou contrato em duas moedas.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.e_sun",
+      "market_iso": "TW",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.e_sun.kumamon",
+      "product_name": "Kumamon",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.e_sun.jcb.kumamon.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2e2d3b225a29",
+        "src.46d4f3f475b1"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "Para compra internacional com o cartão, o banco divulga tarifa de 1,5%. Usar câmbio efetivo para TWD e distinguir a isenção no meio de pagamento Taishin Pay+ quando elegível.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.taishin",
+      "market_iso": "TW",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.taishin.richart",
+      "product_name": "Richart 晶緻卡",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.taishin.jcb.richart.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7059418a28da",
+        "src.e5f40b8e3856"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "Para compra internacional com o cartão, o banco divulga tarifa de 1,5%. Usar câmbio efetivo para TWD e distinguir a isenção no meio de pagamento Taishin Pay+ quando elegível.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.taishin",
+      "market_iso": "TW",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.taishin.richart_business_titanium",
+      "product_name": "Richart Business Titanium",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.taishin.mastercard.richart_business_titanium.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7059418a28da",
+        "src.e5f40b8e3856"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TWD",
+      "condition_summary": "Para compra internacional com o cartão, o banco divulga tarifa de 1,5%. Usar câmbio efetivo para TWD e distinguir a isenção no meio de pagamento Taishin Pay+ quando elegível.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "tw.taishin",
+      "market_iso": "TW",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "tw.taishin.richart_business_signature",
+      "product_name": "Richart Business Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tw.taishin.visa.richart_business_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7059418a28da",
+        "src.e5f40b8e3856"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

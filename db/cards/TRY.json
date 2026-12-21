@@ -1,0 +1,153 @@
+{
+  "currency": "TRY",
+  "excluded": [
+    {
+      "billing_currency": "TRY",
+      "entry_id": "tr.garanti_bbva.variante_a_identificar.a_confirmar",
+      "issuer_id": "tr.garanti_bbva",
+      "market_iso": "TR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: FAQ oficial garantibbva.com.tr (GET OK) informa conversão pelo câmbio de venda de balcão intradiário do banco mais comissão em formato de teto ('% 3 oranına kadar'), sem markup fixo.",
+      "source_ids": [
+        "src.96314b99e84f"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "TRY",
+      "entry_id": "tr.is_bankas.variante_a_identificar.a_confirmar",
+      "issuer_id": "tr.is_bankas",
+      "market_iso": "TR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato oficial KREDI-KARTI-SOZ_v8.3.pdf (Cl. K.5.a, pp. 12-13, GET OK) fixa conversão pelo câmbio de venda de balcão do banco acrescido apenas de teto ('%3’e kadar marj'), sem markup fixo.",
+      "source_ids": [
+        "src.1f65168a08f6"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "TRY",
+      "entry_id": "tr.qnb.variante_a_identificar.a_confirmar",
+      "issuer_id": "tr.qnb",
+      "market_iso": "TR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: QNB Turquia converte faturas em TRY pela taxa de venda intradiária própria na data de compensação sem markup percentual fixo publicado nem série pública dedicada de cartão.",
+      "source_ids": [
+        "src.c1ae1a25c546"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "TRY",
+      "entry_id": "tr.yap_kredi.variante_a_identificar.a_confirmar",
+      "issuer_id": "tr.yap_kredi",
+      "market_iso": "TR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Yapı Kredi / Worldcard define o câmbio de cartão apenas como teto de até 3% ('%3'e varan oranda fazlası') sobre o câmbio TCMB do dia útil anterior, sem markup fixo.",
+      "source_ids": [
+        "src.b23b881e30ce"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "TRY",
+      "entry_id": "tr.ziraat.variante_a_identificar.a_confirmar",
+      "issuer_id": "tr.ziraat",
+      "market_iso": "TR",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: FAQ oficial ziraatbank.com.tr (GET OK) informa conversão pelo câmbio de venda USD do banco no instante de carga do arquivo de compensação ('takas dosyasının yükleme anındaki USD döviz satış kuru'), sem série pública de cartão nem markup fixo.",
+      "source_ids": [
+        "src.99a35bfeda38"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "TRY",
+      "condition_summary": "Compra à vista sem DCC ou saque, com opção de fatura em TRY. Compras fora de USD convertem primeiro para USD pela taxa Mastercard acrescida de 0,85%. O valor em USD converte para TRY na data de lançamento no banco pelo câmbio de venda de balcão do Akbank (gişe satış döviz kuru, publicado em akbank.com) acrescido de 2% (cláusula 4.2.23 e tabela Faiz ve Ücretler). Exclui faturas optadas em USD ou EUR.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "tr.akbank",
+      "market_iso": "TR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "tr.akbank.axess",
+      "product_name": "Axess",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tr.akbank.mastercard.axess.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.115f03028e43",
+        "src.1f4044f86d9b",
+        "src.eb468e7bf84d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "TRY",
+      "condition_summary": "Compra à vista sem DCC ou saque, com opção de fatura em TRY. Compras fora de USD convertem primeiro para USD pela taxa Visa acrescida de 0,85%. O valor em USD converte para TRY na data de lançamento no banco pelo câmbio de venda de balcão do Akbank (gişe satış döviz kuru, publicado em akbank.com) acrescido de 2% (cláusula 4.2.23 e tabela Faiz ve Ücretler). Exclui faturas optadas em USD ou EUR.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "tr.akbank",
+      "market_iso": "TR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "tr.akbank.axess",
+      "product_name": "Axess",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "tr.akbank.visa.axess.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.115f03028e43",
+        "src.1f4044f86d9b",
+        "src.eb468e7bf84d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

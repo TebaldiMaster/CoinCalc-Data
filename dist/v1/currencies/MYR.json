@@ -1,0 +1,306 @@
+{
+  "currency": "MYR",
+  "excluded": [
+    {
+      "billing_currency": "MYR",
+      "entry_id": "my.cimb.variante_a_identificar.a_confirmar",
+      "issuer_id": "my.cimb",
+      "market_iso": "MY",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após encerramento da 05.05: todos os portais e PDFs oficiais de PDS em cimb.com.my / cimb.com retornam HTTP 403 WAF sem espelho público ou API regulatória alternativa.",
+      "source_ids": [
+        "src.a439a8f0a242"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MYR",
+      "entry_id": "my.hong_leong_bank.im.visa",
+      "issuer_id": "my.hong_leong_bank",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "network_label": "Visa",
+      "product_name": "I’m",
+      "reason_summary": "Indisponível após encerramento da 05.05: BNM Open API em Cloudflare e todos os PDS/páginas em hlb.com.my (incl. ImCard/hlb-product-disclosure-sheet-en.pdf) bloqueados em HTTP 567 WAF.",
+      "source_ids": [
+        "src.8a861cbc2300",
+        "src.db40f5873e8b"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "1% da Mastercard sobre a conversão para MYR. A margem adicional de 1% do banco é dispensada para I’m. Regra para pagamento em moeda estrangeira, fora de DCC.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.hong_leong_bank",
+      "market_iso": "MY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.hong_leong_bank.im",
+      "product_name": "I’m",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.hong_leong_bank.mastercard.im.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ef29e9f40396",
+        "src.f8bf738f961c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Maybank 2 Gold, componente American Express do par. Fator de 2,5% sobre o valor convertido; transações não USD passam por USD antes de MYR.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.maybank",
+      "market_iso": "MY",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.maybank.maybank_2_gold",
+      "product_name": "Maybank 2 Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.maybank.amex.maybank_2_gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1e75ff05086e",
+        "src.7fbf364d7b17"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Adicional de 1,25% sobre o montante convertido em MYR pela rede para compras em moeda estrangeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.25",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.public_bank",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.public_bank.pb_visa_signature",
+      "product_name": "PB Visa Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.public_bank.visa.pb_visa_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.07090131172b",
+        "src.789fe4facedd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Compra no exterior em moeda estrangeira: conversão pela taxa determinada por Visa ou Mastercard e encargo administrativo de 1%, conforme a ficha de custos atualizada em dezembro de 2026. Preços de saques e DCC são distintos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.rhb",
+      "market_iso": "MY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.rhb.world",
+      "product_name": "World",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.rhb.mastercard.world.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ed395d2d184"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Compra no exterior em moeda estrangeira: conversão pela taxa determinada por Visa ou Mastercard e encargo administrativo de 1%, conforme a ficha de custos atualizada em dezembro de 2026. Preços de saques e DCC são distintos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.rhb",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.rhb.premier_infinite",
+      "product_name": "Premier Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.rhb.visa.premier_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ed395d2d184"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Compra no exterior em moeda estrangeira: conversão pela taxa determinada por Visa ou Mastercard e encargo administrativo de 1%, conforme a ficha de custos atualizada em dezembro de 2026. Preços de saques e DCC são distintos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.rhb",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.rhb.shell",
+      "product_name": "Shell",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.rhb.visa.shell.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ed395d2d184"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Compra no exterior em moeda estrangeira: conversão pela taxa determinada por Visa ou Mastercard e encargo administrativo de 1%, conforme a ficha de custos atualizada em dezembro de 2026. Preços de saques e DCC são distintos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.rhb",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.rhb.visa_infinite",
+      "product_name": "Visa Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.rhb.visa.visa_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ed395d2d184"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MYR",
+      "condition_summary": "Compra no exterior em moeda estrangeira: conversão pela taxa determinada por Visa ou Mastercard e encargo administrativo de 1%, conforme a ficha de custos atualizada em dezembro de 2026. Preços de saques e DCC são distintos.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "my.rhb",
+      "market_iso": "MY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "my.rhb.visa_signature",
+      "product_name": "Visa Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "my.rhb.visa.visa_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6ed395d2d184"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

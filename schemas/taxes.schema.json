@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://coincalc.dev/schemas/v1/taxes.schema.json",
+  "title": "CoinCalc-Data Taxes v1",
+  "type": "object",
+  "required": ["schema_version", "tax_catalog_version", "rules"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "tax_catalog_version": { "type": "string" },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["tax_rule_id", "revision", "market_iso", "tax_code", "name", "sphere", "rate_pct", "tax_base", "status"],
+        "properties": {
+          "tax_rule_id": { "type": "string" },
+          "revision": { "type": "integer", "minimum": 1 },
+          "market_iso": { "type": "string", "pattern": "^[A-Z]{2}$" },
+          "tax_code": { "type": "string" },
+          "name": { "type": "string" },
+          "sphere": { "type": "string", "enum": ["federal", "national"] },
+          "rate_pct": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$" },
+          "tax_base": { "type": "string", "enum": ["converted_plus_markup", "markup_only", "principal_only"] },
+          "valid_from": { "type": ["string", "null"] },
+          "valid_until": { "type": ["string", "null"] },
+          "status": { "type": "string", "enum": ["active", "revoked", "scheduled"] }
+        }
+      }
+    }
+  }
+}

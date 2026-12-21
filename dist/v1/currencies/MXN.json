@@ -1,0 +1,165 @@
+{
+  "currency": "MXN",
+  "excluded": [
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.banamex.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.banamex",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato de cartão de crédito define apenas o teto regulatório da Circular 34/2010 ('no podrá exceder de 1.005 × FIX') com provedor de preços autorizado, sem fórmula fixa nem série pública.",
+      "source_ids": [
+        "src.87a9d95ef7a6"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.bancoppel.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.bancoppel",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato múltiplo (Seção 2.3.5) define apenas teto regulatório ('no puede exceder de 1.01 × tipo de cambio Banxico') sobre taxa própria não publicada (PDF direto em HTTP 403).",
+      "source_ids": [
+        "src.5e4667418bee"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.banorte.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.banorte",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: clausulado de cartão de crédito segue apenas o teto regulatório da Circular 34/2010 ('no podrá exceder de 1.005 × FIX') com provedor de preços contratado pelo banco, sem fórmula fixa.",
+      "source_ids": [
+        "src.679698b7149c"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.bbva.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.bbva",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato oficial Azul.pdf (Cl. Séptima, GET OK) define apenas o teto regulatório da Circular 34/2010 ('no excederá de 1.005 × FIX' do Banxico) e provedor de preços interno, sem fórmula fixa nem série pública.",
+      "source_ids": [
+        "src.7afd7a19d249"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.plata.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.plata",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: Contrato25.pdf e Banco Plata contract.pdf (ambos GET OK) usam taxas interbancárias/provedor de preços discricionários sujeitos apenas a teto ('no podrá exceder de 1 ×' / '1.005 × FIX'), sem fórmula fixa.",
+      "source_ids": [
+        "src.ceb7f70eabe8",
+        "src.fb52165ec263"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "billing_currency": "MXN",
+      "entry_id": "mx.santander.variante_a_identificar.a_confirmar",
+      "issuer_id": "mx.santander",
+      "market_iso": "MX",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após revisão com GET: contrato oficial MX.OB.CREDIT.CARD.GOLD.CONTRATO.pdf (Cl. 3.3, GET OK) define apenas o teto da Circular 34/2010 ('no excederá de 1.005 × FIX') e provedor de preços do banco, sem fórmula fixa.",
+      "source_ids": [
+        "src.d2f1b3df87c6"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "MXN",
+      "condition_summary": "Mercado Pago Visa crédito. O emissor confirma 0% de comissão por uso no exterior. Exigir a taxa efetiva de conversão para MXN.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "mx.mercado_pago",
+      "market_iso": "MX",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "mx.mercado_pago.credito",
+      "product_name": "Crédito",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "mx.mercado_pago.visa.credito.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c11a2bbccb25"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "MXN",
+      "condition_summary": "0% adicional do Nu. Conversão Mastercard para MXN no processamento pelo comércio.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "mx.nu",
+      "market_iso": "MX",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "mx.nu.moradita_credito",
+      "product_name": "Moradita crédito",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "mx.nu.mastercard.moradita_credito.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.ac7c8f61c3d7"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

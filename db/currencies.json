@@ -1,0 +1,368 @@
+[
+  {
+    "currency_code": "AED",
+    "has_verified_cards": true,
+    "markets": [
+      "AE"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "ARS",
+    "has_verified_cards": true,
+    "markets": [
+      "AR"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "AUD",
+    "has_verified_cards": true,
+    "markets": [
+      "AU"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "BRL",
+    "has_verified_cards": true,
+    "markets": [
+      "BR"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "CAD",
+    "has_verified_cards": true,
+    "markets": [
+      "CA"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "CHF",
+    "has_verified_cards": true,
+    "markets": [
+      "CH",
+      "LI"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "CLP",
+    "has_verified_cards": true,
+    "markets": [
+      "CL"
+    ],
+    "minor_units": 0,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "CNY",
+    "has_verified_cards": true,
+    "markets": [
+      "CN"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "COP",
+    "has_verified_cards": true,
+    "markets": [
+      "CO"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "CZK",
+    "has_verified_cards": true,
+    "markets": [
+      "CZ"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "DKK",
+    "has_verified_cards": true,
+    "markets": [
+      "DK"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "EUR",
+    "has_verified_cards": true,
+    "markets": [
+      "AT",
+      "BE",
+      "BG",
+      "CY",
+      "DE",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PT",
+      "SI",
+      "SK"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "GBP",
+    "has_verified_cards": true,
+    "markets": [
+      "GB"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "HKD",
+    "has_verified_cards": true,
+    "markets": [
+      "HK"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "HUF",
+    "has_verified_cards": true,
+    "markets": [
+      "HU"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "IDR",
+    "has_verified_cards": false,
+    "markets": [
+      "ID"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "ILS",
+    "has_verified_cards": true,
+    "markets": [
+      "IL"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "INR",
+    "has_verified_cards": true,
+    "markets": [
+      "IN"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "JPY",
+    "has_verified_cards": true,
+    "markets": [
+      "JP"
+    ],
+    "minor_units": 0,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "KRW",
+    "has_verified_cards": true,
+    "markets": [
+      "KR"
+    ],
+    "minor_units": 0,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "MXN",
+    "has_verified_cards": true,
+    "markets": [
+      "MX"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "MYR",
+    "has_verified_cards": true,
+    "markets": [
+      "MY"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "NOK",
+    "has_verified_cards": true,
+    "markets": [
+      "NO"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "NZD",
+    "has_verified_cards": true,
+    "markets": [
+      "NZ"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "PEN",
+    "has_verified_cards": true,
+    "markets": [
+      "PE"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "PHP",
+    "has_verified_cards": true,
+    "markets": [
+      "PH"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "PLN",
+    "has_verified_cards": true,
+    "markets": [
+      "PL"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "PYG",
+    "has_verified_cards": true,
+    "markets": [
+      "PY"
+    ],
+    "minor_units": 0,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "RUB",
+    "has_verified_cards": false,
+    "markets": [
+      "RU"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "SAR",
+    "has_verified_cards": true,
+    "markets": [
+      "SA"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "SEK",
+    "has_verified_cards": true,
+    "markets": [
+      "SE"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "SGD",
+    "has_verified_cards": true,
+    "markets": [
+      "SG"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "THB",
+    "has_verified_cards": true,
+    "markets": [
+      "TH"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "TRY",
+    "has_verified_cards": true,
+    "markets": [
+      "TR"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "TWD",
+    "has_verified_cards": true,
+    "markets": [
+      "TW"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "USD",
+    "has_verified_cards": true,
+    "markets": [
+      "EC",
+      "PA",
+      "SV",
+      "US"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "UYU",
+    "has_verified_cards": true,
+    "markets": [
+      "UY"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  },
+  {
+    "currency_code": "ZAR",
+    "has_verified_cards": true,
+    "markets": [
+      "ZA"
+    ],
+    "minor_units": 2,
+    "rounding_mode": "half_even"
+  }
+]

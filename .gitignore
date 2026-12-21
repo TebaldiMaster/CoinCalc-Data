@@ -1,0 +1,21 @@
+# Private secrets, credentials, signing keys, and raw third-party documents
+private/*
+!private/.gitkeep
+!private/README.md
+
+# Raw downloaded third-party artifacts (never redistribute)
+*.pdf
+*.html
+*.htm
+*.xls
+*.xlsx
+
+# Environment, keys, temporary signatures, Python caches
+.env
+.env.*
+*.key
+*.pem
+*.sig.tmp
+__pycache__/
+*.pyc
+.venv/

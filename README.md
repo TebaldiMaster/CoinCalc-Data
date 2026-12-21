@@ -1,0 +1,19 @@
+# CoinCalc-Data
+
+Normalized, versioned card FX and tax catalog repository for **CoinCalc** (`v0.5.3+`), decoupled from application binary releases.
+
+## Structure
+
+- `db/` — Normalized 3NF source tables (`networks.json`, `currencies.json`, `markets.json`, `taxes.json`, `sources.json`, `issuers.json`, and 38 `cards/<CUR>.json` shards)
+- `schemas/` — JSON Schema Draft 2020-12 contracts
+- `tools/` — Python 3 stdlib-only importer (`import_from_0505.py`), canonical compiler (`build_catalog.py`), and strict validator (`validate_catalog.py`)
+- `dist/v1/` — Compiled distribution artifacts (`manifest.json`, `metadata.json`, `taxes.json`, `currencies/<CUR>.json`)
+- `docs/` — [Schema & ER](docs/schema-and-database.md), [Rust Contract](docs/rust-reader-contract.md), [Permissions & Boundaries](docs/permissions-and-boundaries.md), [Release Policy](docs/release-policy.md)
+- `private/` — Gitignored boundary for secrets, signing keys, and raw third-party documents
+
+## Build & Validate
+
+```bash
+python3 tools/build_catalog.py
+python3 tools/validate_catalog.py
+```

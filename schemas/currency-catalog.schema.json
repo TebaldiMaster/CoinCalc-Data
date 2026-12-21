@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://coincalc.dev/schemas/v1/currency-catalog.schema.json",
+  "title": "CoinCalc-Data Currency Catalog Shard v1",
+  "type": "object",
+  "required": ["schema_version", "currency", "rules", "excluded"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+    "rules": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["rule_id", "revision", "issuer_id", "market_iso", "billing_currency", "network_id", "product_id", "product_name", "operation", "fx_model", "tax_rule_ids", "scheduled_revisions", "status", "verified_at", "source_ids", "reuse_permission"],
+        "properties": {
+          "rule_id": { "type": "string" },
+          "revision": { "type": "integer", "minimum": 1 },
+          "issuer_id": { "type": "string" },
+          "market_iso": { "type": "string", "pattern": "^[A-Z]{2}$" },
+          "billing_currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
+          "network_id": { "type": "string" },
+          "operation": { "type": "string", "const": "credit_spot_purchase" },
+          "status": { "type": "string", "const": "verified" }
+        }
+      }
+    },
+    "excluded": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["entry_id", "issuer_id", "market_iso", "billing_currency", "product_name", "status", "reason_summary", "source_ids", "verified_at"],
+        "properties": {
+          "status": { "type": "string", "enum": ["unavailable", "sanctioned"] }
+        }
+      }
+    }
+  }
+}

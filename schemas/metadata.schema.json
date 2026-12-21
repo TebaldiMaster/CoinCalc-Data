@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://coincalc.dev/schemas/v1/metadata.schema.json",
+  "title": "CoinCalc-Data Metadata v1",
+  "type": "object",
+  "required": ["schema_version", "networks", "currencies", "markets", "issuers", "sources"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "networks": { "type": "array" },
+    "currencies": { "type": "array" },
+    "markets": { "type": "array" },
+    "issuers": { "type": "array" },
+    "sources": { "type": "array" }
+  }
+}

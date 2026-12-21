@@ -1,0 +1,686 @@
+{
+  "currency": "UYU",
+  "excluded": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão para esta categoria segundo o tarifário BBVA Uruguai de setembro de 2026. A cotação de liquidação, quando houver conversão, é separada.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.mastercard.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: comissão de 3% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.internacional",
+      "product_name": "Internacional",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.mastercard.internacional.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.oro",
+      "product_name": "Oro",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.mastercard.oro.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.mastercard.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão para esta categoria segundo o tarifário BBVA Uruguai de setembro de 2026. A cotação de liquidação, quando houver conversão, é separada.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: comissão de 3% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.internacional",
+      "product_name": "Internacional",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.visa.internacional.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.bbva",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.bbva.oro",
+      "product_name": "Oro",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.bbva.visa.oro.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0b35851e31fb",
+        "src.0d16df06b2dd",
+        "src.6cc6ff267c7c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão segundo a exceção expressa para a categoria no tarifário BROU. A conversão da compra, quando necessária, depende da cotação de liquidação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.brou",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.brou.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.brou.mastercard.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.32bfff923800",
+        "src.5b15599eec36",
+        "src.94b2cb5f05ca",
+        "src.eb79d6f76d14"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão segundo a exceção expressa para a categoria no tarifário BROU. A conversão da compra, quando necessária, depende da cotação de liquidação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.brou",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.brou.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.brou.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.32bfff923800",
+        "src.5b15599eec36",
+        "src.94b2cb5f05ca",
+        "src.eb79d6f76d14"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão segundo a exceção expressa para a categoria no tarifário BROU. A conversão da compra, quando necessária, depende da cotação de liquidação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.brou",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.brou.oro",
+      "product_name": "Oro",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.brou.visa.oro.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.32bfff923800",
+        "src.5b15599eec36",
+        "src.94b2cb5f05ca",
+        "src.eb79d6f76d14"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: 0% de comissão segundo a exceção expressa para a categoria no tarifário BROU. A conversão da compra, quando necessária, depende da cotação de liquidação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "uy.brou",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.brou.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.brou.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.32bfff923800",
+        "src.5b15599eec36",
+        "src.94b2cb5f05ca",
+        "src.eb79d6f76d14"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: recargo de 3% mais IVA. A cotação da operação é separada. O acréscimo cambial publicado para Visa não se aplica automaticamente à Mastercard.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.itau",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.itau.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.itau.mastercard.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7988b487dc30"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Condições padrão com vigência em dezembro de 2026. Compra no exterior: recargo de 3% mais IVA. Transação em moeda estrangeira: acréscimo de 3% à taxa de conversão Visa Internacional. As duas parcelas têm bases distintas. Verificar eventuais benefícios contratuais.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.itau",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.itau.infinite",
+      "product_name": "Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.itau.visa.infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7988b487dc30"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Condições padrão com vigência em dezembro de 2026. Compra no exterior: recargo de 3% mais IVA. Transação em moeda estrangeira: acréscimo de 3% à taxa de conversão Visa Internacional. As duas parcelas têm bases distintas. Verificar eventuais benefícios contratuais.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.itau",
+      "market_iso": "UY",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.itau.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.itau.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7988b487dc30"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Para compra no exterior pela rede Mastercard, 2% administrativos mais IVA sobre a comissão. Apurar separadamente seguro de saldo, se aplicável, e conversão da fatura.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.oca",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.oca.tarjeta_de_credito_oca",
+      "product_name": "Tarjeta de crédito OCA",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.oca.mastercard.tarjeta_de_credito_oca.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.abc92de685e3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior com recargo do produto de 0%. Em transação em moeda diferente de USD, o manual prevê acréscimo de 3% sobre a taxa de câmbio. A conversão posterior para UYU, quando necessária, depende da cotação aplicável à fatura.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.santander",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.santander.black_private_banking",
+      "product_name": "Black Private Banking",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.santander.mastercard.black_private_banking.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0fa2145a59f1",
+        "src.df29b26cfa55"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior com recargo do produto de 0%. Em transação em moeda diferente de USD, o manual prevê acréscimo de 3% sobre a taxa de câmbio. A conversão posterior para UYU, quando necessária, depende da cotação aplicável à fatura.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "tiered",
+        "markup_pct": null,
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.santander",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.santander.black_select",
+      "product_name": "Black Select",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.santander.mastercard.black_select.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.0fa2145a59f1",
+        "src.df29b26cfa55"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: recargo de 3% mais IVA. A regra publicada confirma a comissão, separada do câmbio da operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.scotiabank",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.scotiabank.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.scotiabank.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3df81dee7f57",
+        "src.d7a3c8f889ed"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "UYU",
+      "condition_summary": "Compra no exterior: recargo de 3% mais IVA. A regra publicada confirma a comissão, separada do câmbio da operação. A página do produto informa essa tarifa para compras no exterior. O aviso de 2025 confirma expressamente a Argentina.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "uy.scotiabank",
+      "market_iso": "UY",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "uy.scotiabank.internacional",
+      "product_name": "Internacional",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "uy.scotiabank.mastercard.internacional.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3df81dee7f57",
+        "src.d7a3c8f889ed"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [
+        "uy.iva.fx_fee"
+      ],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}

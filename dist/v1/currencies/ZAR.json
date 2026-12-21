@@ -1,0 +1,252 @@
+{
+  "currency": "ZAR",
+  "excluded": [
+    {
+      "billing_currency": "ZAR",
+      "entry_id": "za.fnb_firstrand.variante_a_identificar.a_confirmar",
+      "issuer_id": "za.fnb_firstrand",
+      "market_iso": "ZA",
+      "network_id": null,
+      "network_label": "A confirmar",
+      "product_name": "Variante a identificar",
+      "reason_summary": "Indisponível após encerramento da 05.05: portais de tarifas de fnb.co.za redirecionam para Radware/ShieldSquare WAF (validate.perfdrive.com) sem PDF público alternativo 2026-2027 acessível.",
+      "source_ids": [
+        "src.3a8d17e4ae87",
+        "src.aa9f2a1fed6d"
+      ],
+      "status": "unavailable",
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.50",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "za.absa",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.absa.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.absa.visa.gold.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "2.75",
+          "note": "Absa 2027 Pricing Brochure Note 7",
+          "revision": 2,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "source_ids": [
+        "src.181992004fa9",
+        "src.2c723942a162",
+        "src.64d04fbcce67"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2026-12-31",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.50",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "za.absa",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.absa.premium",
+      "product_name": "Premium",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.absa.visa.premium.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "2.75",
+          "note": "Absa 2027 Pricing Brochure Note 7",
+          "revision": 2,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "source_ids": [
+        "src.181992004fa9",
+        "src.2c723942a162",
+        "src.64d04fbcce67"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2026-12-31",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.50",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "za.absa",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.absa.student",
+      "product_name": "Student",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.absa.visa.student.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "2.75",
+          "note": "Absa 2027 Pricing Brochure Note 7",
+          "revision": 2,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "source_ids": [
+        "src.181992004fa9",
+        "src.2c723942a162",
+        "src.64d04fbcce67"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2026-12-31",
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "O emissor informa 0% de tarifa de conversão para compras internacionais no cartão de crédito Mastercard. Usar o câmbio efetuado na operação e separar DCC.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.capitec",
+      "market_iso": "ZA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.capitec.capitec_credit_card",
+      "product_name": "Capitec Credit Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.capitec.mastercard.capitec_credit_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7d340538977f",
+        "src.884c05eb482b"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "American Express Gold pessoal. Tarifa de conversão de 2% na compra estrangeira segundo a FAQ dos cartões de crédito Nedbank. Exigir câmbio efetivo para ZAR.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.nedbank",
+      "market_iso": "ZA",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.nedbank.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.nedbank.amex.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.09049ececf37",
+        "src.2d1562f7ab14"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "2,75% do valor em ZAR para compra com prestador fora da África do Sul, inclusive online. Confirmar a conversão na data aplicável e separar DCC.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.75",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.standard_bank",
+      "market_iso": "ZA",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.standard_bank.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.standard_bank.mastercard.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.7390fffcbaa1",
+        "src.9f7ea2d002b5"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2026-12-21"
+    }
+  ],
+  "schema_version": 1
+}
