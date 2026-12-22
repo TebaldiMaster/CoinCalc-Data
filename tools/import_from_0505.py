@@ -201,6 +201,9 @@ def detect_tax_ids(iso: str, cond: str) -> list[str]:
 
 
 def main() -> None:
+    # The CSV predates the reviews made directly in db/, so a second import would undo them.
+    if any(DB_DIR.rglob("*.json")):
+        raise SystemExit(f"{DB_DIR} already has a catalog. This importer only creates the first one: edit db/ instead.")
     with SOURCE_CSV.open("r", encoding="utf-8-sig", newline="") as f:
         raw_rows = list(csv.DictReader(f, delimiter=";"))
     assert len(raw_rows) == 724, f"Expected 724 rows, got {len(raw_rows)}"
