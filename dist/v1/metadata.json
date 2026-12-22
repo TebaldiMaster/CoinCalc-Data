@@ -4462,6 +4462,16 @@
       "url": "https://blog.nubank.com.br/dolar-ptax-o-que-e-e-como-funciona/"
     },
     {
+      "access_mode": "search_excerpt",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.1d819de3f9d4",
+      "url": "https://wise.com/ph/blog/transfer-wise-to-gcash"
+    },
+    {
       "access_mode": "direct_html_200",
       "collector_category": "issuer_tariff_weekly",
       "domain": "alfabank.ru",
@@ -5092,6 +5102,16 @@
       "url": "https://www.nab.com.au/personal/international-banking/international-transaction-fee"
     },
     {
+      "access_mode": "search_excerpt",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.300706247725",
+      "url": "https://wise.com/ph/send-money/?sourceAmount=2000&sourceCurrency=PHP&targetCurrency=GBP"
+    },
+    {
       "access_mode": "direct_html_200",
       "collector_category": "issuer_tariff_weekly",
       "domain": "www.bankfab.com",
@@ -5472,6 +5492,16 @@
       "url": "https://www.westpac.com.au/faq/digital-card/"
     },
     {
+      "access_mode": "search_excerpt",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.4306ada4b930",
+      "url": "https://wise.com/us/send-money/send-money-to-the-usa-from-mexico"
+    },
+    {
       "access_mode": "direct_pdf_200",
       "collector_category": "issuer_tariff_weekly",
       "domain": "www.globalbank.com.pa",
@@ -5750,6 +5780,16 @@
       "reuse_permission": "factual_citation_only",
       "source_id": "src.4b4c3e0f8868",
       "url": "https://dcard.docomo.ne.jp/std/info/correction20250901.html"
+    },
+    {
+      "access_mode": "direct_html_200",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.4b9947e0bbf3",
+      "url": "https://wise.com/in/blog/how-does-wise-work"
     },
     {
       "access_mode": "direct_pdf_200",
@@ -6452,6 +6492,16 @@
       "url": "https://www.bbva.es/personas/productos/tarjetas/platinum-alto-valor-banca-privada.html"
     },
     {
+      "access_mode": "direct_html_200",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.5d8bd47a3d40",
+      "url": "https://wise.com/in/pricing/receive"
+    },
+    {
       "access_mode": "direct_pdf_200",
       "collector_category": "issuer_tariff_weekly",
       "domain": "www.bancoppel.com",
@@ -6870,6 +6920,16 @@
       "reuse_permission": "factual_citation_only",
       "source_id": "src.6d9a3e9559a3",
       "url": "https://www.bancofalabella.com.co/tasas-tarifas"
+    },
+    {
+      "access_mode": "direct_html_200",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.6db093e846cd",
+      "url": "https://wise.com/help/articles/2978077/paying-vat-for-the-uae"
     },
     {
       "access_mode": "direct_html_200",
@@ -7930,6 +7990,16 @@
       "reuse_permission": "factual_citation_only",
       "source_id": "src.8b2e60ba4bbb",
       "url": "https://www.bochkholdings.com/dam/boccreditcard/fee_schedule_en_20260816.pdf#page=1"
+    },
+    {
+      "access_mode": "search_excerpt",
+      "collector_category": "tax_regulation_6h",
+      "domain": "wise.com",
+      "kind": "official_html",
+      "last_verified_at": "2026-12-22",
+      "reuse_permission": "factual_citation_only",
+      "source_id": "src.8b501259eedd",
+      "url": "https://wise.com/mx/blog/monex-transferencias-internacionales"
     },
     {
       "access_mode": "direct_pdf_200",

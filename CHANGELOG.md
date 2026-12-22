@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Added the local taxes that Wise charges on its own fee and leaves out of its quote: `ae.vat.wise_fee`, `in.gst.wise_fee`, `mx.iva.wise_fee`, and `ph.vat.wise_fee`.
 - Added the permanent revocation register (`db/revocations.json`, published as `revocations.json`), optional `scheduled_revisions` for taxes and `unconfirmed_since` for card rules. Validity and revocation now follow the local date of the market, an ended tax has no tolerance, and an ended rule is reported until its next revision starts (`05.13`).
 - Fixed older rates replacing newer ones when a source alternates between answers, as Caixa does.
 - Added incremental versions per file, `tools/publish_release.py`, and `publish-catalog.yml` (record, sign, and release jobs, off until `05.25`), which replaces `sign-catalog.yml`. Removed run timestamps, delays, and failure durations from `rates/latest.json` and `incidents.json`, and `tax_catalog_version` from `taxes.json`, because they forced a new version without new data (`05.10`).

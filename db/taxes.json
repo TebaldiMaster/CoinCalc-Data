@@ -120,5 +120,76 @@
     "tax_rule_id": "ec.isd.intl",
     "valid_from": null,
     "valid_until": null
+  },
+  {
+    "market_iso": "AE",
+    "name": "Value Added Tax",
+    "notes": "Incide sobre a tarifa da Wise de quem envia dirhams. A cotação pública da Wise não inclui este imposto. Percentual informado pela Wise e conferido com um total publicado por ela.",
+    "rate_pct": "5.00",
+    "revision": 1,
+    "source_ids": [
+      "src.6db093e846cd"
+    ],
+    "sphere": "federal",
+    "status": "active",
+    "tax_base": "markup_only",
+    "tax_code": "VAT",
+    "tax_rule_id": "ae.vat.wise_fee",
+    "valid_from": null,
+    "valid_until": null
+  },
+  {
+    "market_iso": "IN",
+    "name": "Goods and Services Tax",
+    "notes": "Incide sobre a tarifa da Wise de quem envia rúpias. Percentual informado pela Wise só na página de recebimento. Não conferido: em 22/12/2026 a Wise não informava cotação a partir da rúpia.",
+    "rate_pct": "18.00",
+    "revision": 1,
+    "source_ids": [
+      "src.4b9947e0bbf3",
+      "src.5d8bd47a3d40"
+    ],
+    "sphere": "national",
+    "status": "active",
+    "tax_base": "markup_only",
+    "tax_code": "GST",
+    "tax_rule_id": "in.gst.wise_fee",
+    "valid_from": null,
+    "valid_until": null
+  },
+  {
+    "market_iso": "MX",
+    "name": "Impuesto al Valor Agregado",
+    "notes": "Incide sobre a tarifa da Wise de quem envia pesos mexicanos. A cotação pública da Wise não inclui este imposto. A Wise escreve apenas \"+ IVA\": o percentual foi deduzido dos totais publicados por ela.",
+    "rate_pct": "16.00",
+    "revision": 1,
+    "source_ids": [
+      "src.4306ada4b930",
+      "src.8b501259eedd"
+    ],
+    "sphere": "federal",
+    "status": "active",
+    "tax_base": "markup_only",
+    "tax_code": "IVA",
+    "tax_rule_id": "mx.iva.wise_fee",
+    "valid_from": null,
+    "valid_until": null
+  },
+  {
+    "market_iso": "PH",
+    "name": "Value Added Tax",
+    "notes": "Incide sobre a tarifa da Wise de quem envia pesos filipinos. A cotação pública da Wise não inclui este imposto. Percentual informado pela Wise e conferido com um exemplo publicado por ela.",
+    "rate_pct": "12.00",
+    "revision": 1,
+    "source_ids": [
+      "src.1d819de3f9d4",
+      "src.300706247725"
+    ],
+    "sphere": "national",
+    "status": "active",
+    "tax_base": "markup_only",
+    "tax_code": "VAT",
+    "tax_rule_id": "ph.vat.wise_fee",
+    "valid_from": null,
+    "valid_until": null
   }
 ]
