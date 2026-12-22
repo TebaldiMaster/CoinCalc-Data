@@ -52,6 +52,15 @@ def link_versions(manifest: dict, previous: dict, now: dt.datetime) -> dict:
     return manifest | {"catalog_version": version, "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
 
 
+def check_revocations_kept(previous: list[dict], current: list[dict]) -> None:
+    """A published revocation is permanent. A new revision of the rule is what allows its use again."""
+    lost = [r for r in previous if not any(
+        all(r[k] == c[k] for k in ("target_type", "target_id", "revoked_from")) for c in current
+    )]
+    if lost:
+        raise SystemExit("Published revocations cannot be removed or changed: " + ", ".join(r["target_id"] for r in lost))
+
+
 def main() -> None:
     networks = load_json(DB_DIR / "networks.json")
     currencies = load_json(DB_DIR / "currencies.json")
@@ -59,6 +68,11 @@ def main() -> None:
     issuers = load_json(DB_DIR / "issuers.json")
     sources = load_json(DB_DIR / "sources.json")
     taxes = load_json(DB_DIR / "taxes.json")
+
+    revocations = load_json(DB_DIR / "revocations.json")
+    published = DIST_DIR / "revocations.json"
+    if published.exists():
+        check_revocations_kept(load_json(published)["revocations"], revocations)
 
     files_index = {}
 
@@ -88,6 +102,14 @@ def main() -> None:
         "sha256": sha,
         "bytes": size,
         "record_count": len(taxes),
+    }
+
+    sha, size = write_canonical(published, {"schema_version": 1, "revocations": revocations})
+    files_index["revocations"] = {
+        "path": "revocations.json",
+        "sha256": sha,
+        "bytes": size,
+        "record_count": len(revocations),
     }
 
     ver_total = 0

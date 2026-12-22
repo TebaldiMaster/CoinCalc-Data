@@ -25,3 +25,12 @@
 | `confirmed_revocation` | `CC-DATA-010` | `SOURCE_RULE_REVOKED` | **No** (stop immediately) | No | **Yes** (`feedback_eligible: true`, `prompt_error_dialog: true`) |
 
 Duration for `read_failure` is computed by comparing timestamps in `state/collector_events.jsonl` and `state/collector_status.json` (`max(log_duration_hours, status_duration_hours)`).
+
+## Validity and Revocations (`05.13`)
+
+- `db/revocations.json` lists confirmed revocations: `target_type` (`card_rule` or `tax_rule`), `target_id`, `revoked_from` and `source_ids`. It is published as `revocations.json`.
+- The register is separate from the rules, so an old copy of a rule cannot hide a revocation. `tools/build_catalog.py` refuses to remove or change a published entry. Clients keep the union of every entry they have received.
+- Only a revision with `valid_from` on or after `revoked_from` can be used again.
+- `valid_until` is the last day in force. `unconfirmed_since` is the first day on which the source of a card rule could not be confirmed again. It is entered by hand: a failed download alone does not set it.
+- Both start the commercial tolerance in the client, three business days by default. It does not cover revocations or taxes.
+- Dates are local to the market of the rule (`timezone` in `markets.json`). The calculation is in the Rust core (`terms.rs`). No date comes from the time of a build, download or restore.

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Strict integrity validator for CoinCalc-Data db/ and dist/v1/."""
 
+import datetime as dt
 import hashlib
 import json
 import re
@@ -22,6 +23,11 @@ def check_decimal_str(val: object, ctx: str) -> None:
         return
     assert isinstance(val, str) and not isinstance(val, float), f"{ctx}: must be decimal str, got {type(val).__name__}={val!r}"
     assert DEC_RE.match(val), f"{ctx}: invalid decimal grammar {val!r}"
+
+
+def check_date(val: object, ctx: str) -> None:
+    if val is not None:
+        assert isinstance(val, str) and dt.date.fromisoformat(val).isoformat() == val, f"{ctx}: invalid date {val!r}"
 
 
 def main() -> None:
@@ -52,6 +58,11 @@ def main() -> None:
     for t in taxes.values():
         assert t["market_iso"] in markets, f"FK market missing in tax {t['tax_rule_id']}"
         check_decimal_str(t["rate_pct"], f"tax {t['tax_rule_id']}.rate_pct")
+        for key in ("valid_from", "valid_until"):
+            check_date(t[key], f"tax {t['tax_rule_id']}.{key}")
+        for sr in t.get("scheduled_revisions", []):
+            check_decimal_str(sr["rate_pct"], f"tax {t['tax_rule_id']}.scheduled_revisions.rate_pct")
+            check_date(sr["valid_from"], f"tax {t['tax_rule_id']}.scheduled_revisions.valid_from")
         for sid in t.get("source_ids", []):
             assert sid in sources, f"FK source {sid} missing in tax {t['tax_rule_id']}"
 
@@ -89,6 +100,8 @@ def main() -> None:
                 assert tid in taxes
             for sid in r["source_ids"]:
                 assert sid in sources
+            for key in ("valid_from", "valid_until", "verified_at", "unconfirmed_since"):
+                check_date(r.get(key), f"{r['rule_id']}.{key}")
             fx = r["fx_model"]
             check_decimal_str(fx["markup_pct"], f"{r['rule_id']}.markup_pct")
             check_decimal_str(fx["fixed_fee_amount"], f"{r['rule_id']}.fixed_fee_amount")
@@ -97,6 +110,7 @@ def main() -> None:
                 check_decimal_str(r["benefit"].get("effective_tax_pct"), f"{r['rule_id']}.benefit.effective_tax_pct")
             for sr in r["scheduled_revisions"]:
                 check_decimal_str(sr.get("markup_pct"), f"{r['rule_id']}.scheduled_revisions.markup_pct")
+                check_date(sr["valid_from"], f"{r['rule_id']}.scheduled_revisions.valid_from")
                 absa_sched_count += 1
             ver_count += 1
             if r["network_id"] == "elo":
@@ -119,6 +133,18 @@ def main() -> None:
             else:
                 unavail_count += 1
 
+    # The register outlives the rules, so an ID that is no longer in the catalog is fine.
+    revocations = load_json(DIST_DIR / "revocations.json")["revocations"]
+    revoked = {(r["target_type"], r["target_id"]) for r in revocations}
+    assert len(revocations) == len({(r["target_type"], r["target_id"], r["revoked_from"]) for r in revocations})
+    for r in revocations:
+        assert r["target_type"] in ("card_rule", "tax_rule")
+        assert r["revoked_from"], f"{r['target_id']}: revoked_from missing"
+        check_date(r["revoked_from"], f"{r['target_id']}.revoked_from")
+        assert r["source_ids"] and all(s in sources for s in r["source_ids"]), f"{r['target_id']}: revocation without a source"
+    for t in taxes.values():
+        assert t["status"] != "revoked" or ("tax_rule", t["tax_rule_id"]) in revoked, f"{t['tax_rule_id']} is not in the register"
+
     assert ver_count == 640, f"Expected 640 verified, got {ver_count}"
     assert unavail_count == 79, f"Expected 79 unavailable, got {unavail_count}"
     assert sanc_count == 5, f"Expected 5 sanctioned, got {sanc_count}"
@@ -127,7 +153,7 @@ def main() -> None:
     assert absa_sched_count == 3, f"Expected 3 scheduled_2027, got {absa_sched_count}"
 
     # Verify manifest SHA-256 & byte lengths
-    assert len(manifest["files"]) == 42, f"Expected 42 dist files, got {len(manifest['files'])}"
+    assert len(manifest["files"]) == 43, f"Expected 43 dist files, got {len(manifest['files'])}"
     for _, meta in manifest["files"].items():
         fp = DIST_DIR / meta["path"]
         raw = fp.read_bytes()

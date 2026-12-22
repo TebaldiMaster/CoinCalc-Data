@@ -21,6 +21,7 @@
           "billing_currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
           "network_id": { "type": "string" },
           "operation": { "type": "string", "const": "credit_spot_purchase" },
+          "unconfirmed_since": { "type": ["string", "null"], "format": "date" },
           "status": { "type": "string", "const": "verified" }
         }
       }

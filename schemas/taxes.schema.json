@@ -23,6 +23,18 @@
           "tax_base": { "type": "string", "enum": ["converted_plus_markup", "markup_only", "principal_only"] },
           "valid_from": { "type": ["string", "null"] },
           "valid_until": { "type": ["string", "null"] },
+          "scheduled_revisions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["revision", "rate_pct", "valid_from"],
+              "properties": {
+                "revision": { "type": "integer", "minimum": 2 },
+                "rate_pct": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$" },
+                "valid_from": { "type": "string", "format": "date" }
+              }
+            }
+          },
           "status": { "type": "string", "enum": ["active", "revoked", "scheduled"] }
         }
       }

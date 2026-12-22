@@ -7,6 +7,7 @@ import json
 import re
 from decimal import Decimal, InvalidOperation
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 DEC_RE = re.compile(r"^[0-9]+(\.[0-9]+)?$")
@@ -133,17 +134,28 @@ def make_incident(
     }
 
 
+def current_start(rule: dict, today: str) -> str:
+    """First day of the revision in force. Empty when it is unknown."""
+    starts = [rule.get("valid_from") or ""] + [s.get("valid_from") or "" for s in rule.get("scheduled_revisions") or []]
+    return max((s for s in starts if s <= today), default="")
+
+
+def has_ended(rule: dict, today: str) -> bool:
+    until = rule.get("valid_until")
+    return bool(until) and until < today and current_start(rule, today) <= until
+
+
 def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
     db_dir = root / "db"
     dist_dir = root / "dist" / "v1"
     state_dir = root / "state"
     now_dt = (now_dt or dt.datetime.now(dt.timezone.utc)).replace(microsecond=0)
     now_str = now_dt.isoformat().replace("+00:00", "Z")
-    today_str = now_dt.strftime("%Y-%m-%d")
 
     networks = {n["network_id"] for n in load_json(db_dir / "networks.json", [])}
     currencies = {c["currency_code"] for c in load_json(db_dir / "currencies.json", [])}
-    markets = {m["market_iso"] for m in load_json(db_dir / "markets.json", [])}
+    markets = {m["market_iso"]: m.get("timezone", "UTC") for m in load_json(db_dir / "markets.json", [])}
+    revocations = load_json(db_dir / "revocations.json", [])
     issuers = {i["issuer_id"]: i for i in load_json(db_dir / "issuers.json", [])}
     sources = {s["source_id"] for s in load_json(db_dir / "sources.json", [])}
     taxes_list = load_json(db_dir / "taxes.json", [])
@@ -152,6 +164,17 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
     collector_status = load_json(state_dir / "collector_status.json", {"feeds": {}})
     rates_latest = load_json(dist_dir / "rates" / "latest.json", {"feeds": {}})
     events_path = state_dir / "collector_events.jsonl"
+
+    def local_today(rule: dict) -> str:
+        return now_dt.astimezone(ZoneInfo(markets.get(rule.get("market_iso"), "UTC"))).strftime("%Y-%m-%d")
+
+    def revoked_on(target_type: str, target_id: str, rule: dict, today: str) -> str | None:
+        days = [
+            r["revoked_from"] for r in revocations
+            if (r["target_type"], r["target_id"]) == (target_type, target_id)
+            and current_start(rule, today) < r["revoked_from"] <= today
+        ]
+        return max(days, default=None)
 
     quarantined: list[dict] = []
     rules_by_issuer: dict[str, list[str]] = {}
@@ -170,10 +193,12 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
             for tid in r.get("tax_rule_ids") or []:
                 rules_by_tax.setdefault(tid, []).append(rid)
 
-            if r.get("status") == "revoked":
+            today_str = local_today(r)
+            revoked_day = revoked_on("card_rule", rid, r, today_str)
+            if r.get("status") == "revoked" or revoked_day:
                 quarantined.append(make_incident(
                     target_type="card_rule", target_id=rid, failure_class="confirmed_revocation",
-                    reason="card_rule_status_revoked", first_detected_at=now_str, last_checked_at=now_str,
+                    reason=f"revoked_from:{revoked_day}" if revoked_day else "card_rule_status_revoked", first_detected_at=now_str, last_checked_at=now_str,
                     failure_duration_hours=0.0, affected_issuer_ids=[iid] if iid else [], affected_rule_ids=[rid],
                 ))
                 continue
@@ -241,10 +266,10 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
                     reason="; ".join(issues), first_detected_at=now_str, last_checked_at=now_str,
                     failure_duration_hours=0.0, affected_issuer_ids=[iid] if iid else [], affected_rule_ids=[rid],
                 ))
-            elif vu and vu < today_str and not (r.get("scheduled_revisions") or []):
+            elif has_ended(r, today_str) or (r.get("unconfirmed_since") or "9999") <= today_str:
                 quarantined.append(make_incident(
                     target_type="card_rule", target_id=rid, failure_class="unconfirmed",
-                    reason=f"rule_validity_expired:{vu}", first_detected_at=now_str, last_checked_at=now_str,
+                    reason=f"rule_validity_expired:{vu}" if has_ended(r, today_str) else f"rule_unconfirmed_since:{r['unconfirmed_since']}", first_detected_at=now_str, last_checked_at=now_str,
                     failure_duration_hours=0.0, affected_issuer_ids=[iid] if iid else [], affected_rule_ids=[rid],
                 ))
             else:
@@ -254,10 +279,12 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
     valid_taxes = 0
     for t in taxes_list:
         tid = t.get("tax_rule_id") or "unknown_tax"
-        if t.get("status") == "revoked":
+        today_str = local_today(t)
+        revoked_day = revoked_on("tax_rule", tid, t, today_str)
+        if t.get("status") == "revoked" or revoked_day:
             quarantined.append(make_incident(
                 target_type="tax_rule", target_id=tid, failure_class="confirmed_revocation",
-                reason="tax_rule_status_revoked", first_detected_at=now_str, last_checked_at=now_str,
+                reason=f"revoked_from:{revoked_day}" if revoked_day else "tax_rule_status_revoked", first_detected_at=now_str, last_checked_at=now_str,
                 failure_duration_hours=0.0, affected_issuer_ids=[], affected_rule_ids=rules_by_tax.get(tid, []),
             ))
             continue
@@ -269,6 +296,13 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
                 reason="invalid_tax_rule_fields", first_detected_at=now_str, last_checked_at=now_str,
                 failure_duration_hours=0.0, affected_issuer_ids=[], affected_rule_ids=rules_by_tax.get(tid, []),
             ))
+        elif has_ended(t, today_str):
+            # The commercial tolerance does not cover taxes.
+            quarantined.append(make_incident(
+                target_type="tax_rule", target_id=tid, failure_class="unconfirmed",
+                reason=f"tax_validity_expired:{vu}", first_detected_at=now_str, last_checked_at=now_str,
+                failure_duration_hours=0.0, affected_issuer_ids=[], affected_rule_ids=rules_by_tax.get(tid, []),
+            ) | {"preserve_prior_data": False})
         else:
             valid_taxes += 1
 

@@ -49,6 +49,15 @@ pub struct TaxRule {
     pub valid_from: Option<String>,
     pub valid_until: Option<String>,
     pub status: String,
+    pub scheduled_revisions: Option<Vec<ScheduledTaxRevision>>,
+}
+
+// revocations.json: { "schema_version": 1, "revocations": [Revocation] }
+pub struct Revocation {
+    pub target_type: String, // "card_rule" or "tax_rule"
+    pub target_id: String,
+    pub revoked_from: String,
+    pub source_ids: Vec<String>,
 }
 
 pub struct CardRule {
@@ -70,6 +79,7 @@ pub struct CardRule {
     pub valid_until: Option<String>,
     pub status: String,
     pub verified_at: String,
+    pub unconfirmed_since: Option<String>,
 }
 
 pub struct FxModel {
