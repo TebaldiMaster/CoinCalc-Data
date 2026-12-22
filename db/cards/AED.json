@@ -131,8 +131,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "added",
-        "markup_pct": "2.89",
+        "markup_mode": "tiered",
+        "markup_pct": null,
         "quote_timing": "settlement_date"
       },
       "issuer_id": "ae.mashreq",
@@ -150,9 +150,7 @@
         "src.b225b419a722"
       ],
       "status": "verified",
-      "tax_rule_ids": [
-        "ae.vat.fx_fee"
-      ],
+      "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
       "verified_at": "2026-12-21"

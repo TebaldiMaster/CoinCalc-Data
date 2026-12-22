@@ -231,8 +231,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "zero",
-        "markup_pct": "0.00",
+        "markup_mode": "added",
+        "markup_pct": "0.50",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "ch.ubs",

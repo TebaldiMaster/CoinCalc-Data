@@ -82,8 +82,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "added",
-        "markup_pct": "100.00",
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "il.isracard",

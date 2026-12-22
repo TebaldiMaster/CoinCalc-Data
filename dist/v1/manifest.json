@@ -1,19 +1,19 @@
 {
-  "catalog_version": "2026.12.22-r6",
+  "catalog_version": "2026.12.22-r7",
   "files": {
     "currencies/AED": {
-      "bytes": 6785,
+      "bytes": 6753,
       "path": "currencies/AED.json",
       "record_count": 6,
-      "sha256": "5bf82068537ffaad3466a08883bfc61e86137b9c71d10ea6c9d5ce12d3cf3db6",
-      "version": "2026.12.22-r6"
+      "sha256": "5029d514c00d2157f7f31abc57e4270a264ab36586940bc4fb74ec6213aa1b36",
+      "version": "2026.12.22-r7"
     },
     "currencies/ARS": {
-      "bytes": 14414,
+      "bytes": 14498,
       "path": "currencies/ARS.json",
       "record_count": 11,
-      "sha256": "5013268f546fe2b40c9819d847946790a19e366456d832c2f6486e69cb300a16",
-      "version": "2026.12.21-r1"
+      "sha256": "a03a734af192247527a4d1d7425475f282677ce483a3968d2eee3e9165f65a0c",
+      "version": "2026.12.22-r7"
     },
     "currencies/AUD": {
       "bytes": 8044,
@@ -37,11 +37,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/CHF": {
-      "bytes": 13986,
+      "bytes": 13987,
       "path": "currencies/CHF.json",
       "record_count": 13,
-      "sha256": "577af09aa4a280819b18400a5e2c7a3bfea2f7e9da4cdb241ca0999878208b67",
-      "version": "2026.12.22-r6"
+      "sha256": "51e0fd901c376d3b36b1b417856b688aca9a244d1dc182fa3dd6ba27947509e3",
+      "version": "2026.12.22-r7"
     },
     "currencies/CLP": {
       "bytes": 20565,
@@ -79,11 +79,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/EUR": {
-      "bytes": 285577,
+      "bytes": 285589,
       "path": "currencies/EUR.json",
       "record_count": 227,
-      "sha256": "2c8e8751bcd3d847fafa87a23265865e656fd80605bb5313ab88d7b42c897834",
-      "version": "2026.12.22-r6"
+      "sha256": "b0069d949f3d81d4e3f84d7a0ff443fa1580306ef98f29a377025d21491e513c",
+      "version": "2026.12.22-r7"
     },
     "currencies/GBP": {
       "bytes": 6549,
@@ -114,11 +114,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/ILS": {
-      "bytes": 7119,
+      "bytes": 7116,
       "path": "currencies/ILS.json",
       "record_count": 5,
-      "sha256": "90334992be0f3f2341a51dca5eab1bf9b5a6a2f202cefb9121442fe9289378f1",
-      "version": "2026.12.21-r1"
+      "sha256": "b814334ed36d71ed7981119a1249f7c0f07bfd20c036064f4626fe2175bfdecf",
+      "version": "2026.12.22-r7"
     },
     "currencies/INR": {
       "bytes": 10398,
@@ -222,8 +222,8 @@
       "bytes": 22638,
       "path": "currencies/SGD.json",
       "record_count": 17,
-      "sha256": "1708a4e00998f7b05188b6019c3a412263ab5e6c7fa1d64a283fa46ab07f3de9",
-      "version": "2026.12.22-r6"
+      "sha256": "5b37c5258871f43fb5fd2635c0be73c177899183a283d15eb9286576808a0f56",
+      "version": "2026.12.22-r7"
     },
     "currencies/THB": {
       "bytes": 5751,
@@ -233,18 +233,18 @@
       "version": "2026.12.21-r1"
     },
     "currencies/TRY": {
-      "bytes": 6344,
+      "bytes": 6342,
       "path": "currencies/TRY.json",
       "record_count": 7,
-      "sha256": "ecfd616442696a6bcb496784b4c303ede7c155a272b66ce37839171758396c51",
-      "version": "2026.12.21-r1"
+      "sha256": "15bcc620e3e91f17090d9ffeb1805920b500f72144c7c4ec828fe9aa57f24090",
+      "version": "2026.12.22-r7"
     },
     "currencies/TWD": {
-      "bytes": 9446,
+      "bytes": 9449,
       "path": "currencies/TWD.json",
       "record_count": 8,
-      "sha256": "d4d7c5aa600c955113d869dabe2715a974adbc0e684ce95da40694d0433bc108",
-      "version": "2026.12.22-r6"
+      "sha256": "10f1530a46e136474d27bb5913402b1a20a73e2ca70da85dc125f54bc50ccb17",
+      "version": "2026.12.22-r7"
     },
     "currencies/USD": {
       "bytes": 32210,
@@ -254,11 +254,11 @@
       "version": "2026.12.22-r6"
     },
     "currencies/UYU": {
-      "bytes": 23677,
+      "bytes": 23682,
       "path": "currencies/UYU.json",
       "record_count": 19,
-      "sha256": "2b2fe38e020d8e01cb49ab5f0e9795c49d6ff4a036cd3a1e7ae70b8b0473dd52",
-      "version": "2026.12.21-r1"
+      "sha256": "dcba9bf1b21578fb85f5b35f3e1d84674a0c68a858775b2b3905bb161fa34cde",
+      "version": "2026.12.22-r7"
     },
     "currencies/ZAR": {
       "bytes": 8607,
@@ -303,7 +303,7 @@
       "version": "2026.12.22-r1"
     }
   },
-  "generated_at": "2026-12-22T15:39:00Z",
+  "generated_at": "2026-12-22T15:44:37Z",
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,

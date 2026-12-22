@@ -88,8 +88,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "added",
-        "markup_pct": "2.00",
+        "markup_mode": "tiered",
+        "markup_pct": null,
         "quote_timing": "settlement_date"
       },
       "issuer_id": "tr.akbank",
@@ -123,8 +123,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "added",
-        "markup_pct": "2.00",
+        "markup_mode": "tiered",
+        "markup_pct": null,
         "quote_timing": "settlement_date"
       },
       "issuer_id": "tr.akbank",
