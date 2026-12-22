@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Added a review list for tariff and tax pages whose percentages changed (`tools/review_changes.py`). A change stays pending until a person confirms it, and the daily workflow fails while the list is not empty. It replaces the `changed_hash` status, which was lost on the next read.
 - Added the local taxes that Wise charges on its own fee and leaves out of its quote: `ae.vat.wise_fee`, `in.gst.wise_fee`, `mx.iva.wise_fee`, and `ph.vat.wise_fee`.
 - Added the permanent revocation register (`db/revocations.json`, published as `revocations.json`), optional `scheduled_revisions` for taxes and `unconfirmed_since` for card rules. Validity and revocation now follow the local date of the market, an ended tax has no tolerance, and an ended rule is reported until its next revision starts (`05.13`).
 - Fixed older rates replacing newer ones when a source alternates between answers, as Caixa does.

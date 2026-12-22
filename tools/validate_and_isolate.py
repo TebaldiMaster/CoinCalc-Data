@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parent.parent
 DEC_RE = re.compile(r"^[0-9]+(\.[0-9]+)?$")
 READ_FAILURE_STATUSES = {"unavailable", "format_drift", "waf_blocked"}
-SUCCESS_STATUSES = {"ok", "unchanged_304", "changed_hash", "waf_fallback_active"}
+SUCCESS_STATUSES = {"ok", "unchanged_304", "waf_fallback_active"}
 
 # Plausible directional FX bounds (base -> quote) to catch inverted pairs as contradictions
 FX_DIRECTION_BOUNDS: dict[tuple[str, str], tuple[Decimal, Decimal]] = {

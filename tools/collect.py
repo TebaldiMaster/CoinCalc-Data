@@ -5,6 +5,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import hashlib
+import html
 import json
 import re
 import socket
@@ -208,6 +209,23 @@ def parse_fx_feed(feed: dict, body: bytes) -> tuple[dict | None, str | None]:
     return None, "unknown_adapter"
 
 
+PERCENT_RE = re.compile(r"(?<![\d.,])(?:\d{1,3}(?:[.,]\d{1,4})?\s?[%％]|%\s?\d{1,3}(?:[.,]\d{1,4})?)")
+
+
+def content_facts(adapter: str, body: bytes) -> list[str]:
+    """What a tariff change alters: the percentages of a page. Its bytes change on every read."""
+    if adapter == "open_finance_br_cards":
+        body = json.dumps(json.loads(body)["data"], sort_keys=True).encode()
+    elif not body.startswith(b"%PDF-"):
+        text = re.sub(r"(?is)<(script|style|noscript|template|svg)\b.*?</\1\s*>|<!--.*?-->", " ", body.decode("utf-8", "ignore"))
+        text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text)).split())
+        # shortcut: a page without percentages is compared by its whole text, add a parser if it raises false alerts
+        if found := {re.sub(r"\s", "", item) for item in PERCENT_RE.findall(text)}:
+            return sorted(found)
+        body = text.encode()
+    return ["sha256:" + hashlib.sha256(body).hexdigest()]
+
+
 def mark_failure_streak(entry: dict, prev_entry: dict, now_str: str) -> None:
     first_at = prev_entry.get("first_failure_at") or now_str
     entry["first_failure_at"] = first_at
@@ -259,7 +277,9 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
         return entry
 
     url = resolve_url(feed["url"])
-    res = http_get(url, prev_entry)
+    watched = feed["category"] != "fx_rate_daily"
+    # Without stored facts the whole page is needed, so a 304 is no use.
+    res = http_get(url, prev_entry if not watched or "content_facts" in prev_entry else {})
     st = res["status"]
     entry["http_status"] = res.get("http_status")
 
@@ -282,7 +302,6 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
 
     body = res["body"]
     sha = hashlib.sha256(body).hexdigest()
-    prev_sha = prev_entry.get("content_sha256")
     entry["etag"] = res["headers"].get("etag")
     entry["last_modified"] = res["headers"].get("last-modified")
 
@@ -321,7 +340,14 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     entry["last_success_at"] = now_str
     reset_failure_streak(entry)
     entry["format_drift_reason"] = None
-    entry["last_status"] = "changed_hash" if (prev_sha and prev_sha != sha and feed["category"] == "issuer_tariff_weekly") else "ok"
+    entry["last_status"] = "ok"
+    if watched:
+        # The change stays pending until a person confirms it with tools/review_changes.py.
+        entry["content_facts"] = content_facts(feed["adapter"], body)
+        if entry["content_facts"] == entry.setdefault("reviewed_facts", entry["content_facts"]):
+            entry.pop("changed_at", None)
+        else:
+            entry.setdefault("changed_at", now_str)
     # Some servers (Caixa) alternate with the previous day's answer. A saved future date is a source error, so it does not block.
     if parsed_payload and (parsed_payload.get("quote_date") or "") < (prev_entry.get("quote_date") or "") <= now_str[:10]:
         parsed_payload = None

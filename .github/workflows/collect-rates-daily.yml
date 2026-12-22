@@ -62,3 +62,16 @@ jobs:
       contents: write
     uses: ./.github/workflows/publish-catalog.yml
     secrets: inherit
+
+  # Once a day for every category. It fails while a changed page waits for a person, so GitHub sends a notification.
+  review:
+    needs: [collect-rates, publish]
+    if: always() && vars.COINCALC_DATA_SCHEDULES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !inputs.dry_run
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: List changed pages
+        shell: bash # with pipefail
+        run: python3 tools/review_changes.py | tee -a "$GITHUB_STEP_SUMMARY"
