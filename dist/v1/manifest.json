@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.21-r1",
+  "catalog_version": "2026.12.22-r3",
   "files": {
     "currencies/AED": {
       "bytes": 6783,
@@ -268,11 +268,11 @@
       "version": "2026.12.21-r1"
     },
     "incidents": {
-      "bytes": 1610,
+      "bytes": 1530,
       "path": "incidents.json",
       "record_count": 1,
-      "sha256": "c10b36b61fa7f54ce9c563b4169f3db111fb37c02a113b5cb64ee4838cb59541",
-      "version": "2026.12.21-r1"
+      "sha256": "22aa31e0632782079b7b9b341c2555f15e8a5c569f7df18d3f2733cc3fb2c544",
+      "version": "2026.12.22-r1"
     },
     "metadata": {
       "bytes": 393972,
@@ -282,21 +282,21 @@
       "version": "2026.12.21-r1"
     },
     "rates/latest": {
-      "bytes": 7508,
+      "bytes": 6984,
       "path": "rates/latest.json",
       "record_count": 16,
-      "sha256": "6107dde5987b930378910ec5fedead95a46d562528eccc67548c65a5c4f5a950",
-      "version": "2026.12.21-r1"
+      "sha256": "2b5e9c085d9f9eb392bb87c837c300adda2b0e479e2681069412aeb37a568220",
+      "version": "2026.12.22-r3"
     },
     "taxes": {
-      "bytes": 3706,
+      "bytes": 3664,
       "path": "taxes.json",
       "record_count": 8,
-      "sha256": "93819e10d8d7b70a3e05c27295883fd1d30c90cc95cb80f0b09110ae4b6aa4d3",
-      "version": "2026.12.21-r1"
+      "sha256": "07e5539cc6b38011af581a49fc79fd9986bd2590abd37db80b79997d6f054676",
+      "version": "2026.12.22-r1"
     }
   },
-  "generated_at": "2026-12-21T00:00:00Z",
+  "generated_at": "2026-12-22T03:26:46Z",
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,

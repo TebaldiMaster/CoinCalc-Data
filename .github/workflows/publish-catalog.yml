@@ -1,0 +1,96 @@
+name: Publish Catalog
+
+# Called by the collection workflows. Three jobs, so that the job with the signing key
+# never collects and never has write access. Run any collection again to resume after a failure.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      commit: ${{ steps.record.outputs.commit }}
+      pending: ${{ steps.pending.outputs.pending }}
+    steps:
+      # Actions are pinned to commits: a moved tag must not reach the key or write access.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: collected
+          path: ${{ runner.temp }}/collected
+      - name: Validate, version and record the collection
+        id: record
+        run: |
+          # Copy by name: the artifact must not replace anything else in the repository.
+          for file in state/collector_status.json state/collector_events.jsonl dist/v1/rates/latest.json; do
+            cp "$RUNNER_TEMP/collected/$file" "$file"
+          done
+          python3 tools/validate_and_isolate.py
+          python3 tools/build_catalog.py
+          python3 tools/validate_catalog.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state dist
+          git diff --cached --quiet || git commit -m "data: record collection"
+          git push origin HEAD:main
+          echo "commit=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+      - name: Check whether this version still needs a release
+        id: pending
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pending=$(python3 tools/publish_release.py pending)
+          echo "pending=$pending" >> "$GITHUB_OUTPUT"
+
+  sign:
+    needs: record
+    if: needs.record.outputs.pending == 'true'
+    runs-on: ubuntu-latest
+    environment: catalog-signing
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.record.outputs.commit }}
+          persist-credentials: false
+      - name: Validate and sign
+        env:
+          SIGNING_KEY: ${{ secrets.COINCALC_SIGNING_KEY }}
+          COINCALC_SIGNING_PASSPHRASE: ${{ secrets.COINCALC_SIGNING_PASSPHRASE }}
+        run: |
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/signing.pem"' EXIT
+          printf '%s\n' "$SIGNING_KEY" > "$RUNNER_TEMP/signing.pem"
+          python3 tools/sign_catalog.py sign --key "$RUNNER_TEMP/signing.pem"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: signature
+          path: dist/v1/manifest.sig.json
+          if-no-files-found: error
+
+  release:
+    needs: [record, sign]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: ${{ needs.record.outputs.commit }}
+          persist-credentials: false
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4
+        with:
+          name: signature
+          path: ${{ runner.temp }}/signature
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cp "$RUNNER_TEMP/signature/manifest.sig.json" dist/v1/
+          python3 tools/publish_release.py publish

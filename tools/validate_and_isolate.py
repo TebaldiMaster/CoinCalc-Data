@@ -223,6 +223,8 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
                 issues.append("inverted_validity_window")
             for sr in r.get("scheduled_revisions") or []:
                 sr_vf = sr.get("valid_from")
+                if not sr_vf or (vf and sr_vf <= vf):
+                    issues.append("scheduled_revision_without_later_start")
                 if vu and sr_vf and sr_vf <= vu:
                     issues.append("scheduled_revision_overlap")
                 if parse_dec(sr.get("markup_pct")) is None:
@@ -335,7 +337,7 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
         if st.get("stale") is True:
             quarantined.append(make_incident(
                 target_type="feed", target_id=fid, failure_class="unconfirmed",
-                reason=f"stale_delay_hours:{st.get('delay_hours')}", first_detected_at=st.get("last_attempt_at") or now_str,
+                reason=f"stale_quote_date:{st.get('quote_date')}", first_detected_at=st.get("last_attempt_at") or now_str,
                 last_checked_at=st.get("last_attempt_at") or now_str, failure_duration_hours=0.0,
                 affected_issuer_ids=aff_issuers, affected_rule_ids=aff_rules,
             ))
@@ -355,7 +357,6 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
     }
     incidents_doc = {
         "schema_version": 1,
-        "generated_at": now_str,
         "incidents": [
             {
                 "incident_id": q["incident_id"],
@@ -365,7 +366,6 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
                 "error_code": q["error_code"],
                 "short_name": q["short_name"],
                 "reason": q["reason"],
-                "failure_duration_hours": q["failure_duration_hours"],
                 "preserve_prior_data": q["preserve_prior_data"],
                 "feedback_eligible": q["feedback_eligible"],
                 "prompt_error_dialog": q["prompt_error_dialog"],

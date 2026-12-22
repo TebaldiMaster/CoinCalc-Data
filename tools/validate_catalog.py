@@ -179,7 +179,9 @@ def main() -> None:
                     assert item["feedback_eligible"] is True
                     assert item["prompt_error_dialog"] is True
                 elif fc == "read_failure":
-                    if float(item["failure_duration_hours"]) > 48.0:
+                    if "failure_duration_hours" in item:  # quarantine.json only
+                        assert bool(item["error_code"]) == (float(item["failure_duration_hours"]) > 48.0)
+                    if item["error_code"]:
                         assert item["error_code"] == "CC-DATA-009"
                         assert item["feedback_eligible"] is True
                         assert item["prompt_error_dialog"] is True

@@ -322,6 +322,9 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     reset_failure_streak(entry)
     entry["format_drift_reason"] = None
     entry["last_status"] = "changed_hash" if (prev_sha and prev_sha != sha and feed["category"] == "issuer_tariff_weekly") else "ok"
+    # Some servers (Caixa) alternate with the previous day's answer. A saved future date is a source error, so it does not block.
+    if parsed_payload and (parsed_payload.get("quote_date") or "") < (prev_entry.get("quote_date") or "") <= now_str[:10]:
+        parsed_payload = None
     if parsed_payload:
         entry["last_good_payload"] = parsed_payload
         if "quote_date" in parsed_payload:
@@ -372,9 +375,9 @@ def write_rates_latest(collectors_cfg: dict, state_feeds: dict) -> None:
             "quote_currency": f.get("quote_currency"),
             "quote_date": st.get("quote_date"),
             "source_url": f.get("url"),
-            "status": st.get("last_status", "unavailable"),
+            # Only facts: a field that changes on every run would force a release without new data.
+            "status": "ok" if st.get("last_status") == "unchanged_304" else st.get("last_status", "unavailable"),
             "stale": bool(st.get("stale", True)),
-            "delay_hours": st.get("delay_hours"),
         }
         if "rate" in payload:
             rec["rate"] = payload["rate"]
@@ -384,7 +387,6 @@ def write_rates_latest(collectors_cfg: dict, state_feeds: dict) -> None:
 
     latest = {
         "schema_version": 1,
-        "generated_at": iso_now(),
         "feeds": out_feeds,
         "fallbacks": fallbacks,
     }

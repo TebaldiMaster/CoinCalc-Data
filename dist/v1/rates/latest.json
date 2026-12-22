@@ -19,11 +19,10 @@
     "fx.br.banco_bmg": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.banco_bmg",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-21",
-      "rate": "5.9641",
+      "quote_date": "2026-12-22",
+      "rate": "5.9591",
       "source_url": "https://api-partners.bancobmg.com.br/bacen-dados-abertos/v1/taxascartoes/itens/ultimo",
       "stale": false,
       "status": "ok"
@@ -31,11 +30,10 @@
     "fx.br.banco_do_brasil": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.banco_do_brasil",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-21",
-      "rate": "5.9079",
+      "quote_date": "2026-12-22",
+      "rate": "5.9029",
       "source_url": "https://api-dadosabertos-ws.bb.com.br/dadosabertos/v1/taxasCartoes/itens/ultimo",
       "stale": false,
       "status": "ok"
@@ -43,19 +41,17 @@
     "fx.br.banrisul": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 2.85,
       "issuer_id": "br.banrisul",
       "quote_currency": "BRL",
       "quote_date": "2026-12-22",
       "rate": "5.8462",
       "source_url": "https://www.banrisul.com.br/bob/data/opendata/cartoes/itens/ultimo",
       "stale": false,
-      "status": "unchanged_304"
+      "status": "ok"
     },
     "fx.br.c6_bank": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.c6_bank",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -67,7 +63,6 @@
     "fx.br.caixa": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.caixa_economica_federal",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -79,23 +74,21 @@
     "fx.br.nubank": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 50.85,
       "issuer_id": "br.nubank",
       "quote_currency": "BRL",
       "quote_date": "2026-12-20",
       "rate": "5.9079",
       "source_url": "https://dadosabertos.nubank.com.br/taxasCartoes/itens/ultimo",
       "stale": false,
-      "status": "unchanged_304"
+      "status": "ok"
     },
     "fx.br.unicred": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.unicred",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-21",
-      "rate": "5.6801",
+      "quote_date": "2026-12-22",
+      "rate": "5.6753",
       "source_url": "https://api.e-unicred.com.br/dados-abertos/v1/taxas-cartoes/itens/ultimo",
       "stale": false,
       "status": "ok"
@@ -103,7 +96,6 @@
     "fx.cb.bcb_ptax": {
       "adapter": "bcb_ptax_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": "br.mercado_pago",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -115,7 +107,6 @@
     "fx.cb.bsi_eur_usd": {
       "adapter": "bsi_daily_json",
       "base_currency": "EUR",
-      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "USD",
       "quote_date": "2026-12-21",
@@ -127,7 +118,6 @@
     "fx.cb.ecb_daily": {
       "adapter": "ecb_daily_xml",
       "base_currency": "EUR",
-      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "MULTI",
       "quote_date": "2026-12-21",
@@ -164,12 +154,11 @@
       },
       "source_url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
       "stale": false,
-      "status": "unchanged_304"
+      "status": "ok"
     },
     "fx.cb.sarb_rates": {
       "adapter": "sarb_indicators_json",
       "base_currency": "USD",
-      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "ZAR",
       "quote_date": "2026-12-21",
@@ -181,7 +170,6 @@
     "fx.cb.sfc_trm": {
       "adapter": "sfc_trm_json",
       "base_currency": "USD",
-      "delay_hours": 2.85,
       "issuer_id": null,
       "quote_currency": "COP",
       "quote_date": "2026-12-22",
@@ -193,7 +181,6 @@
     "fx.html.at_card_complete": {
       "adapter": "html_fingerprint",
       "base_currency": "EUR",
-      "delay_hours": 0.0,
       "issuer_id": "at.card_complete",
       "quote_currency": "MULTI",
       "quote_date": null,
@@ -204,18 +191,16 @@
     "fx.html.br_inter": {
       "adapter": "html_fingerprint",
       "base_currency": "USD",
-      "delay_hours": 0.0,
       "issuer_id": "br.inter",
       "quote_currency": "BRL",
       "quote_date": null,
       "source_url": "https://inter.co/pra-voce/cartoes/cotacao-dolar/",
       "stale": false,
-      "status": "unchanged_304"
+      "status": "ok"
     },
     "fx.html.pl_pko_bp": {
       "adapter": "html_fingerprint",
       "base_currency": "USD",
-      "delay_hours": 0.0,
       "issuer_id": "pl.pko_bp",
       "quote_currency": "PLN",
       "quote_date": null,
@@ -226,7 +211,6 @@
     "fx.html.tr_akbank": {
       "adapter": "html_fingerprint",
       "base_currency": "USD",
-      "delay_hours": 0.0,
       "issuer_id": "tr.akbank",
       "quote_currency": "TRY",
       "quote_date": null,
@@ -235,6 +219,5 @@
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-22T02:51:20Z",
   "schema_version": 1
 }

@@ -1,10 +1,15 @@
 #!/usr/bin/env python3
-"""Deterministic compiler: db/ -> dist/v1/ (canonical JSON + SHA-256 manifest)."""
+"""Deterministic compiler: db/ -> dist/v1/ (canonical JSON + SHA-256 manifest).
 
-import argparse
+The manifest already in dist/v1 is the previous version: without an effective change it stays as it is.
+"""
+
+import datetime as dt
 import hashlib
 import json
 from pathlib import Path
+
+from sign_catalog import version_key
 
 ROOT = Path(__file__).resolve().parent.parent
 DB_DIR = ROOT / "db"
@@ -22,12 +27,32 @@ def write_canonical(path: Path, data: object) -> tuple[str, int]:
     return hashlib.sha256(raw).hexdigest(), len(raw)
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--catalog-version", default="2026.12.21-r1")
-    parser.add_argument("--timestamp", default="2026-12-21T00:00:00Z")
-    args = parser.parse_args()
+def next_version(previous: str | None, today: dt.date) -> str:
+    date = (today.year, today.month, today.day)
+    revision = 1
+    if previous:
+        *old_date, old_revision = version_key(previous)
+        # Never go back, even if the clock does.
+        if tuple(old_date) >= date:
+            date, revision = old_date, old_revision + 1
+    return "{:04}.{:02}.{:02}-r{}".format(*date, revision)
 
+
+def link_versions(manifest: dict, previous: dict, now: dt.datetime) -> dict:
+    """Give changed files a new version and keep the others. Return `previous` if nothing changed."""
+    old_files = previous.get("files", {})
+    for name, meta in manifest["files"].items():
+        if old_files.get(name, {}).get("sha256") == meta["sha256"]:
+            meta["version"] = old_files[name]["version"]
+    if {**previous, **manifest} == previous:
+        return previous
+    version = next_version(previous.get("catalog_version"), now.date())
+    for meta in manifest["files"].values():
+        meta.setdefault("version", version)
+    return manifest | {"catalog_version": version, "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+
+
+def main() -> None:
     networks = load_json(DB_DIR / "networks.json")
     currencies = load_json(DB_DIR / "currencies.json")
     markets = load_json(DB_DIR / "markets.json")
@@ -48,7 +73,6 @@ def main() -> None:
     sha, size = write_canonical(DIST_DIR / "metadata.json", meta_payload)
     files_index["metadata"] = {
         "path": "metadata.json",
-        "version": args.catalog_version,
         "sha256": sha,
         "bytes": size,
         "record_count": len(networks) + len(currencies) + len(markets) + len(issuers) + len(sources),
@@ -56,13 +80,11 @@ def main() -> None:
 
     tax_payload = {
         "schema_version": 1,
-        "tax_catalog_version": args.catalog_version,
         "rules": taxes,
     }
     sha, size = write_canonical(DIST_DIR / "taxes.json", tax_payload)
     files_index["taxes"] = {
         "path": "taxes.json",
-        "version": args.catalog_version,
         "sha256": sha,
         "bytes": size,
         "record_count": len(taxes),
@@ -85,7 +107,6 @@ def main() -> None:
         sha, size = write_canonical(DIST_DIR / rel_path, shard)
         files_index[f"currencies/{cur}"] = {
             "path": rel_path,
-            "version": args.catalog_version,
             "sha256": sha,
             "bytes": size,
             "record_count": len(shard["rules"]) + len(shard["excluded"]),
@@ -96,7 +117,6 @@ def main() -> None:
         raw = (DIST_DIR / f"{name}.json").read_bytes()
         files_index[name] = {
             "path": f"{name}.json",
-            "version": args.catalog_version,
             "sha256": hashlib.sha256(raw).hexdigest(),
             "bytes": len(raw),
             "record_count": len(json.loads(raw)[records]),
@@ -104,10 +124,8 @@ def main() -> None:
 
     manifest = {
         "schema_version": 1,
-        "catalog_version": args.catalog_version,
         "min_core_version": "0.5.3",
         "release_channel": "unreleased_local",
-        "generated_at": args.timestamp,
         "files": files_index,
         "totals": {
             "markets": len(markets),
@@ -119,9 +137,15 @@ def main() -> None:
             "total_entries": ver_total + unavail_total + sanctioned_total,
         },
     }
-    write_canonical(DIST_DIR / "manifest.json", manifest)
+    path = DIST_DIR / "manifest.json"
+    previous = load_json(path) if path.exists() else {}
+    manifest = link_versions(manifest, previous, dt.datetime.now(dt.timezone.utc))
+    if manifest is previous:
+        print(f"No effective change: {manifest['catalog_version']} stays current.")
+        return
+    write_canonical(path, manifest)
     (DIST_DIR / "manifest.sig.json").unlink(missing_ok=True)  # it signed the previous manifest
-    print(f"Built dist/v1 ({len(files_index)} files + manifest.json) -> {ver_total} verified, {unavail_total} unavailable, {sanctioned_total} sanctioned.")
+    print(f"Built {manifest['catalog_version']} in dist/v1 ({len(files_index)} files + manifest.json) -> {ver_total} verified, {unavail_total} unavailable, {sanctioned_total} sanctioned.")
 
 
 if __name__ == "__main__":

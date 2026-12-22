@@ -23,11 +23,13 @@ Clients apply these checks in order and keep the active catalog when any of them
 
 ## Separation of duties
 
-| | Collection workflows | `sign-catalog.yml` |
-|---|---|---|
-| Reads external sources | Yes | No, only committed content on `main` |
-| Can read the signing key | No | Yes, through the `catalog-signing` environment |
-| Repository permission | `contents: read` | `contents: read` |
+| | Collection job | `record` and `release` jobs | `sign` job |
+|---|---|---|---|
+| Reads external sources | Yes | No, only the validated collection | No, only the recorded commit |
+| Can read the signing key | No | No | Yes, through the `catalog-signing` environment |
+| Repository permission | `contents: read` | `contents: write` | `contents: read` |
+
+The jobs are described in the [Release Policy](release-policy.md#publication-0510).
 
 Before the first signed release (`05.25`), create the `catalog-signing` environment on GitHub, restrict it to `main`, and store `COINCALC_SIGNING_KEY` and `COINCALC_SIGNING_PASSPHRASE` as secrets of that environment, never of the repository.
 

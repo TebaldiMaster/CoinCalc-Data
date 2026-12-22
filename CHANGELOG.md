@@ -1,7 +1,9 @@
 # Changelog
 
-## [Unreleased] - 2026-12-21 (`2026.12.21-r1`)
+## [Unreleased]
 
+- Fixed older rates replacing newer ones when a source alternates between answers, as Caixa does.
+- Added incremental versions per file, `tools/publish_release.py`, and `publish-catalog.yml` (record, sign, and release jobs, off until `05.25`), which replaces `sign-catalog.yml`. Removed run timestamps, delays, and failure durations from `rates/latest.json` and `incidents.json`, and `tax_catalog_version` from `taxes.json`, because they forced a new version without new data (`05.10`).
 - Added detached Ed25519 manifest signing and the reference client verification (`tools/sign_catalog.py`, `keys/trusted_keys.json`), a signing workflow isolated from collection, and `docs/distribution-security.md`. The manifest now also covers `rates/latest.json` and `incidents.json`, and no longer has the embedded `signature` slot (`05.09`).
 - Added 9-axis semantic validator and 4-class record isolator (`tools/validate_and_isolate.py`, `state/quarantine.json`, `dist/v1/incidents.json`), 7-day rolling event log (`state/collector_events.jsonl`) with >48h `read_failure` (`CC-DATA-009`) and `confirmed_revocation` (`CC-DATA-010`) user-feedback escalation, MAS `data.gov.sg` tail-offset fix, and 7 stdlib unit tests (`05.08`).
 - Added categorized collection engine (`tools/collect.py`, `db/collectors.json`), `state/collector_status.json` tracking, `dist/v1/rates/latest.json` daily FX snapshot, 3 GitHub Actions workflows (`collect-taxes-6h.yml`, `collect-rates-daily.yml`, `collect-issuers-weekly.yml`), and `docs/costs-and-contracts.md` (`05.07`).

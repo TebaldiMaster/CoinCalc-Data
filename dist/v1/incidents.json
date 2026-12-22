@@ -1,5 +1,4 @@
 {
-  "generated_at": "2026-12-22T02:51:20Z",
   "incidents": [
     {
       "affected_issuer_ids": [
@@ -22,7 +21,6 @@
       ],
       "error_code": null,
       "failure_class": "read_failure",
-      "failure_duration_hours": 2.77,
       "feedback_eligible": false,
       "incident_id": "inc.feed.of.br.caixa",
       "preserve_prior_data": true,

@@ -197,6 +197,32 @@ class TestValidateAndIsolate(unittest.TestCase):
             self.assertTrue(q["feedback_eligible"])
             self.assertTrue(q["prompt_error_dialog"])
 
+    def test_8_scheduled_revision_needs_a_later_start(self) -> None:
+        for start, isolated in (("2027-01-01", 0), (None, 1), ("2026-01-01", 1)):
+            with self.subTest(start=start), tempfile.TemporaryDirectory() as td:
+                tmp = Path(td)
+                build_minimal_workspace(tmp)
+                path = tmp / "db" / "cards" / "BRL.json"
+                shard = json.loads(path.read_text(encoding="utf-8"))
+                shard["rules"][0]["valid_from"] = "2026-01-01"
+                shard["rules"][0]["scheduled_revisions"] = [{"markup_pct": "2.75", "valid_from": start}]
+                write_json(path, shard)
+                doc = vi.evaluate_workspace(tmp, now_dt=self.now)
+                self.assertEqual(doc["counts_by_class"]["contradiction"], isolated)
+
+    def test_9_incidents_do_not_change_with_time_alone(self) -> None:
+        with tempfile.TemporaryDirectory() as td:
+            tmp = Path(td)
+            build_minimal_workspace(tmp)
+            write_json(tmp / "state" / "collector_status.json", {"feeds": {
+                "fx.br.bad": {"last_status": "ok", "stale": True, "quote_date": "2026-12-10", "last_good_payload": {"rate": "5.90"}},
+            }})
+            incidents = tmp / "dist" / "v1" / "incidents.json"
+            vi.evaluate_workspace(tmp, now_dt=self.now)
+            before = incidents.read_bytes()
+            vi.evaluate_workspace(tmp, now_dt=self.now + dt.timedelta(hours=6))
+            self.assertEqual(incidents.read_bytes(), before)
+
 
 if __name__ == "__main__":
     unittest.main()
