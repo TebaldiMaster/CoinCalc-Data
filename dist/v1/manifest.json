@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.22-r4",
+  "catalog_version": "2026.12.22-r5",
   "files": {
     "currencies/AED": {
       "bytes": 6783,
@@ -128,11 +128,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/JPY": {
-      "bytes": 15030,
+      "bytes": 15034,
       "path": "currencies/JPY.json",
       "record_count": 13,
-      "sha256": "bd08e28874b3107bd52238468ecd08a98f379035d840b4dde769429a3b9cefd2",
-      "version": "2026.12.21-r1"
+      "sha256": "6adb3966cac931d52f0916cab8b6f9e1de0d7b9a7801f6c407826ea9e2695ea1",
+      "version": "2026.12.22-r5"
     },
     "currencies/KRW": {
       "bytes": 12222,
@@ -303,7 +303,7 @@
       "version": "2026.12.22-r1"
     }
   },
-  "generated_at": "2026-12-22T11:29:15Z",
+  "generated_at": "2026-12-22T12:20:45Z",
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,

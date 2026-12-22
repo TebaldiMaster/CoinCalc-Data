@@ -284,8 +284,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "3.63",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "jp.rakuten_card",
@@ -317,8 +317,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "3.63",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "jp.rakuten_card",
@@ -350,8 +350,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "3.63",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "jp.rakuten_card",
@@ -383,8 +383,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "3.63",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "jp.rakuten_card",
