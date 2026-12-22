@@ -165,6 +165,28 @@ def main() -> None:
             for cur, val in (rf.get("rates") or {}).items():
                 check_decimal_str(val, f"rates.latest.{fid}.rates.{cur}")
 
+    # Validate 05.08 quarantine and incidents invariants if present
+    valid_classes = {"read_failure", "contradiction", "unconfirmed", "confirmed_revocation"}
+    for qp, key in ((ROOT / "state" / "quarantine.json", "quarantined"), (DIST_DIR / "incidents.json", "incidents")):
+        if qp.exists():
+            qdoc = load_json(qp)
+            for item in qdoc.get(key, []):
+                fc = item["failure_class"]
+                assert fc in valid_classes, f"Invalid failure_class {fc}"
+                if fc == "confirmed_revocation":
+                    assert item["error_code"] == "CC-DATA-010"
+                    assert item["preserve_prior_data"] is False
+                    assert item["feedback_eligible"] is True
+                    assert item["prompt_error_dialog"] is True
+                elif fc == "read_failure":
+                    if float(item["failure_duration_hours"]) > 48.0:
+                        assert item["error_code"] == "CC-DATA-009"
+                        assert item["feedback_eligible"] is True
+                        assert item["prompt_error_dialog"] is True
+                    else:
+                        assert item["feedback_eligible"] is False
+                        assert item["prompt_error_dialog"] is False
+
     print(
         f"VALIDATED 100%: {ver_count + unavail_count + sanc_count} entries "
         f"({ver_count} verified [{elo_count} Elo, {waf_count} waf_fallback, {absa_sched_count} scheduled_2027], "

@@ -37,5 +37,7 @@ jobs:
           if [ -n "${{ inputs.feed }}" ]; then args="$args --feed ${{ inputs.feed }}"; fi
           if [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
           python3 tools/collect.py $args | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Validate and isolate records
+        run: python3 tools/validate_and_isolate.py | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Validate catalog and latest rates
         run: python3 tools/validate_catalog.py

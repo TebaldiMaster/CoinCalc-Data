@@ -1,0 +1,69 @@
+{
+  "counts_by_class": {
+    "confirmed_revocation": 0,
+    "contradiction": 0,
+    "read_failure": 1,
+    "unconfirmed": 1
+  },
+  "evaluated_at": "2026-12-22T00:19:57Z",
+  "quarantined": [
+    {
+      "affected_issuer_ids": [],
+      "affected_rule_ids": [],
+      "error_code": "CC-DATA-012",
+      "failure_class": "unconfirmed",
+      "failure_duration_hours": 0.0,
+      "feedback_eligible": false,
+      "first_detected_at": "2026-12-22T00:19:56Z",
+      "incident_id": "inc.feed.fx.cb.mas_sgd",
+      "last_checked_at": "2026-12-22T00:19:56Z",
+      "preserve_prior_data": true,
+      "prompt_error_dialog": false,
+      "reason": "stale_delay_hours:97968.33",
+      "retry_next_run": true,
+      "short_name": "SOURCE_UNCONFIRMED",
+      "target_id": "fx.cb.mas_sgd",
+      "target_type": "feed"
+    },
+    {
+      "affected_issuer_ids": [
+        "br.caixa_economica_federal"
+      ],
+      "affected_rule_ids": [
+        "br.caixa_economica_federal.elo.caixa_elo_diners_club.credit",
+        "br.caixa_economica_federal.elo.caixa_elo_grafite.credit",
+        "br.caixa_economica_federal.elo.caixa_elo_mais.credit",
+        "br.caixa_economica_federal.elo.caixa_elo_nanquim.credit",
+        "br.caixa_economica_federal.elo.caixa_elo_sim.credit",
+        "br.caixa_economica_federal.elo.caixa_tem_elo.credit",
+        "br.caixa_economica_federal.visa.caixa_tem_visa.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_gold.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_infinite.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_infinite_investidor.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_platinum.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_sim.credit",
+        "br.caixa_economica_federal.visa.caixa_visa_universitario.credit"
+      ],
+      "error_code": null,
+      "failure_class": "read_failure",
+      "failure_duration_hours": 0.24,
+      "feedback_eligible": false,
+      "first_detected_at": "2026-12-22T00:05:17Z",
+      "incident_id": "inc.feed.of.br.caixa",
+      "last_checked_at": "2026-12-22T00:05:17Z",
+      "preserve_prior_data": true,
+      "prompt_error_dialog": false,
+      "reason": "unavailable:<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1001)>",
+      "retry_next_run": true,
+      "short_name": null,
+      "target_id": "of.br.caixa",
+      "target_type": "feed"
+    }
+  ],
+  "schema_version": 1,
+  "valid_counts": {
+    "card_rules": 640,
+    "feeds": 30,
+    "tax_rules": 8
+  }
+}

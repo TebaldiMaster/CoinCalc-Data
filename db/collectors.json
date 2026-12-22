@@ -207,7 +207,7 @@
       "issuer_id": null,
       "base_currency": "USD",
       "quote_currency": "SGD",
-      "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&limit=5",
+      "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&limit=1",
       "max_age_hours": 96
     },
     {

@@ -19,6 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DB_DIR = ROOT / "db"
 DIST_RATES_DIR = ROOT / "dist" / "v1" / "rates"
 STATE_PATH = ROOT / "state" / "collector_status.json"
+EVENTS_LOG_PATH = ROOT / "state" / "collector_events.jsonl"
 
 WAF_MARKERS = ("just a moment", "access denied", "incapsula", "validate.perfdrive.com", "attention required! | cloudflare")
 DEC_RE = re.compile(r"^[0-9]+(\.[0-9]+)?$")
@@ -188,14 +189,21 @@ def parse_fx_feed(feed: dict, body: bytes) -> tuple[dict | None, str | None]:
 
         if adapter == "mas_sgd_json":
             doc = json.loads(body.decode("utf-8"))
-            recs = (doc.get("result") or {}).get("records") or []
+            res_obj = doc.get("result") or {}
+            total = int(res_obj.get("total") or 0)
+            recs = res_obj.get("records") or []
+            if total > 5:
+                tail_url = f"https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&offset={total - 5}&limit=5"
+                tail = http_get(tail_url, {})
+                if tail["status"] == "ok":
+                    recs = (json.loads(tail["body"].decode("utf-8")).get("result") or {}).get("records") or recs
             if not recs:
                 return None, "empty_mas_records"
-            row = max(recs, key=lambda x: x.get("end_of_day") or "")
-            rate = to_decimal_str(row.get("usd_sgd"))
-            qdate = row.get("end_of_day")
+            row = max(recs, key=lambda x: x.get("date") or "")
+            rate = to_decimal_str(row.get("exchange_rate_usd"))
+            qdate = row.get("date")
             if not rate or not qdate:
-                return None, "missing_mas_usd_sgd"
+                return None, "missing_mas_exchange_rate_usd"
             return {"rate": rate, "quote_date": qdate}, None
 
         if adapter == "sarb_indicators_json":
@@ -219,6 +227,38 @@ def parse_fx_feed(feed: dict, body: bytes) -> tuple[dict | None, str | None]:
     return None, "unknown_adapter"
 
 
+def mark_failure_streak(entry: dict, prev_entry: dict, now_str: str) -> None:
+    first_at = prev_entry.get("first_failure_at") or now_str
+    entry["first_failure_at"] = first_at
+    entry["failure_duration_hours"] = compute_delay_hours(None, first_at) or 0.0
+
+
+def reset_failure_streak(entry: dict) -> None:
+    entry["first_failure_at"] = None
+    entry["failure_duration_hours"] = 0.0
+    entry["consecutive_failures"] = 0
+
+
+def append_and_prune_events(events: list[dict], log_path: Path = EVENTS_LOG_PATH) -> None:
+    cutoff = utc_now() - dt.timedelta(hours=168)
+    kept: list[str] = []
+    if log_path.exists():
+        for line in log_path.read_text(encoding="utf-8").splitlines():
+            if not line.strip():
+                continue
+            try:
+                ev = json.loads(line)
+                ts = dt.datetime.fromisoformat(ev["ts"].replace("Z", "+00:00"))
+                if ts >= cutoff:
+                    kept.append(line)
+            except Exception:
+                continue
+    for ev in events:
+        kept.append(json.dumps(ev, sort_keys=True, ensure_ascii=False))
+    log_path.parent.mkdir(parents=True, exist_ok=True)
+    log_path.write_text("\n".join(kept) + ("\n" if kept else ""), encoding="utf-8")
+
+
 def run_feed(feed: dict, prev_entry: dict) -> dict:
     now_str = iso_now()
     entry = dict(prev_entry)
@@ -229,10 +269,12 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
 
     # Declarative entries with no URL (WAF fallbacks or linked tax rule watches)
     if feed["adapter"] == "waf_fallback_declared":
-        entry.update({"last_status": "waf_fallback_active", "http_status": None, "consecutive_failures": 0, "stale": False, "format_drift_reason": None})
+        entry.update({"last_status": "waf_fallback_active", "http_status": None, "stale": False, "format_drift_reason": None})
+        reset_failure_streak(entry)
         return entry
     if feed["adapter"] == "tax_linked_rule_watch" or not feed.get("url"):
-        entry.update({"last_status": "ok", "last_success_at": now_str, "http_status": None, "consecutive_failures": 0, "stale": False, "format_drift_reason": None})
+        entry.update({"last_status": "ok", "last_success_at": now_str, "http_status": None, "stale": False, "format_drift_reason": None})
+        reset_failure_streak(entry)
         return entry
 
     url = resolve_url(feed["url"])
@@ -243,7 +285,7 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     if st == "unchanged_304":
         entry["last_status"] = "unchanged_304"
         entry["last_success_at"] = now_str
-        entry["consecutive_failures"] = 0
+        reset_failure_streak(entry)
         entry["delay_hours"] = compute_delay_hours(entry.get("quote_date"), now_str)
         entry["stale"] = bool(entry["delay_hours"] is not None and entry["delay_hours"] > max_age)
         return entry
@@ -251,6 +293,7 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     if st != "ok":
         entry["last_status"] = st
         entry["consecutive_failures"] = int(prev_entry.get("consecutive_failures", 0)) + 1
+        mark_failure_streak(entry, prev_entry, now_str)
         entry["format_drift_reason"] = res.get("error")
         entry["delay_hours"] = compute_delay_hours(entry.get("quote_date"), entry.get("last_success_at"))
         entry["stale"] = True
@@ -287,6 +330,7 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     if drift_reason:
         entry["last_status"] = "format_drift"
         entry["consecutive_failures"] = int(prev_entry.get("consecutive_failures", 0)) + 1
+        mark_failure_streak(entry, prev_entry, now_str)
         entry["format_drift_reason"] = drift_reason
         entry["delay_hours"] = compute_delay_hours(entry.get("quote_date"), entry.get("last_success_at"))
         entry["stale"] = True
@@ -294,7 +338,7 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
 
     entry["content_sha256"] = sha
     entry["last_success_at"] = now_str
-    entry["consecutive_failures"] = 0
+    reset_failure_streak(entry)
     entry["format_drift_reason"] = None
     entry["last_status"] = "changed_hash" if (prev_sha and prev_sha != sha and feed["category"] == "issuer_tariff_weekly") else "ok"
     if parsed_payload:
@@ -404,6 +448,18 @@ def main() -> None:
         state["updated_at"] = iso_now()
         STATE_PATH.parent.mkdir(parents=True, exist_ok=True)
         STATE_PATH.write_text(json.dumps(state, indent=2, sort_keys=True, ensure_ascii=False) + "\n", encoding="utf-8")
+        new_events = [
+            {
+                "ts": entry["last_attempt_at"],
+                "feed_id": fid,
+                "category": entry["category"],
+                "status": entry["last_status"],
+                "http_status": entry.get("http_status"),
+                "detail": entry.get("format_drift_reason"),
+            }
+            for fid, entry in sorted(results.items())
+        ]
+        append_and_prune_events(new_events)
         if args.category in ("fx_rate_daily", "all"):
             write_rates_latest(cfg, state_feeds)
 
