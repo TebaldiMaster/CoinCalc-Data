@@ -1,7 +1,7 @@
 """List the official pages whose percentages changed since a person last reviewed them.
 
 Exits with 1 while there is something to review, so that the scheduled workflow fails and GitHub notifies the owner.
-After checking the page and correcting db/ if needed: python3 tools/review_changes.py --done <feed_id> [...]
+If a percentage changed, record it with tools/history.py. After that, or without a change: python3 tools/review_changes.py --done <feed_id> [...]
 """
 import argparse
 import json

@@ -35,6 +35,21 @@
               }
             }
           },
+          "history": {
+            "description": "Earlier terms, oldest first. Each one was in force until the day before replaced_on.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["revision", "rate_pct", "tax_base", "replaced_on"],
+              "properties": {
+                "revision": { "type": "integer", "minimum": 1 },
+                "rate_pct": { "type": "string", "pattern": "^[0-9]+(\\.[0-9]+)?$" },
+                "valid_from": { "type": ["string", "null"], "format": "date" },
+                "replaced_on": { "type": "string", "format": "date" }
+              }
+            }
+          },
+          "corrects_revision": { "type": "integer", "minimum": 1 },
           "status": { "type": "string", "enum": ["active", "revoked", "scheduled"] }
         }
       }

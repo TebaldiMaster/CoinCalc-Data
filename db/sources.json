@@ -3621,6 +3621,16 @@
   },
   {
     "access_mode": "direct_html_200",
+    "collector_category": "tax_regulation_6h",
+    "domain": "legis.senado.leg.br",
+    "kind": "legal_norm",
+    "last_verified_at": "2026-12-22",
+    "reuse_permission": "factual_citation_only",
+    "source_id": "src.74eeb9509b2f",
+    "url": "https://legis.senado.leg.br/norma/36159575/publicacao/36159933"
+  },
+  {
+    "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "sovcombank.ru",
     "kind": "official_html",
@@ -3878,6 +3888,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.7b317a17b53b",
     "url": "https://www.isracard.co.il/credit-cards/basic"
+  },
+  {
+    "access_mode": "direct_html_200",
+    "collector_category": "tax_regulation_6h",
+    "domain": "zatca.gov.sa",
+    "kind": "official_html",
+    "last_verified_at": "2026-12-22",
+    "reuse_permission": "factual_citation_only",
+    "source_id": "src.7b4307dc834e",
+    "url": "https://zatca.gov.sa/en/rulesregulations/vat/pages/about-vat.aspx"
   },
   {
     "access_mode": "direct_html_200",
@@ -5288,6 +5308,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.a9eddb625b5d",
     "url": "https://www.bankofcyprus.com/en-gb/Personal/cards/campaigns/card-transaction-administration-fees/"
+  },
+  {
+    "access_mode": "direct_html_200",
+    "collector_category": "tax_regulation_6h",
+    "domain": "www.argentina.gob.ar",
+    "kind": "legal_norm",
+    "last_verified_at": "2026-12-22",
+    "reuse_permission": "factual_citation_only",
+    "source_id": "src.aa335ce78a71",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/norma-407430/texto"
   },
   {
     "access_mode": "direct_pdf_200",

@@ -9,6 +9,8 @@ from decimal import Decimal, InvalidOperation
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from history import history_issue
+
 ROOT = Path(__file__).resolve().parent.parent
 DEC_RE = re.compile(r"^[0-9]+(\.[0-9]+)?$")
 READ_FAILURE_STATUSES = {"unavailable", "format_drift", "waf_blocked"}
@@ -255,6 +257,9 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
                 if parse_dec(sr.get("markup_pct")) is None:
                     issues.append("scheduled_revision_invalid_decimal")
 
+            if history_issue(r):
+                issues.append(history_issue(r))
+
             # Axis 9: source coherence
             sids = r.get("source_ids") or []
             if not sids or any(s not in sources for s in sids):
@@ -290,7 +295,7 @@ def evaluate_workspace(root: Path, now_dt: dt.datetime | None = None) -> dict:
             continue
         d_rate = parse_dec(t.get("rate_pct"))
         vf, vu = t.get("valid_from"), t.get("valid_until")
-        if d_rate is None or d_rate > Decimal("100") or t.get("market_iso") not in markets or (vf and vu and vf > vu):
+        if d_rate is None or d_rate > Decimal("100") or t.get("market_iso") not in markets or (vf and vu and vf > vu) or history_issue(t):
             quarantined.append(make_incident(
                 target_type="tax_rule", target_id=tid, failure_class="contradiction",
                 reason="invalid_tax_rule_fields", first_detected_at=now_str, last_checked_at=now_str,

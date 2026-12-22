@@ -8,6 +8,8 @@ import re
 import subprocess
 from pathlib import Path
 
+from history import history_issue
+
 ROOT = Path(__file__).resolve().parent.parent
 DB_DIR = ROOT / "db"
 DIST_DIR = ROOT / "dist" / "v1"
@@ -63,7 +65,10 @@ def main() -> None:
         for sr in t.get("scheduled_revisions", []):
             check_decimal_str(sr["rate_pct"], f"tax {t['tax_rule_id']}.scheduled_revisions.rate_pct")
             check_date(sr["valid_from"], f"tax {t['tax_rule_id']}.scheduled_revisions.valid_from")
-        for sid in t.get("source_ids", []):
+        assert not history_issue(t), f"tax {t['tax_rule_id']}: {history_issue(t)}"
+        for entry in t.get("history", []):
+            check_decimal_str(entry["rate_pct"], f"tax {t['tax_rule_id']}.history.rate_pct")
+        for sid in {*t.get("source_ids", []), *(s for e in t.get("history", []) for s in e.get("source_ids", []))}:
             assert sid in sources, f"FK source {sid} missing in tax {t['tax_rule_id']}"
 
     for i in issuers.values():
@@ -112,6 +117,10 @@ def main() -> None:
                 check_decimal_str(sr.get("markup_pct"), f"{r['rule_id']}.scheduled_revisions.markup_pct")
                 check_date(sr["valid_from"], f"{r['rule_id']}.scheduled_revisions.valid_from")
                 absa_sched_count += 1
+            assert not history_issue(r), f"{r['rule_id']}: {history_issue(r)}"
+            for entry in r.get("history", []):
+                check_decimal_str(entry["fx_model"]["markup_pct"], f"{r['rule_id']}.history.markup_pct")
+                assert set(entry.get("source_ids", [])) <= set(sources), f"FK source missing in history of {r['rule_id']}"
             ver_count += 1
             if r["network_id"] == "elo":
                 elo_count += 1

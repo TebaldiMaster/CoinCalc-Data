@@ -5,7 +5,7 @@
     "read_failure": 1,
     "unconfirmed": 0
   },
-  "evaluated_at": "2026-12-22T11:29:15Z",
+  "evaluated_at": "2026-12-22T22:47:31Z",
   "quarantined": [
     {
       "affected_issuer_ids": [
@@ -28,7 +28,7 @@
       ],
       "error_code": null,
       "failure_class": "read_failure",
-      "failure_duration_hours": 11.4,
+      "failure_duration_hours": 22.7,
       "feedback_eligible": false,
       "first_detected_at": "2026-12-22T00:05:17Z",
       "incident_id": "inc.feed.of.br.caixa",
@@ -46,6 +46,6 @@
   "valid_counts": {
     "card_rules": 640,
     "feeds": 30,
-    "tax_rules": 8
+    "tax_rules": 12
   }
 }

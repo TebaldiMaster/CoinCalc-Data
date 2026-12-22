@@ -24,5 +24,6 @@ Each collection workflow calls `publish-catalog.yml`:
 - **Interruption:** clients never see a draft. The next collection, or a manual run of any collection workflow, deletes the unfinished draft and publishes the version on `main`. If the data changed meanwhile, only the newer version is published.
 - **Concurrency:** the collection workflows share the `catalog` concurrency group, so they run one at a time. GitHub keeps only one waiting run and cancels an older one that is waiting. The schedules allow at most two at once.
 - **Future changes:** they are published early in `scheduled_revisions[]` and clients apply them only from `valid_from`. A revision without a start date, or that starts before the current rule, is isolated.
+- **Past changes:** use `tools/history.py` to change a published percentage. It archives the earlier terms in `history[]` and raises `revision`. `build_catalog.py` stops if published terms changed without it. `--correction` is for a value that was wrong and never in force, so nothing is archived.
 
 Publication is off until `05.25`, with two locks: the variable `COINCALC_DATA_SCHEDULES_ENABLED`, and `release_channel: "unreleased_local"` in `build_catalog.py`, which `publish_release.py` refuses.

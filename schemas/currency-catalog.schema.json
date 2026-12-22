@@ -21,6 +21,21 @@
           "billing_currency": { "type": "string", "pattern": "^[A-Z]{3}$" },
           "network_id": { "type": "string" },
           "operation": { "type": "string", "const": "credit_spot_purchase" },
+          "history": {
+            "description": "Earlier terms, oldest first. Each one was in force until the day before replaced_on. With end_detected, that is the day on which the change was seen.",
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["revision", "fx_model", "benefit", "replaced_on"],
+              "properties": {
+                "revision": { "type": "integer", "minimum": 1 },
+                "valid_from": { "type": ["string", "null"], "format": "date" },
+                "replaced_on": { "type": "string", "format": "date" },
+                "end_detected": { "type": "boolean" }
+              }
+            }
+          },
+          "corrects_revision": { "type": "integer", "minimum": 1 },
           "unconfirmed_since": { "type": ["string", "null"], "format": "date" },
           "status": { "type": "string", "const": "verified" }
         }

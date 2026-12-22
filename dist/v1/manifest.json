@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.22-r8",
+  "catalog_version": "2026.12.22-r9",
   "files": {
     "currencies/AED": {
       "bytes": 6753,
@@ -275,11 +275,11 @@
       "version": "2026.12.22-r1"
     },
     "metadata": {
-      "bytes": 396515,
+      "bytes": 397650,
       "path": "metadata.json",
-      "record_count": 1204,
-      "sha256": "68084ec2415efff0281cd2d1986827e7463e51b777096afceb24d032c4ab189f",
-      "version": "2026.12.22-r8"
+      "record_count": 1207,
+      "sha256": "410c38e36645304139788ea5c228d46c7406135efce5f2ec257c6f9f2fd0b14b",
+      "version": "2026.12.22-r9"
     },
     "rates/latest": {
       "bytes": 6984,
@@ -296,14 +296,14 @@
       "version": "2026.12.22-r4"
     },
     "taxes": {
-      "bytes": 6142,
+      "bytes": 7955,
       "path": "taxes.json",
       "record_count": 12,
-      "sha256": "c989d47eda71cb50fa20a8ff7a482002ac2cdd3b4cb8d1a7b1aa0d1d42a1d615",
-      "version": "2026.12.22-r8"
+      "sha256": "dcacd7264515088abb2e9306f1732728f79025e4df347d9b334885af541baa62",
+      "version": "2026.12.22-r9"
     }
   },
-  "generated_at": "2026-12-22T19:26:33Z",
+  "generated_at": "2026-12-22T22:47:31Z",
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,

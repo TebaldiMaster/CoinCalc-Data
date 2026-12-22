@@ -9,6 +9,7 @@ import hashlib
 import json
 from pathlib import Path
 
+from history import lost_history
 from sign_catalog import version_key
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -61,6 +62,14 @@ def check_revocations_kept(previous: list[dict], current: list[dict]) -> None:
         raise SystemExit("Published revocations cannot be removed or changed: " + ", ".join(r["target_id"] for r in lost))
 
 
+def check_history_kept(published: Path, rules: list[dict]) -> None:
+    """Published terms can only be replaced through tools/history.py, so that earlier purchases still find them."""
+    if published.exists():
+        lost = lost_history(load_json(published)["rules"], rules, dt.date.today().isoformat())
+        if lost:
+            raise SystemExit("Changed without keeping the earlier terms (use tools/history.py): " + ", ".join(lost))
+
+
 def main() -> None:
     networks = load_json(DB_DIR / "networks.json")
     currencies = load_json(DB_DIR / "currencies.json")
@@ -73,6 +82,11 @@ def main() -> None:
     published = DIST_DIR / "revocations.json"
     if published.exists():
         check_revocations_kept(load_json(published)["revocations"], revocations)
+
+    # Before writing anything: afterwards the published terms would be gone.
+    check_history_kept(DIST_DIR / "taxes.json", taxes)
+    for card_file in (DB_DIR / "cards").glob("*.json"):
+        check_history_kept(DIST_DIR / "currencies" / card_file.name, load_json(card_file)["rules"])
 
     files_index = {}
 

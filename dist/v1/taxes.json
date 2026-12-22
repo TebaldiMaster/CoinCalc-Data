@@ -1,11 +1,61 @@
 {
   "rules": [
     {
+      "history": [
+        {
+          "rate_pct": "6.38",
+          "replaced_on": "2023-01-02",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.74eeb9509b2f"
+          ],
+          "tax_base": "converted_plus_markup",
+          "valid_from": "2022-07-29",
+          "valid_until": null
+        },
+        {
+          "rate_pct": "5.38",
+          "replaced_on": "2024-01-02",
+          "revision": 2,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.74eeb9509b2f"
+          ],
+          "tax_base": "converted_plus_markup",
+          "valid_from": "2023-01-02",
+          "valid_until": null
+        },
+        {
+          "rate_pct": "4.38",
+          "replaced_on": "2025-01-02",
+          "revision": 3,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.74eeb9509b2f"
+          ],
+          "tax_base": "converted_plus_markup",
+          "valid_from": "2024-01-02",
+          "valid_until": null
+        },
+        {
+          "rate_pct": "3.38",
+          "replaced_on": "2025-05-23",
+          "revision": 4,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.74eeb9509b2f"
+          ],
+          "tax_base": "converted_plus_markup",
+          "valid_from": "2025-01-02",
+          "valid_until": null
+        }
+      ],
       "market_iso": "BR",
       "name": "Imposto sobre Operações Financeiras",
       "notes": "Decreto 12.499/2025; incide sobre compras internacionais no crédito.",
       "rate_pct": "3.50",
-      "revision": 1,
+      "revision": 5,
       "source_ids": [
         "src.f3ac83505026"
       ],
@@ -63,18 +113,34 @@
       "valid_until": null
     },
     {
+      "history": [
+        {
+          "rate_pct": "5.00",
+          "replaced_on": "2020-07-01",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.7b4307dc834e"
+          ],
+          "tax_base": "markup_only",
+          "valid_from": "2018-01-01",
+          "valid_until": null
+        }
+      ],
       "market_iso": "SA",
       "name": "Value Added Tax",
       "notes": "Incide sobre a comissão internacional de cartão na Arábia Saudita.",
       "rate_pct": "15.00",
-      "revision": 1,
-      "source_ids": [],
+      "revision": 2,
+      "source_ids": [
+        "src.7b4307dc834e"
+      ],
       "sphere": "national",
       "status": "active",
       "tax_base": "markup_only",
       "tax_code": "VAT",
       "tax_rule_id": "sa.vat.fx_fee",
-      "valid_from": null,
+      "valid_from": "2020-07-01",
       "valid_until": null
     },
     {
@@ -98,13 +164,15 @@
       "notes": "Percepção tributária argentina sobre consumos em moeda estrangeira liquidados em ARS.",
       "rate_pct": "30.00",
       "revision": 1,
-      "source_ids": [],
+      "source_ids": [
+        "src.aa335ce78a71"
+      ],
       "sphere": "federal",
       "status": "active",
       "tax_base": "principal_only",
       "tax_code": "RG",
       "tax_rule_id": "ar.rg_arca.fx_intl",
-      "valid_from": null,
+      "valid_from": "2024-12-19",
       "valid_until": null
     },
     {

@@ -23,6 +23,7 @@ A difference stays in `state/collector_status.json` (`changed_at`) until it is r
 
 ```bash
 python3 tools/review_changes.py                    # pages, what changed, and the rules that use them
+python3 tools/history.py <id> --from <date> --percent <new>   # keeps the earlier percentage; --detected without an official date
 python3 tools/review_changes.py --done <feed_id>   # after checking the page and correcting db/
 ```
 
