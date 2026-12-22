@@ -100,7 +100,15 @@ pub struct FxModel {
 3. Verify the exact `bytes` and `sha256` of each one, store it by its SHA-256, and only then replace the active manifest. An interrupted or invalid download changes nothing.
 4. Each card keeps the commercial terms already applied to it (`revision`, `fx_model`, `benefit`, validity dates and `scheduled_revisions`) until the user authorizes the new ones. Taxes, revocations and quotes follow the newest catalog.
 
-The core operations are `CATALOG_MANIFEST`, `CATALOG_FILE` and `CARD_RECORDS`, in `core/README.md` of CoinCalc. Backups for rollback belong to `05.16`.
+The core operations are `CATALOG_MANIFEST`, `CATALOG_FILE` and `CARD_RECORDS`, in `core/README.md` of CoinCalc.
+
+### Restoring a copy
+
+- The apps keep the manifests, signatures and files of the three previous downloads, besides the active one and the copy inside the app.
+- Before listing a copy, check its signature, compatibility and the hash of every file again. The copy inside the app has no signature.
+- Restoring needs a choice and a confirmation. Cards with terms newer than the restored version go back to its terms. Older terms and all revocations stay.
+- Downloads are still compared with the newest version ever accepted. The published version does not undo a restore, and only a newer one replaces it.
+- After an app update, a download older than the new copy inside the app is no longer used, but it can still be restored.
 
 ## Copy inside the apps
 
