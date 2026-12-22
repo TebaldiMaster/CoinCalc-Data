@@ -2,6 +2,7 @@
 
 ## [Unreleased] - 2026-12-21 (`2026.12.21-r1`)
 
+- Added categorized collection engine (`tools/collect.py`, `db/collectors.json`), `state/collector_status.json` tracking, `dist/v1/rates/latest.json` daily FX snapshot, 3 GitHub Actions workflows (`collect-taxes-6h.yml`, `collect-rates-daily.yml`, `collect-issuers-weekly.yml`), and `docs/costs-and-contracts.md` (`05.07`).
 - Initialized independent `CoinCalc-Data` repository structure (`05.06`).
 - Imported 724 audited entries from `05.05` across 62 markets, 38 currencies, and 8 networks (`640` verified including `15` Elo Internacional, `79` unavailable, `5` sanctioned).
 - Added independent `taxes.json` catalog, 38 currency shards in `dist/v1/currencies/`, canonical SHA-256 `manifest.json`, JSON Schemas, Rust reader contract, and gitignored `private/` boundary.

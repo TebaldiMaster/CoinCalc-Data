@@ -1,0 +1,15 @@
+# Costs, Contracts, and Source Dependencies
+
+## Source Classification
+
+| Category | Cost | Contract Required | Examples in `CoinCalc-Data` | Policy |
+|---|---|---|---|---|
+| **Free Public Open APIs** | $0 | No | BCB DASFN (`taxas_cartoes` for 7 BR banks), BCB PTAX, ECB Daily XML, SFC TRM (`datos.gov.co`), Banka Slovenije (`api.bsi.si`), MAS (`data.gov.sg`), MNB SOAP, SARB WebApi, Open Finance Brasil PF (5 BR banks) | Primary automated feeds |
+| **Free Public Web/PDF Monitors** | $0 | No | 728 official issuer PDF/HTML URLs (`issuer_tariff_weekly`), 4 HTML daily FX tables (`Inter`, `card complete`, `PKO BP`, `Akbank`) | Conditional GET + in-memory SHA-256 hash only; never redistribute raw files |
+| **WAF-Blocked Sources** | $0 | No | `br.bradesco`, `br.santander` | Never bypass WAF/403; declared `ptax_estimate_with_notice` fallback |
+| **Contract-Required / Paid APIs** | Paid / Partner | Yes | Visa Developer FX API, Mastercard Currency Conversion API, Amex/JCB/UnionPay/Discover/Diners/Elo proprietary APIs, Wise Business API, OpenExchangeRates / Fixer / XE / LSEG | **Do not depend on** until explicit commercial contract & key approval |
+
+## GitHub Actions Runner Cost
+
+- **Public repository (`05.25` target):** **$0/month** (unlimited standard Ubuntu runner minutes on public GitHub repositories).
+- **Private staging repository (if used before `05.25`):** ~180–240 minutes/month (`collect-taxes-6h` 4×/day, `collect-rates-daily` 1×/day, `collect-issuers-weekly` 1×/week), under 12% of the 2,000 free monthly minutes.

@@ -141,6 +141,30 @@ def main() -> None:
     for tp in tracked_priv:
         assert tp in ("private/.gitkeep", "private/README.md"), f"Forbidden tracked private file: {tp}"
 
+    # Validate 05.07 collector registry, state, and live FX snapshot if present
+    coll_path = DB_DIR / "collectors.json"
+    if coll_path.exists():
+        coll = load_json(coll_path)
+        assert set(coll["categories"].keys()) == {"tax_regulation_6h", "fx_rate_daily", "issuer_tariff_weekly"}
+        for f in coll["feeds"]:
+            if f.get("url"):
+                assert "vertexaisearch" not in f["url"]
+            if f.get("issuer_id"):
+                assert f["issuer_id"] in issuers, f"FK issuer missing in collector {f['feed_id']}"
+            if f.get("tax_rule_id"):
+                assert f["tax_rule_id"] in taxes, f"FK tax_rule missing in collector {f['feed_id']}"
+
+    rates_path = DIST_DIR / "rates" / "latest.json"
+    if rates_path.exists():
+        latest = load_json(rates_path)
+        for fid, rf in latest["feeds"].items():
+            if rf.get("issuer_id"):
+                assert rf["issuer_id"] in issuers
+            if "rate" in rf:
+                check_decimal_str(rf["rate"], f"rates.latest.{fid}.rate")
+            for cur, val in (rf.get("rates") or {}).items():
+                check_decimal_str(val, f"rates.latest.{fid}.rates.{cur}")
+
     print(
         f"VALIDATED 100%: {ver_count + unavail_count + sanc_count} entries "
         f"({ver_count} verified [{elo_count} Elo, {waf_count} waf_fallback, {absa_sched_count} scheduled_2027], "

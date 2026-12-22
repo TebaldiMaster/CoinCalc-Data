@@ -1,0 +1,46 @@
+name: Collect Issuers, Networks and Products (Weekly)
+
+on:
+  schedule:
+    - cron: "0 6 * * 0"
+  workflow_dispatch:
+    inputs:
+      feed:
+        description: "Optional single feed_id"
+        required: false
+        default: ""
+      weekly_limit:
+        description: "Optional limit for source watch URLs"
+        required: false
+        default: ""
+      dry_run:
+        description: "Dry run without modifying state"
+        type: boolean
+        required: false
+        default: false
+
+concurrency:
+  group: collect-issuers-weekly
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  collect-issuers:
+    if: github.event_name == 'workflow_dispatch' || vars.COINCALC_DATA_SCHEDULES_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run weekly issuer/network/product collector
+        run: |
+          args="--category issuer_tariff_weekly"
+          if [ -n "${{ inputs.feed }}" ]; then args="$args --feed ${{ inputs.feed }}"; fi
+          if [ -n "${{ inputs.weekly_limit }}" ]; then args="$args --weekly-limit ${{ inputs.weekly_limit }}"; fi
+          if [ "${{ inputs.dry_run }}" = "true" ]; then args="$args --dry-run"; fi
+          python3 tools/collect.py $args | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Validate catalog
+        run: python3 tools/validate_catalog.py

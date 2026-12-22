@@ -1,0 +1,328 @@
+{
+  "schema_version": 1,
+  "categories": {
+    "tax_regulation_6h": {
+      "cron": "0 */6 * * *",
+      "description": "Taxes and legal FX regulation monitors every 6 hours",
+      "max_age_hours": 12
+    },
+    "fx_rate_daily": {
+      "cron": "30 13 * * *",
+      "description": "Daily FX conversion rates (BCB DASFN, Central Banks, HTML tables, declared WAF fallbacks)",
+      "max_age_hours": 96
+    },
+    "issuer_tariff_weekly": {
+      "cron": "0 6 * * 0",
+      "description": "Weekly Open Finance BR credit card portfolios and official PDF/HTML drift monitor",
+      "max_age_hours": 192
+    }
+  },
+  "feeds": [
+    {
+      "feed_id": "tax.br.iof",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_html_watch",
+      "tax_rule_id": "br.iof.credit_intl",
+      "url": "https://legis.senado.gov.br/norma/41026545/publicacao/41049254",
+      "keywords": ["IOF", "12.499"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.ar.rg_arca",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_html_watch",
+      "tax_rule_id": "ar.rg_arca.fx_intl",
+      "url": "https://www.bcra.gob.ar/que-cotizacion-se-aplica-a-consumos-en-dolares/",
+      "keywords": ["dólar", "tarjeta"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.pt.imposto_selo",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_linked_rule_watch",
+      "tax_rule_id": "pt.imposto_selo.fx_fee",
+      "url": null,
+      "keywords": ["Imposto do Selo"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.in.gst",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_html_watch",
+      "tax_rule_id": "in.gst.forex_markup",
+      "url": "https://www.icici.bank.in/personal-banking/cards/credit-card/travel-easy/international-transactions",
+      "keywords": ["GST"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.ae.vat",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_linked_rule_watch",
+      "tax_rule_id": "ae.vat.fx_fee",
+      "url": null,
+      "keywords": ["VAT"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.sa.vat",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_linked_rule_watch",
+      "tax_rule_id": "sa.vat.fx_fee",
+      "url": null,
+      "keywords": ["VAT"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.uy.iva",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_linked_rule_watch",
+      "tax_rule_id": "uy.iva.fx_fee",
+      "url": null,
+      "keywords": ["IVA"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "tax.ec.isd",
+      "category": "tax_regulation_6h",
+      "adapter": "tax_linked_rule_watch",
+      "tax_rule_id": "ec.isd.intl",
+      "url": null,
+      "keywords": ["ISD"],
+      "max_age_hours": 12
+    },
+    {
+      "feed_id": "fx.br.banco_do_brasil",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.banco_do_brasil",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://api-dadosabertos-ws.bb.com.br/dadosabertos/v1/taxasCartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.caixa",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.caixa_economica_federal",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://api.caixa.gov.br:8443/dadosabertos/taxasCartoes/1.2.0/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.c6_bank",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.c6_bank",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://dadosabertos-p.c6bank.info/cartao/taxasCartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.banrisul",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.banrisul",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://www.banrisul.com.br/bob/data/opendata/cartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.unicred",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.unicred",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://api.e-unicred.com.br/dados-abertos/v1/taxas-cartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.banco_bmg",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.banco_bmg",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://api-partners.bancobmg.com.br/bacen-dados-abertos/v1/taxascartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.br.nubank",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_dasfn_json",
+      "issuer_id": "br.nubank",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://dadosabertos.nubank.com.br/taxasCartoes/itens/ultimo",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.bcb_ptax",
+      "category": "fx_rate_daily",
+      "adapter": "bcb_ptax_json",
+      "issuer_id": "br.mercado_pago",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoDolarPeriodo(dataInicial=@di,dataFinalCotacao=@df)?@di='{start_mmddyyyy}'&@df='{end_mmddyyyy}'&$format=json",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.ecb_daily",
+      "category": "fx_rate_daily",
+      "adapter": "ecb_daily_xml",
+      "issuer_id": null,
+      "base_currency": "EUR",
+      "quote_currency": "MULTI",
+      "url": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.sfc_trm",
+      "category": "fx_rate_daily",
+      "adapter": "sfc_trm_json",
+      "issuer_id": null,
+      "base_currency": "USD",
+      "quote_currency": "COP",
+      "url": "https://www.datos.gov.co/resource/32sa-8pi3.json?$limit=1&$order=vigenciadesde%20DESC",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.bsi_eur_usd",
+      "category": "fx_rate_daily",
+      "adapter": "bsi_daily_json",
+      "issuer_id": null,
+      "base_currency": "EUR",
+      "quote_currency": "USD",
+      "url": "https://api.bsi.si/exchange/daily?code=USD&date={yyyy_mm}",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.mas_sgd",
+      "category": "fx_rate_daily",
+      "adapter": "mas_sgd_json",
+      "issuer_id": null,
+      "base_currency": "USD",
+      "quote_currency": "SGD",
+      "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&limit=5",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.cb.sarb_rates",
+      "category": "fx_rate_daily",
+      "adapter": "sarb_indicators_json",
+      "issuer_id": null,
+      "base_currency": "USD",
+      "quote_currency": "ZAR",
+      "url": "https://custom.resbank.co.za/SarbWebApi/WebIndicators/CurrentMarketRates",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.html.br_inter",
+      "category": "fx_rate_daily",
+      "adapter": "html_fingerprint",
+      "issuer_id": "br.inter",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "url": "https://inter.co/pra-voce/cartoes/cotacao-dolar/",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.html.at_card_complete",
+      "category": "fx_rate_daily",
+      "adapter": "html_fingerprint",
+      "issuer_id": "at.card_complete",
+      "base_currency": "EUR",
+      "quote_currency": "MULTI",
+      "url": "https://cardcomplete.com/faq",
+      "max_age_hours": 168
+    },
+    {
+      "feed_id": "fx.html.pl_pko_bp",
+      "category": "fx_rate_daily",
+      "adapter": "html_fingerprint",
+      "issuer_id": "pl.pko_bp",
+      "base_currency": "USD",
+      "quote_currency": "PLN",
+      "url": "https://www.pkobp.pl/pomoc-kontakt/karty-platnosci/jak-rozliczane-sa-transakcje-wykonane-karta",
+      "max_age_hours": 168
+    },
+    {
+      "feed_id": "fx.html.tr_akbank",
+      "category": "fx_rate_daily",
+      "adapter": "html_fingerprint",
+      "issuer_id": "tr.akbank",
+      "base_currency": "USD",
+      "quote_currency": "TRY",
+      "url": "https://www.akbank.com/mevduat-yatirim/yatirim/doviz/canli-doviz-kurlari",
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.fallback.br_bradesco",
+      "category": "fx_rate_daily",
+      "adapter": "waf_fallback_declared",
+      "issuer_id": "br.bradesco",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "fallback_feed_id": "fx.cb.bcb_ptax",
+      "reason": "akamai_waf_403_no_bypass",
+      "url": null,
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "fx.fallback.br_santander",
+      "category": "fx_rate_daily",
+      "adapter": "waf_fallback_declared",
+      "issuer_id": "br.santander",
+      "base_currency": "USD",
+      "quote_currency": "BRL",
+      "fallback_feed_id": "fx.cb.bcb_ptax",
+      "reason": "akamai_waf_403_no_bypass",
+      "url": null,
+      "max_age_hours": 96
+    },
+    {
+      "feed_id": "of.br.caixa",
+      "category": "issuer_tariff_weekly",
+      "adapter": "open_finance_br_cards",
+      "issuer_id": "br.caixa_economica_federal",
+      "url": "https://api.openbanking.caixa.gov.br/open-banking/opendata-creditcards/v1/personal-credit-cards",
+      "max_age_hours": 192
+    },
+    {
+      "feed_id": "of.br.banrisul",
+      "category": "issuer_tariff_weekly",
+      "adapter": "open_finance_br_cards",
+      "issuer_id": "br.banrisul",
+      "url": "https://openbanking.banrisul.com.br/open-banking/opendata-creditcards/v1/personal-credit-cards",
+      "max_age_hours": 192
+    },
+    {
+      "feed_id": "of.br.unicred",
+      "category": "issuer_tariff_weekly",
+      "adapter": "open_finance_br_cards",
+      "issuer_id": "br.unicred",
+      "url": "https://api.e-unicred.com.br/open-banking/opendata-creditcards/v1/personal-credit-cards",
+      "max_age_hours": 192
+    },
+    {
+      "feed_id": "of.br.banco_bmg",
+      "category": "issuer_tariff_weekly",
+      "adapter": "open_finance_br_cards",
+      "issuer_id": "br.banco_bmg",
+      "url": "https://api-bmg.bancobmg.com.br/open-banking/opendata-creditcards/v1/personal-credit-cards",
+      "max_age_hours": 192
+    },
+    {
+      "feed_id": "of.br.banco_do_brasil",
+      "category": "issuer_tariff_weekly",
+      "adapter": "open_finance_br_cards",
+      "issuer_id": "br.banco_do_brasil",
+      "url": "https://opendata.api.bb.com.br/open-banking/opendata-creditcards/v1/personal-credit-cards?page=1",
+      "max_age_hours": 192
+    }
+  ]
+}
