@@ -201,16 +201,6 @@
       "max_age_hours": 96
     },
     {
-      "feed_id": "fx.cb.mas_sgd",
-      "category": "fx_rate_daily",
-      "adapter": "mas_sgd_json",
-      "issuer_id": null,
-      "base_currency": "USD",
-      "quote_currency": "SGD",
-      "url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&limit=1",
-      "max_age_hours": 96
-    },
-    {
       "feed_id": "fx.cb.sarb_rates",
       "category": "fx_rate_daily",
       "adapter": "sarb_indicators_json",

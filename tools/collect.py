@@ -187,25 +187,6 @@ def parse_fx_feed(feed: dict, body: bytes) -> tuple[dict | None, str | None]:
                 return None, "missing_bsi_value"
             return {"rate": rate, "quote_date": qdate}, None
 
-        if adapter == "mas_sgd_json":
-            doc = json.loads(body.decode("utf-8"))
-            res_obj = doc.get("result") or {}
-            total = int(res_obj.get("total") or 0)
-            recs = res_obj.get("records") or []
-            if total > 5:
-                tail_url = f"https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&offset={total - 5}&limit=5"
-                tail = http_get(tail_url, {})
-                if tail["status"] == "ok":
-                    recs = (json.loads(tail["body"].decode("utf-8")).get("result") or {}).get("records") or recs
-            if not recs:
-                return None, "empty_mas_records"
-            row = max(recs, key=lambda x: x.get("date") or "")
-            rate = to_decimal_str(row.get("exchange_rate_usd"))
-            qdate = row.get("date")
-            if not rate or not qdate:
-                return None, "missing_mas_exchange_rate_usd"
-            return {"rate": rate, "quote_date": qdate}, None
-
         if adapter == "sarb_indicators_json":
             arr = json.loads(body.decode("utf-8"))
             if not isinstance(arr, list) or not arr:

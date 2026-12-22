@@ -19,7 +19,7 @@
     "fx.br.banco_bmg": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.banco_bmg",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -31,7 +31,7 @@
     "fx.br.banco_do_brasil": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.banco_do_brasil",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -43,7 +43,7 @@
     "fx.br.banrisul": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 0.33,
+      "delay_hours": 2.85,
       "issuer_id": "br.banrisul",
       "quote_currency": "BRL",
       "quote_date": "2026-12-22",
@@ -55,7 +55,7 @@
     "fx.br.c6_bank": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.c6_bank",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -67,7 +67,7 @@
     "fx.br.caixa": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.caixa_economica_federal",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -79,7 +79,7 @@
     "fx.br.nubank": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 48.33,
+      "delay_hours": 50.85,
       "issuer_id": "br.nubank",
       "quote_currency": "BRL",
       "quote_date": "2026-12-20",
@@ -91,7 +91,7 @@
     "fx.br.unicred": {
       "adapter": "bcb_dasfn_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.unicred",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -103,7 +103,7 @@
     "fx.cb.bcb_ptax": {
       "adapter": "bcb_ptax_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": "br.mercado_pago",
       "quote_currency": "BRL",
       "quote_date": "2026-12-21",
@@ -115,7 +115,7 @@
     "fx.cb.bsi_eur_usd": {
       "adapter": "bsi_daily_json",
       "base_currency": "EUR",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "USD",
       "quote_date": "2026-12-21",
@@ -127,7 +127,7 @@
     "fx.cb.ecb_daily": {
       "adapter": "ecb_daily_xml",
       "base_currency": "EUR",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "MULTI",
       "quote_date": "2026-12-21",
@@ -166,22 +166,10 @@
       "stale": false,
       "status": "unchanged_304"
     },
-    "fx.cb.mas_sgd": {
-      "adapter": "mas_sgd_json",
-      "base_currency": "USD",
-      "delay_hours": 97968.33,
-      "issuer_id": null,
-      "quote_currency": "SGD",
-      "quote_date": "2015-10-19",
-      "rate": "1.3827",
-      "source_url": "https://data.gov.sg/api/action/datastore_search?resource_id=d_046ff8d521a218d9178178cfbfc45c2c&limit=1",
-      "stale": true,
-      "status": "ok"
-    },
     "fx.cb.sarb_rates": {
       "adapter": "sarb_indicators_json",
       "base_currency": "USD",
-      "delay_hours": 24.33,
+      "delay_hours": 26.85,
       "issuer_id": null,
       "quote_currency": "ZAR",
       "quote_date": "2026-12-21",
@@ -193,7 +181,7 @@
     "fx.cb.sfc_trm": {
       "adapter": "sfc_trm_json",
       "base_currency": "USD",
-      "delay_hours": 0.33,
+      "delay_hours": 2.85,
       "issuer_id": null,
       "quote_currency": "COP",
       "quote_date": "2026-12-22",
@@ -233,7 +221,7 @@
       "quote_date": null,
       "source_url": "https://www.pkobp.pl/pomoc-kontakt/karty-platnosci/jak-rozliczane-sa-transakcje-wykonane-karta",
       "stale": false,
-      "status": "unchanged_304"
+      "status": "ok"
     },
     "fx.html.tr_akbank": {
       "adapter": "html_fingerprint",
@@ -247,6 +235,6 @@
       "status": "ok"
     }
   },
-  "generated_at": "2026-12-22T00:19:57Z",
+  "generated_at": "2026-12-22T02:51:20Z",
   "schema_version": 1
 }
