@@ -1,8 +1,8 @@
-name: Collect Issuers, Networks and Products (Weekly)
+name: Collect Issuers, Networks and Products (Daily)
 
 on:
   schedule:
-    - cron: "0 6 * * 0"
+    - cron: "0 6 * * *"
   workflow_dispatch:
     inputs:
       feed:
@@ -37,7 +37,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run weekly issuer/network/product collector
+      - name: Run daily issuer/network/product collector
         run: |
           args="--category issuer_tariff_weekly"
           if [ -n "${{ inputs.feed }}" ]; then args="$args --feed ${{ inputs.feed }}"; fi

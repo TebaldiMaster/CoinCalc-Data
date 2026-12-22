@@ -12,8 +12,8 @@
       "max_age_hours": 96
     },
     "issuer_tariff_weekly": {
-      "cron": "0 6 * * 0",
-      "description": "Weekly Open Finance BR credit card portfolios and official PDF/HTML drift monitor",
+      "cron": "0 6 * * *",
+      "description": "Daily Open Finance BR credit card portfolios and official PDF/HTML drift monitor",
       "max_age_hours": 192
     }
   },

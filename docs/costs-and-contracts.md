@@ -12,4 +12,4 @@
 ## GitHub Actions Runner Cost
 
 - **Public repository (`05.25` target):** **$0/month** (unlimited standard Ubuntu runner minutes on public GitHub repositories).
-- **Private staging repository (if used before `05.25`):** ~180–240 minutes/month (`collect-taxes-6h` 4×/day, `collect-rates-daily` 1×/day, `collect-issuers-weekly` 1×/week), under 12% of the 2,000 free monthly minutes.
+- **Private staging repository (if used before `05.25`):** the earlier estimate of 180–240 minutes/month assumed weekly tariff collection. `collect-issuers-daily` now runs every day, so measure one full run and redo the estimate before using a private repository (2,000 free monthly minutes).

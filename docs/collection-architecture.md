@@ -6,7 +6,7 @@
 |---|---|---|---|
 | `tax_regulation_6h` | `0 */6 * * *` | `.github/workflows/collect-taxes-6h.yml` | Monitor official tax & FX regulation references (`taxes.json`) |
 | `fx_rate_daily` | `30 13 * * *` | `.github/workflows/collect-rates-daily.yml` | Collect daily BCB DASFN, Central Bank APIs, HTML FX tables, and write `dist/v1/rates/latest.json` |
-| `issuer_tariff_weekly` | `0 6 * * 0` | `.github/workflows/collect-issuers-weekly.yml` | Poll BR Open Finance card portfolios and conditional GET of official PDF/HTML sources, with changes reported for review |
+| `issuer_tariff_weekly` | `0 6 * * *` | `.github/workflows/collect-issuers-daily.yml` | Poll BR Open Finance card portfolios and conditional GET of official PDF/HTML sources, with changes reported for review |
 
 ## Reliability, Drift, and Staleness Rules
 
@@ -30,7 +30,7 @@ Commit the state file after `--done`. The first read of a source is its starting
 
 ## Known Gaps (reviewed on 2026-12-22, `05.23`)
 
-- **Tariffs are checked weekly.** Approved decision 13 asks for daily issuer tariffs and weekly banks, networks, and products. Both currently share `issuer_tariff_weekly`.
+- **The category is still named `issuer_tariff_weekly`.** It runs every day, as decision 13 asks for tariffs. The name is part of the published catalog, so it was kept.
 - **A changed page does not change a rule.** It is only reported (see below). The percentage must be corrected by hand.
 - **Some sources cannot be watched.** Pages that block automated reads never report a change. Tax feeds without a URL (`tax_linked_rule_watch`) are not read at all.
 - **Tax feeds report changes but do not update rates.** None of the four `*.wise_fee` taxes has a feed.
