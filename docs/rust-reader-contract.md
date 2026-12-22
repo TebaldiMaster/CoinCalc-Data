@@ -18,16 +18,15 @@ pub struct ManifestV1 {
     pub min_core_version: String,
     pub release_channel: String,
     pub generated_at: String,
-    pub signature: ManifestSignature,
     pub files: BTreeMap<String, ManifestFileEntry>,
     pub totals: ManifestTotals,
 }
 
+// manifest.sig.json: { "signatures": [ManifestSignature] }
 pub struct ManifestSignature {
-    pub algorithm: String,
-    pub key_id: Option<String>,
-    pub value: Option<String>,
-    pub status: String,
+    pub algorithm: String, // "ed25519"
+    pub key_id: String,
+    pub signature: String, // base64, 64 bytes
 }
 
 pub struct ManifestFileEntry {
@@ -86,6 +85,6 @@ pub struct FxModel {
 
 ## Atomic Update and Rollback Flow (`05.15` / `05.16`)
 
-1. Fetch `manifest.json`, verify `schema_version == 1`, signature (once `05.09` is active), and monotonic `catalog_version` (anti-regression).
+1. Fetch `manifest.json` and `manifest.sig.json`. Verify the signature over the raw bytes of `manifest.json` before parsing it, then `schema_version`, `min_core_version`, and monotonic `catalog_version`. The full rules and their order are in [Distribution Security](distribution-security.md).
 2. Compare `files["taxes"].sha256` and only the user's active `files["currencies/<CUR>"].sha256` against local cache.
 3. Download modified shards into a staging directory, verify exact `bytes` and `sha256`, then atomically swap into the active store while preserving up to 3 prior valid snapshots for rollback.

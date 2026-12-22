@@ -3,7 +3,7 @@
   "$id": "https://coincalc.dev/schemas/v1/manifest.schema.json",
   "title": "CoinCalc-Data Manifest v1",
   "type": "object",
-  "required": ["schema_version", "catalog_version", "min_core_version", "release_channel", "generated_at", "signature", "files", "totals"],
+  "required": ["schema_version", "catalog_version", "min_core_version", "release_channel", "generated_at", "files", "totals"],
   "additionalProperties": false,
   "properties": {
     "schema_version": { "type": "integer", "const": 1 },
@@ -11,16 +11,6 @@
     "min_core_version": { "type": "string" },
     "release_channel": { "type": "string", "enum": ["unreleased_local", "stable", "staged"] },
     "generated_at": { "type": "string" },
-    "signature": {
-      "type": "object",
-      "required": ["algorithm", "key_id", "value", "status"],
-      "properties": {
-        "algorithm": { "type": "string", "const": "ed25519" },
-        "key_id": { "type": ["string", "null"] },
-        "value": { "type": ["string", "null"] },
-        "status": { "type": "string", "enum": ["pending_05_09", "signed"] }
-      }
-    },
     "files": {
       "type": "object",
       "additionalProperties": {

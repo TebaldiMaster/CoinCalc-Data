@@ -127,7 +127,7 @@ def main() -> None:
     assert absa_sched_count == 3, f"Expected 3 scheduled_2027, got {absa_sched_count}"
 
     # Verify manifest SHA-256 & byte lengths
-    assert len(manifest["files"]) == 40, f"Expected 40 dist files, got {len(manifest['files'])}"
+    assert len(manifest["files"]) == 42, f"Expected 42 dist files, got {len(manifest['files'])}"
     for _, meta in manifest["files"].items():
         fp = DIST_DIR / meta["path"]
         raw = fp.read_bytes()

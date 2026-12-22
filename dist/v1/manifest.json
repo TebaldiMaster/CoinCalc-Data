@@ -267,11 +267,25 @@
       "sha256": "a6ccb92718289a2a82f01b48d80727925f9c51e2243aa11aece3066e5c44af69",
       "version": "2026.12.21-r1"
     },
+    "incidents": {
+      "bytes": 1610,
+      "path": "incidents.json",
+      "record_count": 1,
+      "sha256": "c10b36b61fa7f54ce9c563b4169f3db111fb37c02a113b5cb64ee4838cb59541",
+      "version": "2026.12.21-r1"
+    },
     "metadata": {
       "bytes": 393972,
       "path": "metadata.json",
       "record_count": 1197,
       "sha256": "3c8fb15c3ea8b949db3c7cd011bb2eaa3b092b1b29c4c12c884676b7a3a2a3dd",
+      "version": "2026.12.21-r1"
+    },
+    "rates/latest": {
+      "bytes": 7508,
+      "path": "rates/latest.json",
+      "record_count": 16,
+      "sha256": "6107dde5987b930378910ec5fedead95a46d562528eccc67548c65a5c4f5a950",
       "version": "2026.12.21-r1"
     },
     "taxes": {
@@ -286,12 +300,6 @@
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,
-  "signature": {
-    "algorithm": "ed25519",
-    "key_id": null,
-    "status": "pending_05_09",
-    "value": null
-  },
   "totals": {
     "currencies": 38,
     "markets": 62,

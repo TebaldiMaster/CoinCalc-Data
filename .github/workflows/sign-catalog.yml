@@ -1,0 +1,45 @@
+name: Sign Catalog
+
+# Never collects: it signs only what is already committed on main.
+on:
+  workflow_dispatch:
+    inputs:
+      catalog_version:
+        description: "New version, for example 2026.12.22-r1"
+        required: true
+
+concurrency:
+  group: sign-catalog
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  sign:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: catalog-signing
+    steps:
+      # Pinned to commits: a moved tag must not reach the signing key.
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Build
+        env:
+          CATALOG_VERSION: ${{ inputs.catalog_version }}
+        run: python3 tools/build_catalog.py --catalog-version "$CATALOG_VERSION" --timestamp "$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+      - name: Validate and sign
+        env:
+          SIGNING_KEY: ${{ secrets.COINCALC_SIGNING_KEY }}
+          COINCALC_SIGNING_PASSPHRASE: ${{ secrets.COINCALC_SIGNING_PASSPHRASE }}
+        run: |
+          umask 077
+          trap 'rm -f "$RUNNER_TEMP/signing.pem"' EXIT
+          printf '%s\n' "$SIGNING_KEY" > "$RUNNER_TEMP/signing.pem"
+          python3 tools/sign_catalog.py sign --key "$RUNNER_TEMP/signing.pem"
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with:
+          name: catalog-${{ inputs.catalog_version }}
+          path: dist/v1
+          if-no-files-found: error

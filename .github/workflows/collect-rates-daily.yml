@@ -39,5 +39,7 @@ jobs:
           python3 tools/collect.py $args | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Validate and isolate records
         run: python3 tools/validate_and_isolate.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Rebuild manifest
+        run: python3 tools/build_catalog.py
       - name: Validate catalog and latest rates
         run: python3 tools/validate_catalog.py

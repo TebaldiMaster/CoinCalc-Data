@@ -91,18 +91,23 @@ def main() -> None:
             "record_count": len(shard["rules"]) + len(shard["excluded"]),
         }
 
+    # Written by collect.py and validate_and_isolate.py; indexed here so the signature covers them too.
+    for name, records in (("incidents", "incidents"), ("rates/latest", "feeds")):
+        raw = (DIST_DIR / f"{name}.json").read_bytes()
+        files_index[name] = {
+            "path": f"{name}.json",
+            "version": args.catalog_version,
+            "sha256": hashlib.sha256(raw).hexdigest(),
+            "bytes": len(raw),
+            "record_count": len(json.loads(raw)[records]),
+        }
+
     manifest = {
         "schema_version": 1,
         "catalog_version": args.catalog_version,
         "min_core_version": "0.5.3",
         "release_channel": "unreleased_local",
         "generated_at": args.timestamp,
-        "signature": {
-            "algorithm": "ed25519",
-            "key_id": None,
-            "value": None,
-            "status": "pending_05_09",
-        },
         "files": files_index,
         "totals": {
             "markets": len(markets),
@@ -115,6 +120,7 @@ def main() -> None:
         },
     }
     write_canonical(DIST_DIR / "manifest.json", manifest)
+    (DIST_DIR / "manifest.sig.json").unlink(missing_ok=True)  # it signed the previous manifest
     print(f"Built dist/v1 ({len(files_index)} files + manifest.json) -> {ver_total} verified, {unavail_total} unavailable, {sanctioned_total} sanctioned.")
 
 
