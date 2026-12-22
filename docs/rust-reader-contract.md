@@ -96,5 +96,18 @@ pub struct FxModel {
 ## Atomic Update and Rollback Flow (`05.15` / `05.16`)
 
 1. Fetch `manifest.json` and `manifest.sig.json`. Verify the signature over the raw bytes of `manifest.json` before parsing it, then `schema_version`, `min_core_version`, and monotonic `catalog_version`. The full rules and their order are in [Distribution Security](distribution-security.md).
-2. Compare `files["taxes"].sha256` and only the user's active `files["currencies/<CUR>"].sha256` against local cache.
-3. Download modified shards into a staging directory, verify exact `bytes` and `sha256`, then atomically swap into the active store while preserving up to 3 prior valid snapshots for rollback.
+2. Compare the `sha256` of every file with the local copies and download only the files that changed.
+3. Verify the exact `bytes` and `sha256` of each one, store it by its SHA-256, and only then replace the active manifest. An interrupted or invalid download changes nothing.
+4. Each card keeps the commercial terms already applied to it (`revision`, `fx_model`, `benefit`, validity dates and `scheduled_revisions`) until the user authorizes the new ones. Taxes, revocations and quotes follow the newest catalog.
+
+The core operations are `CATALOG_MANIFEST`, `CATALOG_FILE` and `CARD_RECORDS`, in `core/README.md` of CoinCalc. Backups for rollback belong to `05.16`.
+
+## Copy inside the apps
+
+Before an app build, copy the whole `dist/v1/` over the catalog folder of each app:
+
+| App | Folder |
+|---|---|
+| Linux | `assets/catalog/` |
+| Android | `platforms/android/app/src/main/assets/catalog/` |
+| Flutter | `flutter/assets/catalog/` |
