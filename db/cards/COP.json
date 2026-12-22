@@ -330,8 +330,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "co.banco_falabella",
@@ -367,8 +367,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "co.banco_falabella",

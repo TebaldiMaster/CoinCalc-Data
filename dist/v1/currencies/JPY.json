@@ -12,8 +12,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "jp.aeon",
@@ -47,8 +47,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "jp.aeon",
@@ -82,8 +82,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "jp.aeon",

@@ -64,8 +64,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "3.14",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "ae.emirates_nbd",
@@ -167,8 +167,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.15",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "ae.rakbank",

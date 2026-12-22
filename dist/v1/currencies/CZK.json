@@ -42,11 +42,11 @@
       "condition_summary": "Compra com fatura em CZK e sem DCC. Para moeda listada, aplicar o câmbio de venda ČSOB (deviza prodej) do dia anterior se iniciada até 21h05 (SEČ) ou do próprio dia após 21h05. Em dia sem expediente, usa-se o dia útil anterior. Se o momento não for conhecido, usa-se o dia anterior à contabilização. Para moeda não listada, a Mastercard converte a USD e o ČSOB converte a CZK. O preçário do cartão não lista comissão separada para compras comuns.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -78,11 +78,11 @@
       "condition_summary": "Em compra internacional com compensação para conta em CZK, a Mastercard converte a moeda da compra a EUR. Para compra em EUR, essa etapa é dispensada. O emissor aplica o câmbio de venda KB (deviza prodej) EUR/CZK no momento da contabilização, ou a cotação do dia útil anterior se aplicável. Calcular pela cotação publicada, sem DCC.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -115,11 +115,11 @@
       "condition_summary": "Em compra internacional com compensação para conta em CZK, a Mastercard converte a moeda da compra a EUR. Para compra em EUR, essa etapa é dispensada. O emissor aplica o câmbio de venda KB (deviza prodej) EUR/CZK no momento da contabilização, ou a cotação do dia útil anterior se aplicável. Calcular pela cotação publicada, sem DCC.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },

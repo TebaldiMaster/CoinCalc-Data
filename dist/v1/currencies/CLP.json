@@ -45,8 +45,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "cl.banco_falabella",

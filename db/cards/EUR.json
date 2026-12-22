@@ -860,8 +860,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "be.bnp_paribas_fortis",
@@ -894,8 +894,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "be.bnp_paribas_fortis",
@@ -1336,8 +1336,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "2.70",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "cy.alpha_bank_cyprus",
@@ -1370,8 +1370,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "2.70",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "cy.alpha_bank_cyprus",
@@ -1404,8 +1404,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "cy.alpha_bank_cyprus",
@@ -1953,8 +1953,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "de.tf_bank",
@@ -3609,11 +3609,11 @@
       "condition_summary": "Em compra em moeda diferente de EUR que conste da lista do banco, aplicar o câmbio de venda Erste do dia da transação. Fora da lista, aplicar o câmbio de referência Mastercard para EUR. Os encargos específicos da modalidade estão nas condições Mastercard, que separam saques das compras comuns. Calcular sem DCC.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -3645,11 +3645,11 @@
       "condition_summary": "Em compra em moeda diferente de EUR que conste da lista do banco, aplicar o câmbio de venda Erste do dia da transação. Fora da lista, aplicar o câmbio de referência Mastercard para EUR. Os encargos específicos da modalidade estão nas condições Mastercard, que separam saques das compras comuns. Calcular sem DCC.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -4117,11 +4117,11 @@
       "condition_summary": "Compra comum em moeda estrangeira no exterior com fatura em EUR e sem DCC. Para moeda listada, aplica-se o câmbio de venda RBA de divisas na data de processamento. Para moeda fora da tabela, aplica-se o câmbio Mastercard a EUR. O tarifário em vigor na consulta não discrimina comissão separada para compra comum.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -4153,11 +4153,11 @@
       "condition_summary": "Compra comum em moeda estrangeira no exterior com fatura em EUR e sem DCC. Para moeda listada, aplica-se o câmbio de venda RBA de divisas na data de processamento. Para moeda fora da tabela, aplica-se o câmbio Mastercard a EUR. O tarifário em vigor na consulta não discrimina comissão separada para compra comum.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -4189,11 +4189,11 @@
       "condition_summary": "Compra comum em moeda estrangeira no exterior com fatura em EUR e sem DCC. Para moeda listada, aplica-se o câmbio de venda RBA de divisas na data de processamento. Para moeda fora da tabela, aplica-se o câmbio Mastercard a EUR. O tarifário em vigor na consulta não discrimina comissão separada para compra comum.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -4229,8 +4229,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "ie.aib",
@@ -4264,8 +4264,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "1.75",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "ie.aib",
@@ -5012,8 +5012,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "it.unicredit",
@@ -5181,8 +5181,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "added",
+        "markup_pct": "2.45",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "lt.luminor",
@@ -6473,8 +6473,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "nl.ing",
@@ -7048,8 +7048,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "si.delavska_hranilnica",
@@ -7083,8 +7083,8 @@
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
-        "markup_pct": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
         "quote_timing": "settlement_date"
       },
       "issuer_id": "si.delavska_hranilnica",
@@ -7215,11 +7215,11 @@
       "condition_summary": "O tarifário de 01/07/2026 fixa 0 EUR de comissão por pagamento de bens e serviços nestas três variantes. Para compra em moeda diferente de EUR, usar a cotação de venda da ČSOB no dia da contabilização, conforme o contrato de crédito. Se a transação for liquidada pela rede segundo a ressalva contratual, usar a cotação Mastercard do dia do processamento. Excluir DCC e distinguir a estimativa do valor contabilizado.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -7251,11 +7251,11 @@
       "condition_summary": "O tarifário de 01/07/2026 fixa 0 EUR de comissão por pagamento de bens e serviços nestas três variantes. Para compra em moeda diferente de EUR, usar a cotação de venda da ČSOB no dia da contabilização, conforme o contrato de crédito. Se a transação for liquidada pela rede segundo a ressalva contratual, usar a cotação Mastercard do dia do processamento. Excluir DCC e distinguir a estimativa do valor contabilizado.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -7287,11 +7287,11 @@
       "condition_summary": "O tarifário de 01/07/2026 fixa 0 EUR de comissão por pagamento de bens e serviços nestas três variantes. Para compra em moeda diferente de EUR, usar a cotação de venda da ČSOB no dia da contabilização, conforme o contrato de crédito. Se a transação for liquidada pela rede segundo a ressalva contratual, usar a cotação Mastercard do dia do processamento. Excluir DCC e distinguir a estimativa do valor contabilizado.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -7323,11 +7323,11 @@
       "condition_summary": "Usar a cotação oficial da mBank para transações com cartão no dia da contabilização de compras em moeda diferente de EUR, sem DCC. O banco confirma que essa cotação já inclui a margem ou tarifa cambial. A tarifa varia com a cotação publicada. Não adicionar percentual separado nem preencher a taxa com zero.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -7360,11 +7360,11 @@
       "condition_summary": "Usar a cotação oficial da mBank para transações com cartão no dia da contabilização de compras em moeda diferente de EUR, sem DCC. O banco confirma que essa cotação já inclui a margem ou tarifa cambial. A tarifa varia com a cotação publicada. Não adicionar percentual separado nem preencher a taxa com zero.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -7397,11 +7397,11 @@
       "condition_summary": "Usar a cotação oficial da mBank para transações com cartão no dia da contabilização de compras em moeda diferente de EUR, sem DCC. O banco confirma que essa cotação já inclui a margem ou tarifa cambial. A tarifa varia com a cotação publicada. Não adicionar percentual separado nem preencher a taxa com zero.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "purchase_date"
       },
@@ -7502,11 +7502,11 @@
       "condition_summary": "Compra estrangeira com fatura em EUR e sem DCC. Nos termos vigentes desde 13/11/2026, para moedas listadas aplicar o câmbio de venda da tabela de transações com cartão na contabilização. Para moedas fora da tabela, aplicar o câmbio Visa para EUR do dia do processamento. O preçário do crédito não discrimina comissão separada para compras comuns. O acréscimo divulgado em relação ao BCE compara cotações, já refletido na taxa.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "central_bank_ecb",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -7538,11 +7538,11 @@
       "condition_summary": "Compra estrangeira com fatura em EUR e sem DCC. Nos termos vigentes desde 13/11/2026, para moedas listadas aplicar o câmbio de venda da tabela de transações com cartão na contabilização. Para moedas fora da tabela, aplicar o câmbio Visa para EUR do dia do processamento. O preçário do crédito não discrimina comissão separada para compras comuns. O acréscimo divulgado em relação ao BCE compara cotações, já refletido na taxa.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "central_bank_ecb",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -7574,11 +7574,11 @@
       "condition_summary": "Compra estrangeira com fatura em EUR e sem DCC. Nos termos vigentes desde 13/11/2026, para moedas listadas aplicar o câmbio de venda da tabela de transações com cartão na contabilização. Para moedas fora da tabela, aplicar o câmbio Visa para EUR do dia do processamento. O preçário do crédito não discrimina comissão separada para compras comuns. O acréscimo divulgado em relação ao BCE compara cotações, já refletido na taxa.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "central_bank_ecb",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },

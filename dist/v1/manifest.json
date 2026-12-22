@@ -1,12 +1,12 @@
 {
-  "catalog_version": "2026.12.22-r5",
+  "catalog_version": "2026.12.22-r6",
   "files": {
     "currencies/AED": {
-      "bytes": 6783,
+      "bytes": 6785,
       "path": "currencies/AED.json",
       "record_count": 6,
-      "sha256": "e7d90fb3802b9205f57c4a2a32a47ad9f1e5d5052e728541e8bcebb189a6e325",
-      "version": "2026.12.21-r1"
+      "sha256": "5bf82068537ffaad3466a08883bfc61e86137b9c71d10ea6c9d5ce12d3cf3db6",
+      "version": "2026.12.22-r6"
     },
     "currencies/ARS": {
       "bytes": 14414,
@@ -37,18 +37,18 @@
       "version": "2026.12.21-r1"
     },
     "currencies/CHF": {
-      "bytes": 13979,
+      "bytes": 13986,
       "path": "currencies/CHF.json",
       "record_count": 13,
-      "sha256": "6e317b44ce912d2edf12f34146f8ea6e74b6328fc36b8f05b039d39638f94c48",
-      "version": "2026.12.21-r1"
+      "sha256": "577af09aa4a280819b18400a5e2c7a3bfea2f7e9da4cdb241ca0999878208b67",
+      "version": "2026.12.22-r6"
     },
     "currencies/CLP": {
       "bytes": 20565,
       "path": "currencies/CLP.json",
       "record_count": 17,
-      "sha256": "a1ce982ef123b8fb930f2d67bb7b078385d645b84498404a89e19abd158ce0c6",
-      "version": "2026.12.21-r1"
+      "sha256": "25bf7fd0cc3aab65a78f41c88ba02cc9fe15919495355ecaea2b1042843ae281",
+      "version": "2026.12.22-r6"
     },
     "currencies/CNY": {
       "bytes": 12149,
@@ -58,18 +58,18 @@
       "version": "2026.12.21-r1"
     },
     "currencies/COP": {
-      "bytes": 34525,
+      "bytes": 34527,
       "path": "currencies/COP.json",
       "record_count": 25,
-      "sha256": "e5ac70ab86663cea44e8d8d2e1b9c290d433d27735bbe69c93ca68862829aa48",
-      "version": "2026.12.21-r1"
+      "sha256": "8b7a563437cdda7d27d0bc9d592f96a2b04d5d84d9a54c88a18d445cedb2adcc",
+      "version": "2026.12.22-r6"
     },
     "currencies/CZK": {
-      "bytes": 15673,
+      "bytes": 15717,
       "path": "currencies/CZK.json",
       "record_count": 11,
-      "sha256": "606506ca998ae59f5335f1b10e20d3fb1326d51d6a6bc368b78e6821cce88dc8",
-      "version": "2026.12.21-r1"
+      "sha256": "3fc7c9a45c005ac2644dee42821546c18f45b1bd482894330ebbc55a8a2bb3f4",
+      "version": "2026.12.22-r6"
     },
     "currencies/DKK": {
       "bytes": 12067,
@@ -79,32 +79,32 @@
       "version": "2026.12.21-r1"
     },
     "currencies/EUR": {
-      "bytes": 285400,
+      "bytes": 285577,
       "path": "currencies/EUR.json",
       "record_count": 227,
-      "sha256": "32939a13469ff046b5c1884f86b975e15f31e7fe5ee4b8690d206464167e6df3",
-      "version": "2026.12.21-r1"
+      "sha256": "2c8e8751bcd3d847fafa87a23265865e656fd80605bb5313ab88d7b42c897834",
+      "version": "2026.12.22-r6"
     },
     "currencies/GBP": {
       "bytes": 6549,
       "path": "currencies/GBP.json",
       "record_count": 6,
-      "sha256": "744bd25fc09c65f2450e5d2f84470ab5bc1a4f1c9dd439e89a6723e44a830881",
-      "version": "2026.12.21-r1"
+      "sha256": "c51f68186e4e4b68ba7db661d00354359846787f5e65111d9b9c0a9de6aa2cac",
+      "version": "2026.12.22-r6"
     },
     "currencies/HKD": {
-      "bytes": 10668,
+      "bytes": 10670,
       "path": "currencies/HKD.json",
       "record_count": 9,
-      "sha256": "4fb9b8bd89cf8bbf8003090ffc19ea27889c0977cbc1f25aefe52803f1a7dd18",
-      "version": "2026.12.21-r1"
+      "sha256": "cba1b6bf0dc463f75f989c30dc067b27fb3afde346dfe8b14275bc511439b08a",
+      "version": "2026.12.22-r6"
     },
     "currencies/HUF": {
-      "bytes": 15436,
+      "bytes": 15536,
       "path": "currencies/HUF.json",
       "record_count": 11,
-      "sha256": "3992983a908548f6c58e1916d1692a17a316491c520c4df845071ea4b093cc13",
-      "version": "2026.12.21-r1"
+      "sha256": "150f063b2aa441b60e5994ae1d4b7a026b4166ebe49a421ebc0421429e460633",
+      "version": "2026.12.22-r6"
     },
     "currencies/IDR": {
       "bytes": 4111,
@@ -124,22 +124,22 @@
       "bytes": 10398,
       "path": "currencies/INR.json",
       "record_count": 9,
-      "sha256": "cc678ec910e3505ddd2af421b5f95a99625401dacf3d84e360859b05f35953ea",
-      "version": "2026.12.21-r1"
+      "sha256": "3130bced41602cf2fc4b867566bcf309e44b369cba7a47228c1a4ba5041032a0",
+      "version": "2026.12.22-r6"
     },
     "currencies/JPY": {
-      "bytes": 15034,
+      "bytes": 15037,
       "path": "currencies/JPY.json",
       "record_count": 13,
-      "sha256": "6adb3966cac931d52f0916cab8b6f9e1de0d7b9a7801f6c407826ea9e2695ea1",
-      "version": "2026.12.22-r5"
+      "sha256": "9d250822865b6c98453c98a3108c683996b454ee49d89ba0c9d169adc8d98a5b",
+      "version": "2026.12.22-r6"
     },
     "currencies/KRW": {
-      "bytes": 12222,
+      "bytes": 12354,
       "path": "currencies/KRW.json",
       "record_count": 10,
-      "sha256": "593bc068c98479effeba8592264178a7f7d0bb6d19af3543fbce0246837bbc8b",
-      "version": "2026.12.21-r1"
+      "sha256": "34f7bb3cfdeaee1c71bc6365d7214bf3f35e4d1c3ec54373be4e455816643dda",
+      "version": "2026.12.22-r6"
     },
     "currencies/MXN": {
       "bytes": 6334,
@@ -149,11 +149,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/MYR": {
-      "bytes": 10784,
+      "bytes": 10785,
       "path": "currencies/MYR.json",
       "record_count": 10,
-      "sha256": "d4be835791afeede2fb7151a33b74de7d63152e8bb20ab3cb259a70cdf024dd6",
-      "version": "2026.12.21-r1"
+      "sha256": "8c83e3b50898dd5a6c5df777bd78f9e4cb65a56594aa64baf2ee05601c601e4a",
+      "version": "2026.12.22-r6"
     },
     "currencies/NOK": {
       "bytes": 5673,
@@ -166,8 +166,8 @@
       "bytes": 15272,
       "path": "currencies/NZD.json",
       "record_count": 14,
-      "sha256": "808392ef4f13497384206fb6827355b1ba3a318125ce61b915833e172941bb56",
-      "version": "2026.12.21-r1"
+      "sha256": "1144afed5f9c2e64b51fc8e466fcfc06faddf78652abecfcd82ef60d066825a7",
+      "version": "2026.12.22-r6"
     },
     "currencies/PEN": {
       "bytes": 10672,
@@ -177,11 +177,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/PHP": {
-      "bytes": 10561,
+      "bytes": 10568,
       "path": "currencies/PHP.json",
       "record_count": 9,
-      "sha256": "202fe1d68c43482796db369a8adf5834bcee5c1c75f7d8fc2502f9ec1ece6280",
-      "version": "2026.12.21-r1"
+      "sha256": "3de06064934897490fba7be91a3f5adf153e544520922dbafdc64a7d51df6145",
+      "version": "2026.12.22-r6"
     },
     "currencies/PLN": {
       "bytes": 14211,
@@ -205,11 +205,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/SAR": {
-      "bytes": 30098,
+      "bytes": 30105,
       "path": "currencies/SAR.json",
       "record_count": 24,
-      "sha256": "586d4d505ee527b7297698f5df3e0cd0a008a47890963feb94acf95e26662e81",
-      "version": "2026.12.21-r1"
+      "sha256": "e45a98cf3e0ccbae828f5559569db4657122e2fa717e9907794b3e5369a9b188",
+      "version": "2026.12.22-r6"
     },
     "currencies/SEK": {
       "bytes": 7941,
@@ -219,11 +219,11 @@
       "version": "2026.12.21-r1"
     },
     "currencies/SGD": {
-      "bytes": 22628,
+      "bytes": 22638,
       "path": "currencies/SGD.json",
       "record_count": 17,
-      "sha256": "d87bfd8fbbb0836613f45b09e32ec2048ace65f492847ed68481b92854fb6acb",
-      "version": "2026.12.21-r1"
+      "sha256": "1708a4e00998f7b05188b6019c3a412263ab5e6c7fa1d64a283fa46ab07f3de9",
+      "version": "2026.12.22-r6"
     },
     "currencies/THB": {
       "bytes": 5751,
@@ -240,18 +240,18 @@
       "version": "2026.12.21-r1"
     },
     "currencies/TWD": {
-      "bytes": 9443,
+      "bytes": 9446,
       "path": "currencies/TWD.json",
       "record_count": 8,
-      "sha256": "8f2d2ceb2e27e802b036f2d127790f9a2d81744327b80603f7a482e40a9520a9",
-      "version": "2026.12.21-r1"
+      "sha256": "d4d7c5aa600c955113d869dabe2715a974adbc0e684ce95da40694d0433bc108",
+      "version": "2026.12.22-r6"
     },
     "currencies/USD": {
       "bytes": 32210,
       "path": "currencies/USD.json",
       "record_count": 32,
-      "sha256": "4d5dab5e255b104fe9a4ecaf7086881a228b3298c4ef1ab77c4124230d62d905",
-      "version": "2026.12.21-r1"
+      "sha256": "a1a986455be12fceb50f5fcc6bf84b9a36b9fe5e8e58711bb0ac7a1d513a2448",
+      "version": "2026.12.22-r6"
     },
     "currencies/UYU": {
       "bytes": 23677,
@@ -303,7 +303,7 @@
       "version": "2026.12.22-r1"
     }
   },
-  "generated_at": "2026-12-22T12:20:45Z",
+  "generated_at": "2026-12-22T15:39:00Z",
   "min_core_version": "0.5.3",
   "release_channel": "unreleased_local",
   "schema_version": 1,

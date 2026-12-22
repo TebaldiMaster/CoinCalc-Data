@@ -25,11 +25,11 @@
       "condition_summary": "Compra em moeda estrangeira com fatura em HUF, sem DCC. O tarifário de 01/10/2026 fixa zero cobrança separada por compra no exterior. A Mastercard converte a EUR quando necessário. O CIB aplica a cotação de venda de EUR para HUF do dia da transação conforme a seção de liquidação do tarifário.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -61,11 +61,11 @@
       "condition_summary": "Contratos abrangidos pelo tarifário de 01/04/2026, com fatura em HUF: comissão de conversão de 2% prevista no tarifário e reduzida a 0% pela campanha até 31/03/2027. A autorização com Visa converte provisoriamente para HUF. No processamento a Visa liquida em EUR, e o banco usa a cotação de venda de conversão EUR/HUF do dia. Aplicar a compras em outra moeda sem DCC e verificar a vigência da campanha no cálculo.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -96,11 +96,11 @@
       "condition_summary": "Contratos abrangidos pelo tarifário de 01/04/2026, com fatura em HUF: comissão de conversão de 2% prevista no tarifário e reduzida a 0% pela campanha até 31/03/2027. A autorização com Visa converte provisoriamente para HUF. No processamento a Visa liquida em EUR, e o banco usa a cotação de venda de conversão EUR/HUF do dia. Aplicar a compras em outra moeda sem DCC e verificar a vigência da campanha no cálculo.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -131,11 +131,11 @@
       "condition_summary": "Contratos abrangidos pelo tarifário de 01/04/2026, com fatura em HUF: comissão de conversão de 2% prevista no tarifário e reduzida a 0% pela campanha até 31/03/2027. A autorização com Visa converte provisoriamente para HUF. No processamento a Visa liquida em EUR, e o banco usa a cotação de venda de conversão EUR/HUF do dia. Aplicar a compras em outra moeda sem DCC e verificar a vigência da campanha no cálculo.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -236,11 +236,11 @@
       "condition_summary": "Compra comum em moeda estrangeira no exterior com fatura em HUF e sem DCC. A Mastercard converte a EUR quando necessário. O OTP converte a HUF pelo primeiro câmbio de venda para cartões do dia da liquidação da bandeira. O preçário dessas variantes não discrimina comissão separada de compra em moeda estrangeira.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -271,11 +271,11 @@
       "condition_summary": "Compra comum em moeda estrangeira no exterior com fatura em HUF e sem DCC. A Mastercard converte a EUR quando necessário. O OTP converte a HUF pelo primeiro câmbio de venda para cartões do dia da liquidação da bandeira. O preçário dessas variantes não discrimina comissão separada de compra em moeda estrangeira.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "network",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
-        "intermediate_currency": null,
-        "markup_mode": "tiered",
+        "intermediate_currency": "EUR",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -306,11 +306,11 @@
       "condition_summary": "Compra em outro Estado da União Europeia, em moeda diferente de HUF, com fatura em HUF e sem DCC. O tarifário fixa 0 HUF de comissão de compra. A liquidação da Visa é em EUR quando a compra for em EUR e em USD nas demais moedas deste escopo. Aplicar o câmbio de venda Raiffeisen para a moeda de liquidação no processamento. A margem informada em comparação ao BCE reflete a diferença entre cotações. Fora do escopo, usar dados do emissor para o corredor.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "central_bank_ecb",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
@@ -342,11 +342,11 @@
       "condition_summary": "Compra em outro Estado da União Europeia, em moeda diferente de HUF, com fatura em HUF e sem DCC. O tarifário fixa 0 HUF de comissão de compra. A liquidação da Visa é em EUR quando a compra for em EUR e em USD nas demais moedas deste escopo. Aplicar o câmbio de venda Raiffeisen para a moeda de liquidação no processamento. A margem informada em comparação ao BCE reflete a diferença entre cotações. Fora do escopo, usar dados do emissor para o corredor.",
       "fallback_notice": null,
       "fx_model": {
-        "base_rate_kind": "central_bank_ecb",
+        "base_rate_kind": "issuer_daily_series",
         "fixed_fee_amount": null,
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
-        "markup_mode": "tiered",
+        "markup_mode": "embedded",
         "markup_pct": null,
         "quote_timing": "settlement_date"
       },
