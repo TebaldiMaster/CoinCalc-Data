@@ -58,6 +58,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Compra em moeda estrangeira, taxa administrativa total de 3,25% sobre a conversão da rede. Diferenciar transação em SGD com comerciante estrangeiro.",
+      "confirmed_since": "2022-11-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -92,6 +93,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -127,6 +129,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -162,6 +165,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -197,6 +201,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -232,6 +237,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -267,6 +273,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -302,6 +309,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Para compra à vista em moeda estrangeira com fatura em SGD, o contrato pessoal vigente desde 01/04/2026 fixa 2,25% do HSBC mais 1% da bandeira, ambos sobre o valor da transação, total contratual de 3,25%. O tarifário geral publica 1% como teto da parcela da rede. A rede fornece a taxa de atacado na data em que o HSBC recebe a compra. Moedas diferentes de USD passam por USD antes de SGD, salvo liquidação direta prevista no contrato. Exigir a cotação aplicável para apresentar valor oficial. Abrange compras sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -337,6 +345,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "OCBC 365 Visa. Para moeda estrangeira, 1% da rede mais 2,25% de administração sobre o valor convertido. Moedas diferentes de USD passam por USD antes de SGD.",
+      "confirmed_since": "2019-12-03",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -372,6 +381,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Nas compras em moeda estrangeira fora de DCC, 1% da rede e 2,5% do banco sobre o valor convertido em SGD. Moedas diferentes de USD podem passar pela etapa USD conforme o guia do emissor.",
+      "confirmed_since": "2022-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -406,6 +416,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "1% da rede mais 2,5% do banco sobre SGD convertido; moeda diferente de USD passa por USD. Confirmar a regra vigente para a data.",
+      "confirmed_since": "2022-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -439,6 +450,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Compra em moeda diferente de SGD: acréscimo administrativo de 3,25% sobre o montante convertido conforme o contrato UOB. Exclui conversão pelo lojista.",
+      "confirmed_since": "2023-01-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -473,6 +485,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Compra em moeda diferente de SGD: acréscimo administrativo de 3,25% sobre o montante convertido conforme o contrato UOB. Exclui conversão pelo lojista.",
+      "confirmed_since": "2023-01-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -507,6 +520,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Compra em moeda diferente de SGD: acréscimo administrativo de 3,25% sobre o montante convertido conforme o contrato UOB. Exclui conversão pelo lojista.",
+      "confirmed_since": "2023-01-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -541,6 +555,7 @@
       "benefit": null,
       "billing_currency": "SGD",
       "condition_summary": "Compra em moeda diferente de SGD: acréscimo administrativo de 3,25% sobre o montante convertido conforme o contrato UOB. Exclui conversão pelo lojista.",
+      "confirmed_since": "2023-01-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

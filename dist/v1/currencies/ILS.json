@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "ILS",
       "condition_summary": "Fatura em ILS e tarifa padrão de 3% sobre a compra em moeda estrangeira. Usa a cotação representativa do Banco de Israel quando disponível. Para moedas sem cotação representativa, a bandeira converte primeiro a USD, antes da conversão para ILS. Regras de contas em USD ou EUR e benefícios do emissor parceiro são próprias.",
+      "confirmed_since": "2024-12-13",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -41,6 +42,7 @@
       "benefit": null,
       "billing_currency": "ILS",
       "condition_summary": "Fatura em ILS e tarifa padrão de 3% sobre a compra em moeda estrangeira. Usa a cotação representativa do Banco de Israel quando disponível. Para moedas sem cotação representativa, a bandeira converte primeiro a USD, antes da conversão para ILS. Regras de contas em USD ou EUR e benefícios do emissor parceiro são próprias.",
+      "confirmed_since": "2024-12-13",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

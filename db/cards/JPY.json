@@ -179,6 +179,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "3,85% sobre a taxa da rede. JCB usa o processamento da bandeira; lançamento pode divergir do dia de uso.",
+      "confirmed_since": "2025-12-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -212,6 +213,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "3,85% sobre a taxa da rede. JCB usa o processamento da bandeira; lançamento pode divergir do dia de uso.",
+      "confirmed_since": "2025-12-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -245,6 +247,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "3,85% sobre a taxa da rede. JCB usa o processamento da bandeira; lançamento pode divergir do dia de uso.",
+      "confirmed_since": "2025-12-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -278,6 +281,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "Rakuten Card Visa, Mastercard, JCB e American Express. Taxa administrativa de 3,63%, já com tributo, desde março de 2025, sobre a conversão da rede.",
+      "confirmed_since": "2025-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -311,6 +315,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "Rakuten Card Visa, Mastercard, JCB e American Express. Taxa administrativa de 3,63%, já com tributo, desde março de 2025, sobre a conversão da rede.",
+      "confirmed_since": "2025-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -344,6 +349,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "Rakuten Card Visa, Mastercard, JCB e American Express. Taxa administrativa de 3,63%, já com tributo, desde março de 2025, sobre a conversão da rede.",
+      "confirmed_since": "2025-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -377,6 +383,7 @@
       "benefit": null,
       "billing_currency": "JPY",
       "condition_summary": "Rakuten Card Visa, Mastercard, JCB e American Express. Taxa administrativa de 3,63%, já com tributo, desde março de 2025, sobre a conversão da rede.",
+      "confirmed_since": "2025-04-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

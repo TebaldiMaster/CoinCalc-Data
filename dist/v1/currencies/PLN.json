@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "0% de comissão de conversão em ambas as faixas de gasto mensal, inclusive acima de PLN 5.000. Câmbio de processamento da rede.",
+      "confirmed_since": "2026-04-16",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -39,6 +40,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Sem comissão de conversão do banco. A bandeira converte diretamente para PLN. Aplica-se ao cartão de crédito pessoal Private Banking, sem conversão ofertada pelo lojista (DCC).",
+      "confirmed_since": "2023-12-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -109,6 +111,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Compra internacional em moeda diferente de PLN: taxa de conversão de 2,80% segundo o tarifário vigente do produto.",
+      "confirmed_since": "2026-05-13",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -274,6 +277,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Compra em moeda diferente de PLN. A rota Mastercard/PKO depende da moeda e da tabela cambial do banco. Tarifa adicional do banco sobre o valor da compra: 0%.",
+      "confirmed_since": "2026-06-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -309,6 +313,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Compra em moeda diferente de PLN. A rota Mastercard/PKO depende da moeda e da tabela cambial do banco. Tarifa adicional do banco sobre o valor da compra: 4%.",
+      "confirmed_since": "2026-06-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -344,6 +349,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Compra em moeda diferente de PLN. Visa converte diretamente para PLN na data da transação. Tarifa adicional do banco sobre o valor da compra: 0%.",
+      "confirmed_since": "2026-06-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -379,6 +385,7 @@
       "benefit": null,
       "billing_currency": "PLN",
       "condition_summary": "Compra em moeda diferente de PLN. Visa converte diretamente para PLN na data da transação. Tarifa adicional do banco sobre o valor da compra: 4%.",
+      "confirmed_since": "2026-06-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",

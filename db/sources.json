@@ -5590,6 +5590,16 @@
     "url": "https://newsroom.ing.be/ing-belgium-reshapes-daily-banking-with-four-lifestyle-based-packs-offering-more-value-for-money"
   },
   {
+    "access_mode": "direct_html_200",
+    "collector_category": "tax_regulation_6h",
+    "domain": "www.sri.gob.ec",
+    "kind": "official_html",
+    "last_verified_at": "2026-12-22",
+    "reuse_permission": "factual_citation_only",
+    "source_id": "src.b3b39a386cae",
+    "url": "https://www.sri.gob.ec/en/impuesto-a-la-salida-de-divisas-isd"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.desjardins.com",

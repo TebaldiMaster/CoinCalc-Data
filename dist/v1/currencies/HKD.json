@@ -74,6 +74,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "Compra em moeda estrangeira com conta denominada em HKD: 1,95%. A nota 8 exclui contas denominadas em CNY. DCC e saque têm tratamento separado.",
+      "confirmed_since": "2022-12-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -108,6 +109,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "Compra em moeda estrangeira com conta denominada em HKD: 1,95%. A nota 8 exclui contas denominadas em CNY. DCC e saque têm tratamento separado.",
+      "confirmed_since": "2022-12-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -142,6 +144,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "1,95% sobre pagamentos em moeda diferente de HKD. Pagamentos em HKD a comerciante estrangeiro têm regra própria.",
+      "confirmed_since": "2025-05-12",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -175,6 +178,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "1,95% sobre pagamentos em moeda diferente de HKD. Pagamentos em HKD a comerciante estrangeiro têm regra própria.",
+      "confirmed_since": "2025-05-12",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -208,6 +212,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "Sobre compra em moeda diferente de HKD, 1,95% incluindo 1% da rede.",
+      "confirmed_since": "2023-12-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -242,6 +247,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "Para a Visa Signature com fatura em HKD, compra em moeda diferente de HKD tem tarifa de 1,95%, incluindo o encargo da rede de 1%. DCC ou compra transfronteiriça liquidada em HKD segue regra separada.",
+      "confirmed_since": "2023-06-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -276,6 +282,7 @@
       "benefit": null,
       "billing_currency": "HKD",
       "condition_summary": "Isenção de 1,95% da tarifa de compra em moeda diferente de HKD para o Smart Visa, com câmbio Visa no processamento. A compra em HKD processada no exterior e a conversão oferecida pelo lojista têm tratamento próprio.",
+      "confirmed_since": "2022-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

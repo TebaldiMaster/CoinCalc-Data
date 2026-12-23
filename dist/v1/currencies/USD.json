@@ -303,6 +303,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Compra em moeda diferente de USD/PAB. Encargo de conversão de 3,5% do valor da transação pelo tarifário local de crédito pessoal do Banesco Panamá. A cotação da compra é separada.",
+      "confirmed_since": "2025-01-31",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -340,6 +341,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Compra em moeda diferente de USD/PAB. Encargo de conversão de 4% do valor da transação pelo tarifário local de crédito pessoal do Banesco Panamá. A cotação da compra é separada.",
+      "confirmed_since": "2026-09-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -350,6 +352,36 @@
         "markup_pct": "4.00",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2025-01-31",
+          "end_detected": true,
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "3.50",
+            "quote_timing": "purchase_date"
+          },
+          "last_seen": "2026-07-18",
+          "replaced_on": "2026-09-30",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.25f87183bc1c",
+            "src.82de29ac4c90",
+            "src.a17e0c7518b5",
+            "src.e34f77f8d507",
+            "src.ea139247fa3c"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-07-18"
+        }
+      ],
       "issuer_id": "pa.banesco",
       "market_iso": "PA",
       "network_id": "visa",
@@ -357,7 +389,7 @@
       "product_id": "pa.banesco.connectmiles_platinum",
       "product_name": "ConnectMiles Platinum",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "pa.banesco.visa.connectmiles_platinum.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -369,7 +401,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-09-30",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -377,6 +409,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Compra em moeda diferente de USD/PAB. Encargo de conversão de 3% do valor da transação pelo tarifário local de crédito pessoal do Banesco Panamá. A cotação da compra é separada.",
+      "confirmed_since": "2025-01-31",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -691,6 +724,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Compra à vista sem DCC ou saque. Fatura em USD com tarifa internacional de 0% (No foreign transaction fees). Conversão direta pela taxa oficial Mastercard vigente na data de processamento, sem ajuste cambial nem comissão de conversão pelo emissor (contrato Capital One N.A., p. 4).",
+      "confirmed_since": "2024-01-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -725,6 +759,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Chase Sapphire Preferred Visa. Comissão de transação internacional de 0%. Confirmar a taxa de conversão da rede no processamento.",
+      "confirmed_since": "2022-11-25",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -758,6 +793,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Tarifa de transação estrangeira de 0%. Exigir câmbio da rede.",
+      "confirmed_since": "2024-05-13",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -791,6 +827,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Comissão internacional zero. Exigir a cotação aplicável e aceitação no destino.",
+      "confirmed_since": "2022-12-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -824,6 +861,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "Comissão internacional zero. Exigir a cotação aplicável e aceitação no destino.",
+      "confirmed_since": "2022-12-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -857,6 +895,7 @@
       "benefit": null,
       "billing_currency": "USD",
       "condition_summary": "0% de comissão internacional na compra com Autograph Visa dos EUA.",
+      "confirmed_since": "2026-05-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

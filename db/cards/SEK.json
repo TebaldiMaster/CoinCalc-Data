@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "Adicional de conversão de 2% para compra em moeda diferente de SEK na emissão sueca de crédito. Usar a data de processamento do emissor.",
+      "confirmed_since": "2024-01-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -40,6 +41,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "Bank Norwegian Visa. Acréscimo de 1,99% nas compras em moeda diferente de SEK.",
+      "confirmed_since": "2024-05-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -50,6 +52,32 @@
         "markup_pct": "1.99",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2022-12-09",
+          "end_detected": true,
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "1.75",
+            "quote_timing": "purchase_date"
+          },
+          "last_seen": "2024-04-22",
+          "replaced_on": "2024-05-22",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.5565cdea1631"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2024-04-22"
+        }
+      ],
       "issuer_id": "se.bank_norwegian",
       "market_iso": "SE",
       "network_id": "visa",
@@ -57,7 +85,7 @@
       "product_id": "se.bank_norwegian.credito",
       "product_name": "Crédito",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "se.bank_norwegian.visa.credito.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -65,7 +93,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2024-05-22",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -73,6 +101,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "Margem cambial de 1,65% para cartão pessoal em compra em moeda estrangeira. Aplicar o câmbio de conversão para SEK e distinguir DCC.",
+      "confirmed_since": "2024-04-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -107,6 +136,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "Margem cambial de 1,65% para cartão pessoal em compra em moeda estrangeira. Aplicar o câmbio de conversão para SEK e distinguir DCC.",
+      "confirmed_since": "2024-04-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -141,6 +171,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "Para compra em moeda estrangeira, 1,65% sobre a conversão Mastercard para SEK, conforme o tarifário sueco Nordea Gold.",
+      "confirmed_since": "2026-11-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -151,6 +182,30 @@
         "markup_pct": "1.65",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2022-11-03",
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "1.55",
+            "quote_timing": "purchase_date"
+          },
+          "replaced_on": "2026-11-20",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.6ee7cab3054e"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-10-29"
+        }
+      ],
       "issuer_id": "se.nordea",
       "market_iso": "SE",
       "network_id": "mastercard",
@@ -158,7 +213,7 @@
       "product_id": "se.nordea.gold",
       "product_name": "Gold",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "se.nordea.mastercard.gold.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -166,7 +221,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-11-20",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -174,6 +229,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "1,65% de margem na conversão de compras em moeda estrangeira segundo a seção SEB Credit.",
+      "confirmed_since": "2023-09-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -208,6 +264,7 @@
       "benefit": null,
       "billing_currency": "SEK",
       "condition_summary": "1,65% sobre compras em moeda estrangeira.",
+      "confirmed_since": "2022-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

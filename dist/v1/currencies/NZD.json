@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "NZD",
       "condition_summary": "ANZ Airpoints Visa e Airpoints Visa Platinum pessoais. Tarifa de conversão de 0% desde 24/06/2026. Não estender a cartões empresariais.",
+      "confirmed_since": "2026-06-24",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -16,6 +17,30 @@
         "markup_pct": "0.00",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2026-06-10",
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "1.30",
+            "quote_timing": "purchase_date"
+          },
+          "replaced_on": "2026-06-24",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.17ba83fd6b47"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-06-23"
+        }
+      ],
       "issuer_id": "nz.anz",
       "market_iso": "NZ",
       "network_id": "visa",
@@ -23,7 +48,7 @@
       "product_id": "nz.anz.airpoints",
       "product_name": "Airpoints",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "nz.anz.visa.airpoints.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -31,7 +56,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-06-24",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -39,6 +64,7 @@
       "benefit": null,
       "billing_currency": "NZD",
       "condition_summary": "ANZ Airpoints Visa e Airpoints Visa Platinum pessoais. Tarifa de conversão de 0% desde 24/06/2026. Não estender a cartões empresariais.",
+      "confirmed_since": "2026-06-24",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -49,6 +75,30 @@
         "markup_pct": "0.00",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2026-06-10",
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "1.30",
+            "quote_timing": "purchase_date"
+          },
+          "replaced_on": "2026-06-24",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.17ba83fd6b47"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-06-23"
+        }
+      ],
       "issuer_id": "nz.anz",
       "market_iso": "NZ",
       "network_id": "visa",
@@ -56,7 +106,7 @@
       "product_id": "nz.anz.airpoints_platinum",
       "product_name": "Airpoints Platinum",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "nz.anz.visa.airpoints_platinum.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -64,7 +114,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-06-24",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },

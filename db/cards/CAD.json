@@ -39,6 +39,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "2,5% sobre o montante convertido em CAD pela rede, segundo o resumo de tarifas dos produtos.",
+      "confirmed_since": "2023-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -72,6 +73,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "2,5% sobre o montante convertido em CAD pela rede, segundo o resumo de tarifas dos produtos.",
+      "confirmed_since": "2023-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -105,6 +107,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "2,5% sobre o montante convertido em CAD pela rede, segundo o resumo de tarifas dos produtos.",
+      "confirmed_since": "2023-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -138,6 +141,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "2,5% sobre o montante convertido em CAD pela rede, segundo o resumo de tarifas dos produtos.",
+      "confirmed_since": "2023-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -171,6 +175,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "2,5% sobre o montante convertido em CAD pela rede, segundo o resumo de tarifas dos produtos.",
+      "confirmed_since": "2023-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -237,6 +242,7 @@
       "benefit": null,
       "billing_currency": "CAD",
       "condition_summary": "Câmbio para CAD com margem de 2,5% sobre a taxa de referência paga pelo RBC na data da conversão.",
+      "confirmed_since": "2025-04-24",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

@@ -23,6 +23,7 @@
       "benefit": null,
       "billing_currency": "ZAR",
       "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "confirmed_since": "2026-04-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -65,6 +66,7 @@
       "benefit": null,
       "billing_currency": "ZAR",
       "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "confirmed_since": "2026-04-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -107,6 +109,7 @@
       "benefit": null,
       "billing_currency": "ZAR",
       "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "confirmed_since": "2026-04-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -183,6 +186,7 @@
       "benefit": null,
       "billing_currency": "ZAR",
       "condition_summary": "American Express Gold pessoal. Tarifa de conversão de 2% na compra estrangeira segundo a FAQ dos cartões de crédito Nedbank. Exigir câmbio efetivo para ZAR.",
+      "confirmed_since": "2023-03-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -217,6 +221,7 @@
       "benefit": null,
       "billing_currency": "ZAR",
       "condition_summary": "2,75% do valor em ZAR para compra com prestador fora da África do Sul, inclusive online. Confirmar a conversão na data aplicável e separar DCC.",
+      "confirmed_since": "2025-11-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

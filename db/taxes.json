@@ -175,18 +175,106 @@
     "valid_until": null
   },
   {
+    "history": [
+      {
+        "rate_pct": "5.00",
+        "replaced_on": "2022-01-01",
+        "revision": 1,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2019-01-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "4.75",
+        "replaced_on": "2022-04-01",
+        "revision": 2,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2022-01-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "4.50",
+        "replaced_on": "2022-07-01",
+        "revision": 3,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2022-04-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "4.25",
+        "replaced_on": "2022-10-01",
+        "revision": 4,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2022-07-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "4.00",
+        "replaced_on": "2023-02-01",
+        "revision": 5,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2022-10-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "3.75",
+        "replaced_on": "2023-07-01",
+        "revision": 6,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2023-02-01",
+        "valid_until": null
+      },
+      {
+        "rate_pct": "3.50",
+        "replaced_on": "2024-04-01",
+        "revision": 7,
+        "scheduled_revisions": [],
+        "source_ids": [
+          "src.b3b39a386cae"
+        ],
+        "tax_base": "principal_only",
+        "valid_from": "2023-07-01",
+        "valid_until": null
+      }
+    ],
     "market_iso": "EC",
     "name": "Impuesto a la Salida de Divisas",
     "notes": "Aplicável no Equador acima da cota anual isenta (fluxo Outros).",
     "rate_pct": "5.00",
-    "revision": 1,
-    "source_ids": [],
+    "revision": 8,
+    "source_ids": [
+      "src.b3b39a386cae"
+    ],
     "sphere": "national",
     "status": "active",
     "tax_base": "principal_only",
     "tax_code": "ISD",
     "tax_rule_id": "ec.isd.intl",
-    "valid_from": null,
+    "valid_from": "2024-04-01",
     "valid_until": null
   },
   {

@@ -2608,6 +2608,7 @@
       "benefit": null,
       "billing_currency": "BRL",
       "condition_summary": "Os termos Croma complementam expressamente o contrato do Cartão de Crédito Nubank. Para compra à vista em USD com fatura em BRL, aplicar PTAX de venda do dia da autorização × 1,04, com IOF de 3,5% sobre o valor convertido. Compras em outra moeda passam primeiro por USD. Cashback e uso da Conta Global seguem regras distintas.",
+      "confirmed_since": "2024-12-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "central_bank_ptax",
@@ -2646,6 +2647,7 @@
       "benefit": null,
       "billing_currency": "BRL",
       "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "confirmed_since": "2024-12-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "central_bank_ptax",
@@ -2683,6 +2685,7 @@
       "benefit": null,
       "billing_currency": "BRL",
       "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "confirmed_since": "2024-12-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "central_bank_ptax",
@@ -2725,6 +2728,7 @@
       },
       "billing_currency": "BRL",
       "condition_summary": "Gold e Platinum comuns sob o contrato comum usam PTAX venda × 1,04 e IOF sobre o convertido. Ultravioleta Black usa spread de 3,5% sobre PTAX, com IOF cobrado e devolvido em até sete dias. Exigir a PTAX aplicável à compra. Mostrar desembolso e líquido após crédito em separado. Croma Platinum fica em Outros até confirmação da regra própria.",
+      "confirmed_since": "2025-12-11",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "central_bank_ptax",

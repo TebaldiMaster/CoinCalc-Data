@@ -105,7 +105,7 @@ def main() -> None:
                 assert tid in taxes
             for sid in r["source_ids"]:
                 assert sid in sources
-            for key in ("valid_from", "valid_until", "verified_at", "unconfirmed_since"):
+            for key in ("valid_from", "valid_until", "verified_at", "confirmed_since", "unconfirmed_since"):
                 check_date(r.get(key), f"{r['rule_id']}.{key}")
             fx = r["fx_model"]
             check_decimal_str(fx["markup_pct"], f"{r['rule_id']}.markup_pct")

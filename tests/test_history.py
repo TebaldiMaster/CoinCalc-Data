@@ -59,6 +59,14 @@ class HistoryTest(unittest.TestCase):
         self.rule["history"][0]["replaced_on"] = "03/2027"
         self.assertEqual(history_issue(self.rule), "invalid_history")
 
+    def test_dates_of_the_evidence(self):
+        entry = {"revision": 1, "fx_model": {}, "benefit": None, "valid_from": None, "replaced_on": "2026-06-10", "last_seen": "2026-06-10"}
+        rule = {"rule_id": "x", "revision": 2, "valid_from": "2026-06-10", "verified_at": "2026-12-21", "history": [entry]}
+        self.assertEqual(history_issue(rule), "history_last_seen_out_of_order")
+        entry["last_seen"] = "2026-06-09"
+        self.assertIsNone(history_issue(rule))
+        self.assertEqual(history_issue(rule | {"confirmed_since": "2026-12-22"}), "confirmed_after_verified")
+
     def test_brazilian_tax_has_no_gap(self):
         iof = next(t for t in json.loads((ROOT / "db/taxes.json").read_text()) if t["tax_rule_id"] == "br.iof.credit_intl")
         self.assertIsNone(history_issue(iof))

@@ -53,6 +53,7 @@
       "benefit": null,
       "billing_currency": "PEN",
       "condition_summary": "Compra autorizada em moeda diferente de PEN: comissão de conversão de 3% sobre o importe da operação, segundo a nota 11 da folha-resumo Ripley Mastercard. A cotação aplicável à fatura continua separada.",
+      "confirmed_since": "2022-11-03",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -219,6 +220,7 @@
       "benefit": null,
       "billing_currency": "PEN",
       "condition_summary": "Parcela documentada de 3% em compras presenciais ou digitais no exterior em moeda diferente de USD. Para total em PEN exigir conversão aplicável à liquidação da fatura.",
+      "confirmed_since": "2023-01-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -253,6 +255,7 @@
       "benefit": null,
       "billing_currency": "PEN",
       "condition_summary": "Parcela documentada de 3% em compras presenciais ou digitais no exterior em moeda diferente de USD. Para total em PEN exigir conversão aplicável à liquidação da fatura.",
+      "confirmed_since": "2023-01-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "CZK",
       "condition_summary": "Tarifário do crédito pessoal desde 29/04/2026. Em moeda fora da tabela de câmbio de cartões do banco, aplicar a taxa Visa e adicional de 4,5%. Para moedas da tabela, usar a cotação de cartão do banco aplicável à compra. Cashback separado.",
+      "confirmed_since": "2025-03-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -184,6 +185,7 @@
       "benefit": null,
       "billing_currency": "CZK",
       "condition_summary": "Compra em moeda estrangeira com margem de 3,2% sobre o câmbio Visa. Aplicar à emissão Visa atual.",
+      "confirmed_since": "2024-05-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

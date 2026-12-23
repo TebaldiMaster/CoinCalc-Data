@@ -324,6 +324,7 @@
       "benefit": null,
       "billing_currency": "COP",
       "condition_summary": "O tarifário vigente desde 20/07/2026 fixa 2% para compra internacional, somando 0,45% da Mastercard e 1,55% do emissor. Converter para USD pela rede quando necessário e para COP pela TRM vigente quando a Mastercard reportar a compra ao banco. A data de reporte pode diferir da data da compra. Abrange valor quitado sem financiamento.",
+      "confirmed_since": "2026-07-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -361,6 +362,7 @@
       "benefit": null,
       "billing_currency": "COP",
       "condition_summary": "O tarifário vigente desde 20/07/2026 fixa 2% para compra internacional, somando 0,45% da Mastercard e 1,55% do emissor. Converter para USD pela rede quando necessário e para COP pela TRM vigente quando a Mastercard reportar a compra ao banco. A data de reporte pode diferir da data da compra. Abrange valor quitado sem financiamento.",
+      "confirmed_since": "2026-07-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -550,6 +552,7 @@
       "benefit": null,
       "billing_currency": "COP",
       "condition_summary": "Compra no exterior sem DCC. O Bancolombia publica acréscimo de 1% na compra em USD nos Estados Unidos e na compra em moeda diferente de USD. A taxa de conversão para a fatura em COP é separada.",
+      "confirmed_since": "2024-05-23",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -840,6 +843,7 @@
       "benefit": null,
       "billing_currency": "COP",
       "condition_summary": "0,45% sobre a taxa Mastercard em compra em moeda estrangeira. Converter por USD quando aplicável e usar a taxa de processamento para COP.",
+      "confirmed_since": "2025-02-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

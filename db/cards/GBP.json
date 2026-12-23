@@ -90,6 +90,7 @@
       "benefit": null,
       "billing_currency": "GBP",
       "condition_summary": "Compra em moeda estrangeira com fatura em GBP e sem DCC. 0% de comissão internacional do Lloyds. A publicidade do emissor da edição Ultra identifica a bandeira Visa. Para estimar, use o câmbio Visa para GBP com comissão de 0%.",
+      "confirmed_since": "2025-10-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -125,6 +126,7 @@
       "benefit": null,
       "billing_currency": "GBP",
       "condition_summary": "Compra em moeda diferente de GBP: 0% de comissão de transação estrangeira do NatWest. Aplica-se a cotação Visa e as condições específicas da compra. Tarifas de saque e DCC são separadas.",
+      "confirmed_since": "2024-07-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

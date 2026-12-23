@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "AUD",
       "condition_summary": "3,5% sobre compra em moeda estrangeira convertida para AUD, vigente desde 04/05/2026.",
+      "confirmed_since": "2026-05-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -16,6 +17,30 @@
         "markup_pct": "3.5",
         "quote_timing": "purchase_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2026-01-07",
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "3.00",
+            "quote_timing": "purchase_date"
+          },
+          "replaced_on": "2026-05-04",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.675194377abf"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-01-07"
+        }
+      ],
       "issuer_id": "au.american_express",
       "market_iso": "AU",
       "network_id": "amex",
@@ -23,7 +48,7 @@
       "product_id": "au.american_express.explorer",
       "product_name": "Explorer",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "au.american_express.amex.explorer.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -31,7 +56,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-05-04",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -72,6 +97,7 @@
       "benefit": null,
       "billing_currency": "AUD",
       "condition_summary": "0% de tarifa de transação internacional para compra na emissão Mastercard com fatura AUD. Calcular a conversão, se houver, usando o câmbio aplicável.",
+      "confirmed_since": "2025-12-03",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -107,6 +133,7 @@
       "benefit": null,
       "billing_currency": "AUD",
       "condition_summary": "0% de tarifa de transação internacional para contratos Neo Mastercard com fatura AUD. Usar câmbio efetivo se a compra exigir conversão.",
+      "confirmed_since": "2022-11-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -142,6 +169,7 @@
       "benefit": null,
       "billing_currency": "AUD",
       "condition_summary": "Sem comissão internacional em compras no exterior. Aplicar condições do contrato Ultimate.",
+      "confirmed_since": "2022-11-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -175,6 +203,7 @@
       "benefit": null,
       "billing_currency": "AUD",
       "condition_summary": "3,5% do valor da compra internacional. Aplicável também a processamento no exterior em AUD.",
+      "confirmed_since": "2024-11-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -185,6 +214,31 @@
         "markup_pct": "3.5",
         "quote_timing": "settlement_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2024-07-16",
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "3.00",
+            "quote_timing": "settlement_date"
+          },
+          "replaced_on": "2024-11-01",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.2f5d5b2c3529",
+            "src.53c254965474"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2024-10-23"
+        }
+      ],
       "issuer_id": "au.nab",
       "market_iso": "AU",
       "network_id": "visa",
@@ -192,7 +246,7 @@
       "product_id": "au.nab.low_fee",
       "product_name": "Low Fee",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "au.nab.visa.low_fee.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -201,7 +255,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2024-11-01",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },

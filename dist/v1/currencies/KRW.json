@@ -72,6 +72,7 @@
       "benefit": null,
       "billing_currency": "KRW",
       "condition_summary": "Para compra internacional, a base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do KB Kookmin Bank na data de recepção. Somar 0,25% do emissor e 1,00% para Mastercard ou 1,40% para American Express sobre a base.",
+      "confirmed_since": "2026-08-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -105,6 +106,7 @@
       "benefit": null,
       "billing_currency": "KRW",
       "condition_summary": "Para compra internacional, a base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do KB Kookmin Bank na data de recepção. Somar 0,25% do emissor e 1,00% para Mastercard ou 1,40% para American Express sobre a base.",
+      "confirmed_since": "2026-08-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",

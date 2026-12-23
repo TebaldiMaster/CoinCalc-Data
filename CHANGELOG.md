@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 - Added `history[]` to card rules and taxes, with the terms that were replaced, and `tools/history.py` to record a change. The build stops if published terms change without being archived. It starts with the IOF rates since 2022-07-29 and the Saudi VAT since 2018-01-01. The Argentine perception now starts on 2024-12-19, the date of RG 5617/2024.
+- Added tariffs of earlier years, read from archived copies of the official pages (`docs/history-evidence.md`): 9 card rules with their earlier percentage, and `confirmed_since` in 240 rules, the oldest date on which the source showed the current tariff. Added `last_seen` to `history[]`, and the Ecuadorian ISD since 2019-01-01 from the SRI table.
 - Issuer tariffs are now collected every day instead of once a week (`collect-issuers-daily.yml`).
 - Added a review list for tariff and tax pages whose percentages changed (`tools/review_changes.py`). A change stays pending until a person confirms it, and the daily workflow fails while the list is not empty. It replaces the `changed_hash` status, which was lost on the next read.
 - Added the local taxes that Wise charges on its own fee and leaves out of its quote: `ae.vat.wise_fee`, `in.gst.wise_fee`, `mx.iva.wise_fee`, and `ph.vat.wise_fee`.

@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: 0% de comissão para esta categoria segundo o tarifário BBVA Uruguai de setembro de 2026. A cotação de liquidação, quando houver conversão, é separada.",
+      "confirmed_since": "2024-03-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -41,6 +42,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: comissão de 3% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "confirmed_since": "2024-05-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -78,6 +80,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "confirmed_since": "2024-05-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -115,6 +118,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "confirmed_since": "2024-05-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -152,6 +156,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: 0% de comissão para esta categoria segundo o tarifário BBVA Uruguai de setembro de 2026. A cotação de liquidação, quando houver conversão, é separada.",
+      "confirmed_since": "2024-03-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -187,6 +192,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: comissão de 3% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "confirmed_since": "2024-05-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -224,6 +230,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: comissão de 1,5% mais IVA, conforme a seção da bandeira no tarifário vigente. Usar a cotação de liquidação aplicável e verificar eventuais benefícios de isenção do cartão.",
+      "confirmed_since": "2024-05-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -405,6 +412,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Compra no exterior: recargo de 3% mais IVA. A cotação da operação é separada. O acréscimo cambial publicado para Visa não se aplica automaticamente à Mastercard.",
+      "confirmed_since": "2023-03-12",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -510,6 +518,7 @@
       "benefit": null,
       "billing_currency": "UYU",
       "condition_summary": "Para compra no exterior pela rede Mastercard, 2% administrativos mais IVA sobre a comissão. Apurar separadamente seguro de saldo, se aplicável, e conversão da fatura.",
+      "confirmed_since": "2022-12-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

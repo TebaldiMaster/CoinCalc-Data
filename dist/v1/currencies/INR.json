@@ -57,6 +57,7 @@
       "benefit": null,
       "billing_currency": "INR",
       "condition_summary": "Adicional cambial de 2% sobre compras em moeda estrangeira. Usar câmbio na data de liquidação. Separar GST aplicável e confirmar as condições de outras edições, inclusive Metal.",
+      "confirmed_since": "2026-02-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -92,6 +93,7 @@
       "benefit": null,
       "billing_currency": "INR",
       "condition_summary": "2% de margem cambial para o Emeralde. Aplicar GST à comissão conforme vigência. Também documentada a emissão American Express.",
+      "confirmed_since": "2026-01-14",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -128,6 +130,7 @@
       "benefit": null,
       "billing_currency": "INR",
       "condition_summary": "2% de margem cambial para o Emeralde. Aplicar GST à comissão conforme vigência. Também documentada a emissão American Express.",
+      "confirmed_since": "2026-01-14",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -233,6 +236,7 @@
       "benefit": null,
       "billing_currency": "INR",
       "condition_summary": "Compras internacionais: margem cambial do Kotak de 0% para o cartão Solitaire. A cotação da Visa e os custos de DCC eventualmente oferecido pelo estabelecimento são separados.",
+      "confirmed_since": "2025-11-11",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

@@ -57,6 +57,7 @@
       "benefit": null,
       "billing_currency": "CHF",
       "condition_summary": "1,5% sobre a compra convertida para CHF. O tarifário também prevê 1,5% para pagamentos em CHF no exterior; distinguir as duas operações.",
+      "confirmed_since": "2025-12-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -90,6 +91,7 @@
       "benefit": null,
       "billing_currency": "CHF",
       "condition_summary": "1,5% sobre a compra convertida para CHF. O tarifário também prevê 1,5% para pagamentos em CHF no exterior; distinguir as duas operações.",
+      "confirmed_since": "2025-12-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -225,6 +227,7 @@
       "benefit": null,
       "billing_currency": "CHF",
       "condition_summary": "Compra em moeda estrangeira convertida pela Mastercard com acréscimo de 0,50%. Sem tarifa adicional de processamento para compra no exterior em CHF.",
+      "confirmed_since": "2023-05-10",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -330,6 +333,7 @@
       "benefit": null,
       "billing_currency": "CHF",
       "condition_summary": "1,75% sobre transações em moeda estrangeira para o Gold em CHF. Cobrança prevista também em CHF no exterior.",
+      "confirmed_since": "2022-12-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -364,6 +368,7 @@
       "benefit": null,
       "billing_currency": "CHF",
       "condition_summary": "1,75% sobre transações em moeda estrangeira para o Gold em CHF. Cobrança prevista também em CHF no exterior.",
+      "confirmed_since": "2022-12-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

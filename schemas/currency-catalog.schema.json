@@ -31,10 +31,12 @@
                 "revision": { "type": "integer", "minimum": 1 },
                 "valid_from": { "type": ["string", "null"], "format": "date" },
                 "replaced_on": { "type": "string", "format": "date" },
-                "end_detected": { "type": "boolean" }
+                "end_detected": { "type": "boolean" },
+                "last_seen": { "type": "string", "format": "date" }
               }
             }
           },
+          "confirmed_since": { "description": "Oldest copy of the official source that shows these terms.", "type": ["string", "null"], "format": "date" },
           "corrects_revision": { "type": "integer", "minimum": 1 },
           "unconfirmed_since": { "type": ["string", "null"], "format": "date" },
           "status": { "type": "string", "const": "verified" }

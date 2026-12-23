@@ -15,7 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 # What decides the cost of a purchase, and what is archived with it.
 COSTS = {"rule_id": ("fx_model", "benefit"), "tax_rule_id": ("rate_pct", "tax_base")}
-KEPT = ("revision", "valid_from", "valid_until", "scheduled_revisions", "verified_at", "source_ids")
+KEPT = ("revision", "valid_from", "valid_until", "scheduled_revisions", "verified_at", "confirmed_since", "source_ids")
 
 
 def costs_of(rule: dict) -> tuple[str, ...]:
@@ -36,9 +36,13 @@ def history_issue(rule: dict) -> str | None:
             dt.date.fromisoformat(end)
             if start >= end or last and start != last:
                 return "history_dates_out_of_order"
+            if entry.get("last_seen") and not start <= entry["last_seen"] < end:
+                return "history_last_seen_out_of_order"
             last = end
     except (KeyError, TypeError, ValueError):
         return "invalid_history"
+    if (rule.get("confirmed_since") or "") > (rule.get("verified_at") or "9999"):
+        return "confirmed_after_verified"
     if history and rule.get("valid_from") != last:
         return "history_not_followed_by_the_current_terms"
     return None
@@ -77,6 +81,7 @@ def change(rule: dict, start: str | None, percent: str | None, detected: bool, c
         rule["history"] = [*(rule.get("history") or []), entry | ({"end_detected": True} if detected else {})]
         rule |= {"valid_from": start, "valid_until": None, "scheduled_revisions": []}
         rule.pop("corrects_revision", None)
+        rule.pop("confirmed_since", None)
     rule.pop("unconfirmed_since", None)
     rule["revision"] += 1
     if "fx_model" in rule:

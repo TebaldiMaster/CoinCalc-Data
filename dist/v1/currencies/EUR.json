@@ -167,6 +167,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% por uso internacional e sem taxa adicional de conversão na tabela austríaca.",
+      "confirmed_since": "2023-03-26",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -200,6 +201,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Conversão para EUR na data de processamento com adicional de 2% sobre o câmbio American Express nas condições austríacas.",
+      "confirmed_since": "2024-06-14",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -234,6 +236,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,65% de processamento em transações fora da UE ou em moeda diferente de EUR na UE, conforme a FAQ do card complete. O emissor converte para EUR ao câmbio próprio no lançamento. Saques usam tabela distinta.",
+      "confirmed_since": "2025-01-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -268,6 +271,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,65% de processamento em transações fora da UE ou em moeda diferente de EUR na UE, conforme a FAQ do card complete. O emissor converte para EUR ao câmbio próprio no lançamento. Saques usam tabela distinta.",
+      "confirmed_since": "2025-01-22",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "issuer_daily_series",
@@ -370,6 +374,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,35% pelo processamento de transação de cartão de crédito em moeda diferente de EUR, nas emissões físicas Gold austríacas abrangidas pela tabela de 2026. Aplicar câmbio da bandeira.",
+      "confirmed_since": "2026-01-24",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -403,6 +408,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,35% pelo processamento de transação de cartão de crédito em moeda diferente de EUR, nas emissões físicas Gold austríacas abrangidas pela tabela de 2026. Aplicar câmbio da bandeira.",
+      "confirmed_since": "2026-01-24",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -436,6 +442,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Margem de 1,50% sobre o câmbio de referência do BCE no dia de processamento para pagamento em moeda estrangeira com Visa Gold.",
+      "confirmed_since": "2023-01-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "central_bank_ecb",
@@ -469,6 +476,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -504,6 +512,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -539,6 +548,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -574,6 +584,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -609,6 +620,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -644,6 +656,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -679,6 +692,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -714,6 +728,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -749,6 +764,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -784,6 +800,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -819,6 +836,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR. A Visa ou Mastercard converte para EUR pela cotação da rede, com encargo de 2,10% sobre a transação. O tarifário de particulares está vigente desde 01/12/2026. Para cartões antigos vale a identificação da emissão.",
+      "confirmed_since": "2026-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1059,6 +1077,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1093,6 +1112,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1127,6 +1147,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1161,6 +1182,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1195,6 +1217,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1229,6 +1252,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tarifário de pessoas físicas, seção VII, item 26: 0,25% do valor pela conversão de compra em moeda diferente da moeda da conta. Para fatura em EUR e compra sem DCC, usar a taxa aplicável à emissão. Benefícios promocionais são separados.",
+      "confirmed_since": "2025-04-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1330,6 +1354,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Emissão de crédito abrangida pelo catálogo internacional do Alpha Bank Cyprus. Compra em moeda diferente de EUR e SEK: comissão administrativa de 2,70% do valor da transação. A conversão usa a cotação Mastercard da data de processamento.",
+      "confirmed_since": "2025-10-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1364,6 +1389,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Emissão de crédito abrangida pelo catálogo internacional do Alpha Bank Cyprus. Compra em moeda diferente de EUR e SEK: comissão administrativa de 2,70% do valor da transação. A conversão usa a cotação Mastercard da data de processamento.",
+      "confirmed_since": "2025-10-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1398,6 +1424,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Emissão de crédito abrangida pelo catálogo internacional do Alpha Bank Cyprus. Compra em moeda diferente de EUR e SEK: comissão administrativa de 1,00% do valor da transação. A conversão usa a cotação Mastercard da data de processamento.",
+      "confirmed_since": "2025-10-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1432,6 +1459,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR e SEK: comissão de administração cambial de 3% sobre a operação, conforme a tabela de crédito para pessoas físicas de dezembro de 2026. Compras em EUR e SEK ficam fora dessa comissão.",
+      "confirmed_since": "2022-11-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1502,6 +1530,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR e SEK: comissão de administração cambial de 3% sobre a operação, conforme a tabela de crédito para pessoas físicas de dezembro de 2026. Compras em EUR e SEK ficam fora dessa comissão.",
+      "confirmed_since": "2022-11-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1537,6 +1566,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR e SEK: comissão de administração cambial de 3% sobre a operação, conforme a tabela de crédito para pessoas físicas de dezembro de 2026. Compras em EUR e SEK ficam fora dessa comissão.",
+      "confirmed_since": "2022-11-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1572,6 +1602,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR e SEK: comissão de administração cambial de 3% sobre a operação, conforme a tabela de crédito para pessoas físicas de dezembro de 2026. Compras em EUR e SEK ficam fora dessa comissão.",
+      "confirmed_since": "2022-11-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1782,6 +1813,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão por uso no exterior. Usar o câmbio Mastercard aplicável à compra.",
+      "confirmed_since": "2024-06-23",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1815,6 +1847,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Bank Norwegian Visa alemão. A tabela fixa 0% para a tarifa em moeda estrangeira. Exigir câmbio da rede.",
+      "confirmed_since": "2022-11-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1848,6 +1881,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Para novas emissões Visa desde 17/08/2026, 1,99% fora da zona do euro. Verificar contrato anterior separadamente.",
+      "confirmed_since": "2026-08-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1881,6 +1915,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Para novas emissões Visa desde 17/08/2026, 0% fora da zona do euro. Verificar contrato anterior separadamente.",
+      "confirmed_since": "2026-08-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1914,6 +1949,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Sem tarifa de moeda estrangeira segundo as condições da GenialCard.",
+      "confirmed_since": "2023-02-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -1980,6 +2016,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: a Mastercard converte a EUR pela própria taxa. O Coop Pank cobra 1% do valor da transação.",
+      "confirmed_since": "2024-12-11",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2015,6 +2052,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1% sobre a transação em moeda estrangeira, com conversor Mastercard vinculado ao produto.",
+      "confirmed_since": "2023-07-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2114,6 +2152,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,5% sobre o valor da compra em moeda original diferente de EUR. O item 14 prevê conversão para EUR ao câmbio definido pela Mastercard. Conferir contrato de Private Banking, quando aplicável.",
+      "confirmed_since": "2022-12-03",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2147,6 +2186,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1% sobre operação em moeda diferente de EUR do Gold. A exceção Platinum exige regra própria.",
+      "confirmed_since": "2025-10-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2180,6 +2220,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão de conversão para compras em moeda diferente de EUR nas linhas premium expressamente indicadas na comparação do BBVA Espanha. Usar a cotação de liquidação. Planos Aqua e DCC têm condições próprias.",
+      "confirmed_since": "2026-04-18",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2218,6 +2259,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão de conversão para compras em moeda diferente de EUR nas linhas premium expressamente indicadas na comparação do BBVA Espanha. Usar a cotação de liquidação. Planos Aqua e DCC têm condições próprias.",
+      "confirmed_since": "2026-04-18",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2256,6 +2298,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão de conversão para compras em moeda diferente de EUR nas linhas premium expressamente indicadas na comparação do BBVA Espanha. Usar a cotação de liquidação. Planos Aqua e DCC têm condições próprias.",
+      "confirmed_since": "2026-04-18",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2294,6 +2337,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão de conversão para compras em moeda diferente de EUR nas linhas premium expressamente indicadas na comparação do BBVA Espanha. Usar a cotação de liquidação. Planos Aqua e DCC têm condições próprias.",
+      "confirmed_since": "2026-04-18",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2332,6 +2376,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão de conversão para compras em moeda diferente de EUR nas linhas premium expressamente indicadas na comparação do BBVA Espanha. Usar a cotação de liquidação. Planos Aqua e DCC têm condições próprias.",
+      "confirmed_since": "2026-04-18",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2370,6 +2415,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Adicional de 3,95% na conversão de compras em moeda diferente de EUR. Na UE, usar a última taxa do BCE quando o banco recebe a informação da operação. Fora da UE, usar a taxa da bandeira naquele momento. Aplicar a compras sem DCC.",
+      "confirmed_since": "2024-05-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2438,6 +2484,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "O Santander Espanha mostra a edição Mastercard e declara comissão cambial de 0% para compras no exterior na moeda local diferente de EUR. Em compras à vista abrangidas, sem conversão dinâmica pelo comerciante, usar a taxa Mastercard aplicável para EUR. A isenção publicada não se estende a saques.",
+      "confirmed_since": "2025-07-11",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2505,6 +2552,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "O tarifário para pessoas físicas vigente desde 01/09/2026 fixa o câmbio no atacado da bandeira mais 2,25% para a compra em moeda diferente de EUR. Selecionar a função crédito e calcular sem DCC.",
+      "confirmed_since": "2026-01-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2539,6 +2587,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "O tarifário para pessoas físicas vigente desde 01/09/2026 fixa o câmbio no atacado da bandeira mais 2,25% para a compra em moeda diferente de EUR. Selecionar a função crédito e calcular sem DCC.",
+      "confirmed_since": "2026-01-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2573,6 +2622,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "O tarifário para pessoas físicas vigente desde 01/09/2026 fixa o câmbio no atacado da bandeira mais 2,25% para a compra em moeda diferente de EUR. Selecionar a função crédito e calcular sem DCC.",
+      "confirmed_since": "2026-01-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2607,6 +2657,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "O tarifário para pessoas físicas vigente desde 01/09/2026 fixa o câmbio no atacado da bandeira mais 2,25% para a compra em moeda diferente de EUR. Selecionar a função crédito e calcular sem DCC.",
+      "confirmed_since": "2026-01-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2641,6 +2692,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra na função crédito em moeda diferente de EUR: o Nordea Finland cobra margem cambial de 2,50% sobre o câmbio da bandeira. Usar a cotação da Mastercard aplicável ao processamento.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2651,6 +2703,33 @@
         "markup_pct": "2.50",
         "quote_timing": "settlement_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2022-11-01",
+          "end_detected": true,
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "2.25",
+            "quote_timing": "settlement_date"
+          },
+          "last_seen": "2026-03-12",
+          "replaced_on": "2026-07-17",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.3f23e1d4c5f3",
+            "src.fb813d083c3a"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-03-12"
+        }
+      ],
       "issuer_id": "fi.nordea",
       "market_iso": "FI",
       "network_id": "mastercard",
@@ -2658,7 +2737,7 @@
       "product_id": "fi.nordea.gold",
       "product_name": "Gold",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "fi.nordea.mastercard.gold.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -2667,7 +2746,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-07-17",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -2675,6 +2754,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra na função crédito em moeda diferente de EUR: o Nordea Finland cobra margem cambial de 2,50% sobre o câmbio da bandeira. Usar a cotação da Mastercard aplicável ao processamento.",
+      "confirmed_since": "2026-07-13",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2685,6 +2765,33 @@
         "markup_pct": "2.50",
         "quote_timing": "settlement_date"
       },
+      "history": [
+        {
+          "benefit": null,
+          "confirmed_since": "2025-10-24",
+          "end_detected": true,
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "2.25",
+            "quote_timing": "settlement_date"
+          },
+          "last_seen": "2026-04-16",
+          "replaced_on": "2026-07-13",
+          "revision": 1,
+          "scheduled_revisions": [],
+          "source_ids": [
+            "src.3f23e1d4c5f3",
+            "src.fb813d083c3a"
+          ],
+          "valid_from": null,
+          "valid_until": null,
+          "verified_at": "2026-04-16"
+        }
+      ],
       "issuer_id": "fi.nordea",
       "market_iso": "FI",
       "network_id": "mastercard",
@@ -2692,7 +2799,7 @@
       "product_id": "fi.nordea.platinum",
       "product_name": "Platinum",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "fi.nordea.mastercard.platinum.credit",
       "scheduled_revisions": [],
       "source_ids": [
@@ -2701,7 +2808,7 @@
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2026-07-13",
       "valid_until": null,
       "verified_at": "2026-12-21"
     },
@@ -2743,6 +2850,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Na função crédito, 2,45% de acréscimo sobre compras em moeda diferente de EUR conforme tabela em vigor desde 01/11/2025. Usar câmbio aplicável da Visa; saques seguem linha própria.",
+      "confirmed_since": "2025-11-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2847,6 +2955,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Esprit Libre para expatriados com cartão na modalidade de débito diferido. Compra de comerciante fora da zona euro e da França ultramarina: 2,90% da compra mais EUR 0,90 por operação. A Visa converte pela taxa da rede quando recebe o débito. Compra em EUR nos corredores isentos não tem essa comissão.",
+      "confirmed_since": "2024-07-16",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2880,6 +2989,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Esprit Libre para expatriados com cartão na modalidade de débito diferido. Compra de comerciante fora da zona euro e da França ultramarina: 2,90% da compra mais EUR 0,90 por operação. A Visa converte pela taxa da rede quando recebe o débito. Compra em EUR nos corredores isentos não tem essa comissão.",
+      "confirmed_since": "2024-07-16",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2913,6 +3023,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de tarifa em compras em moeda estrangeira na modalidade física de débito diferido classificada como crédito.",
+      "confirmed_since": "2025-04-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2948,6 +3059,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de tarifa bancária em compras em moeda estrangeira na modalidade de débito diferido classificada como crédito.",
+      "confirmed_since": "2025-04-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -2983,6 +3095,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Para compras fora da zona do euro liquidadas em moeda estrangeira, 1,69% sobre a conversão Mastercard no recebimento. A tabela prevê gratuidade na zona do euro. Usar a classe contratual de crédito ou débito diferido prevista no produto.",
+      "confirmed_since": "2023-01-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3016,6 +3129,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Para compras fora da zona do euro liquidadas em moeda estrangeira, 1,69% sobre a conversão Mastercard no recebimento. A tabela prevê gratuidade na zona do euro. Usar a classe contratual de crédito ou débito diferido prevista no produto.",
+      "confirmed_since": "2023-01-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3679,6 +3793,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Câmbio Visa para EUR no processamento, com 0% de tarifa cambial da HPB. Aplicável à compra em parcela única, sem contratação de parcelamento. Abrange a compra na moeda local sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3715,6 +3830,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Câmbio Visa para EUR no processamento, com 0% de tarifa cambial da HPB. Aplicável somente à compra liquidada integralmente, dentro do limite contratual para compra sem parcelamento. O tarifário prevê cobranças nos modelos parcelados. Abrange a compra na moeda local sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3751,6 +3867,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Câmbio Visa para EUR no processamento, com 0% de tarifa cambial da HPB. Aplicável à compra com quitação integral no vencimento. Abrange a compra na moeda local sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3787,6 +3904,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Câmbio Visa para EUR no processamento, com 0% de tarifa cambial da HPB. Aplicável à compra com quitação integral no vencimento, sem financiamento. Abrange a compra na moeda local sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -3823,6 +3941,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Câmbio Visa para EUR no processamento, com 0% de tarifa cambial da HPB. Aplicável à edição Visa atual. A Zlatna Mastercard tem condições distintas e fica em Outros enquanto a tarifa vigente dessa emissão não puder ser confirmada. Abrange a compra na moeda local sem conversão dinâmica pelo comerciante.",
+      "confirmed_since": "2026-07-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4223,6 +4342,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "A tabela AIB Mastercard fixa 1,75% do valor da compra em moeda diferente de EUR no exterior. Em EUR, 0% de comissão de conversão. A documentação de crédito pessoal identifica Student e a versão Mastercard do be.",
+      "confirmed_since": "2022-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4258,6 +4378,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "A tabela AIB Mastercard fixa 1,75% do valor da compra em moeda diferente de EUR no exterior. Em EUR, 0% de comissão de conversão. A documentação de crédito pessoal identifica Student e a versão Mastercard do be.",
+      "confirmed_since": "2022-12-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4359,6 +4480,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de câmbio de 2,65% sobre o valor da transação, com conversão pela cotação de referência Mastercard. A comissão de saque é separada.",
+      "confirmed_since": "2022-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4395,6 +4517,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de câmbio de 2,65% sobre o valor da transação, com conversão pela cotação de referência Mastercard. A comissão de saque é separada.",
+      "confirmed_since": "2022-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4431,6 +4554,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2,25% de tarifa transfronteiriça na compra em moeda diferente de EUR. Saque tem tarifa própria.",
+      "confirmed_since": "2023-03-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4761,6 +4885,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "BNL X Gold World Mastercard. Comissão de conversão extraeuro de 1,70%. A tabela também contém produtos com taxas diferentes.",
+      "confirmed_since": "2023-01-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4794,6 +4919,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de conversão de 2% sobre o importe pago. A cotação e eventual custo da rede seguem as regras Visa ou Mastercard e o documento de síntese da emissão.",
+      "confirmed_since": "2022-12-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4830,6 +4956,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de conversão de 2% sobre o importe pago. A cotação e eventual custo da rede seguem as regras Visa ou Mastercard e o documento de síntese da emissão.",
+      "confirmed_since": "2022-12-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4866,6 +4993,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de conversão de 2% sobre o importe pago. A cotação e eventual custo da rede seguem as regras Visa ou Mastercard e o documento de síntese da emissão.",
+      "confirmed_since": "2022-12-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -4902,6 +5030,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de conversão de 2% sobre o importe pago. A cotação e eventual custo da rede seguem as regras Visa ou Mastercard e o documento de síntese da emissão.",
+      "confirmed_since": "2022-12-06",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5039,6 +5168,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2,5% de conversão quando a moeda da operação difere da moeda da conta EUR.",
+      "confirmed_since": "2025-09-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5072,6 +5202,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2,5% de conversão quando a moeda da operação difere da moeda da conta EUR.",
+      "confirmed_since": "2025-09-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5105,6 +5236,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Edição de crédito com limite contratado e fatura em EUR da Citadele Lituânia. A tabela vigente desde 01/08/2026 cobra margem de conversão de 2,75% sobre compra sujeita a câmbio. Usa-se a cotação da Visa. Edições com fatura em USD têm regras próprias.",
+      "confirmed_since": "2026-08-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5140,6 +5272,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Edição de crédito com limite contratado e fatura em EUR da Citadele Lituânia. A tabela vigente desde 01/08/2026 cobra margem de conversão de 2,75% sobre compra sujeita a câmbio. Usa-se a cotação da Visa. Edições com fatura em USD têm regras próprias.",
+      "confirmed_since": "2026-08-01",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5209,6 +5342,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2,65% para moeda da compra diferente da conta. Câmbio Mastercard na data de processamento.",
+      "confirmed_since": "2023-03-25",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5242,6 +5376,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Swedbank Mastercard Standard. Comissão de conversão de 2,45% para operação fora de EUR, sujeita à tabela do produto.",
+      "confirmed_since": "2022-12-31",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5377,6 +5512,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "BIL Visa Platinum ou Infinite no pacote Platinum. 1% sobre pagamentos que exigem câmbio desde 05/03/2026. Confirmar pacote do titular.",
+      "confirmed_since": "2026-03-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5410,6 +5546,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "BIL Visa Platinum ou Infinite no pacote Platinum. 1% sobre pagamentos que exigem câmbio desde 05/03/2026. Confirmar pacote do titular.",
+      "confirmed_since": "2026-03-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5443,6 +5580,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão da POST Finance nas compras com cartão em qualquer moeda nos países em que a Visa é aceita. Usar a cotação Visa quando houver conversão para EUR.",
+      "confirmed_since": "2022-12-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -5477,6 +5615,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "0% de comissão da POST Finance nas compras com cartão em qualquer moeda nos países em que a Visa é aceita. Usar a cotação Visa quando houver conversão para EUR.",
+      "confirmed_since": "2022-12-02",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6023,6 +6162,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tabela de 01/09/2026. Ajuste de 1,25% quando a moeda da compra difere da conta e zero na mesma moeda. Confirmar bandeira de Skypass.",
+      "confirmed_since": "2025-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6056,6 +6196,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tabela de 01/09/2026. Ajuste de 1,25% quando a moeda da compra difere da conta e zero na mesma moeda. Confirmar bandeira de Skypass.",
+      "confirmed_since": "2025-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6089,6 +6230,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Tabela de 01/09/2026. Ajuste de 1,25% quando a moeda da compra difere da conta e zero na mesma moeda. Confirmar bandeira de Skypass.",
+      "confirmed_since": "2025-03-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6228,6 +6370,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,75% de tarifa de conversão nas compras em moeda diferente de EUR. Conferir a parcela da rede e o câmbio efetivo separadamente.",
+      "confirmed_since": "2025-05-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6262,6 +6405,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "1,75% de tarifa de conversão nas compras em moeda diferente de EUR. Conferir a parcela da rede e o câmbio efetivo separadamente.",
+      "confirmed_since": "2025-05-17",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6364,6 +6508,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2,5% de margem de câmbio sobre o montante convertido para EUR, conforme cláusula 2.6 do contrato de consumidores da emissão neerlandesa.",
+      "confirmed_since": "2026-01-07",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6503,6 +6648,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "2% sobre a conversão de compras em moeda diferente de EUR.",
+      "confirmed_since": "2025-08-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6789,6 +6935,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Preçário vigente desde 11/09/2026, seção 3.4. Compras POS na categoria resto do mundo: comissão de serviço de 3% mais Imposto do Selo de 4% sobre a comissão. O grupo EEE nas moedas listadas, Mónaco e Suíça tem tratamento próprio. Separar juros e imposto sobre uso de crédito.",
+      "confirmed_since": "2026-09-11",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -6825,6 +6972,7 @@
       "benefit": null,
       "billing_currency": "EUR",
       "condition_summary": "Compra comum em POS. Comissão de serviço internacional de 1% para operações fora do âmbito do Regulamento (UE) 2021/1230, acrescida de Imposto do Selo de 4% sobre a comissão. Para compras abrangidas (EUR, SEK ou RON nos países listados), isenta dessa comissão. Ver regras específicas para combustível, quasi-cash e Solução Millennium Travel.",
+      "confirmed_since": "2024-05-23",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

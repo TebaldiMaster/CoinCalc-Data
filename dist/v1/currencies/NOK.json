@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "NOK",
       "condition_summary": "Margem de 1,75% na conversão em NOK.",
+      "confirmed_since": "2023-09-27",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -39,6 +40,7 @@
       "benefit": null,
       "billing_currency": "NOK",
       "condition_summary": "Valutapåslag fixo de 1,99% sobre a taxa de liquidação da Mastercard em compras no exterior (confirmado via GET nas páginas oficiais dnb.no/kort/priser e dnb.no/kort/valutapaslag; nenhuma ocorrência vigente de 1,95%).",
+      "confirmed_since": "2022-11-04",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -74,6 +76,7 @@
       "benefit": null,
       "billing_currency": "NOK",
       "condition_summary": "Adicional de 1,75% nas transações no exterior com o cartão de crédito.",
+      "confirmed_since": "2025-12-05",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -108,6 +111,7 @@
       "benefit": null,
       "billing_currency": "NOK",
       "condition_summary": "Acréscimo de 2% sobre a conversão para NOK em pagamentos no exterior.",
+      "confirmed_since": "2025-02-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

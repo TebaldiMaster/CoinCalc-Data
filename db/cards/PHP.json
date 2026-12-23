@@ -6,6 +6,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "Compra em moeda estrangeira com fatura PHP: 1% de avaliação da Visa mais 1,5% de serviço do BDO sobre o valor convertido no lançamento, conforme divulgação do emissor e sujeito ao contrato vigente. DCC e fatura em USD seguem regras próprias.",
+      "confirmed_since": "2024-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -40,6 +41,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "Compra em moeda estrangeira com fatura PHP: 1% de avaliação da Visa mais 1,5% de serviço do BDO sobre o valor convertido no lançamento, conforme divulgação do emissor e sujeito ao contrato vigente. DCC e fatura em USD seguem regras próprias.",
+      "confirmed_since": "2024-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -74,6 +76,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "1,85% sobre PHP convertido no lançamento. Inclui 1% da rede e 0,85% do BPI. Fora de DCC.",
+      "confirmed_since": "2023-06-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -108,6 +111,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "1,85% sobre PHP convertido no lançamento. Inclui 1% da rede e 0,85% do BPI. Fora de DCC.",
+      "confirmed_since": "2023-06-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -142,6 +146,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "1,85% sobre PHP convertido no lançamento. Inclui 1% da rede e 0,85% do BPI. Fora de DCC.",
+      "confirmed_since": "2023-06-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -176,6 +181,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "1,85% na compra em moeda estrangeira convertida para PHP no lançamento, incluindo 1% da bandeira. DCC excluída.",
+      "confirmed_since": "2023-06-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -209,6 +215,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "1,68% para compras elegíveis em moeda estrangeira, 1% de serviço transfronteiriço e 0,68% de processamento. Condição permanente desde 20/11/2025 para contas regulares. Conversão para PHP no lançamento e DCC com regra própria.",
+      "confirmed_since": "2025-11-20",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -242,6 +249,7 @@
       "benefit": null,
       "billing_currency": "PHP",
       "condition_summary": "Tarifa geral de serviço de 3,5% sobre a compra internacional em moeda local com fatura em PHP. Aplicar câmbio RCBC nas moedas que o emissor lista e da rede nas demais. Excluir DCC e considerar campanha específica somente com vigência e elegibilidade confirmadas.",
+      "confirmed_since": "2022-12-08",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

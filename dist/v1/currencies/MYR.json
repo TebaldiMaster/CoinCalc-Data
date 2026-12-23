@@ -38,6 +38,7 @@
       "benefit": null,
       "billing_currency": "MYR",
       "condition_summary": "1% da Mastercard sobre a conversão para MYR. A margem adicional de 1% do banco é dispensada para I’m. Regra para pagamento em moeda estrangeira, fora de DCC.",
+      "confirmed_since": "2024-08-09",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -72,6 +73,7 @@
       "benefit": null,
       "billing_currency": "MYR",
       "condition_summary": "Maybank 2 Gold, componente American Express do par. Fator de 2,5% sobre o valor convertido; transações não USD passam por USD antes de MYR.",
+      "confirmed_since": "2022-11-03",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -106,6 +108,7 @@
       "benefit": null,
       "billing_currency": "MYR",
       "condition_summary": "Adicional de 1,25% sobre o montante convertido em MYR pela rede para compras em moeda estrangeira.",
+      "confirmed_since": "2024-05-19",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",

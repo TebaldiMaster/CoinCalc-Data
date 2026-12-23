@@ -24,6 +24,7 @@
       "benefit": null,
       "billing_currency": "AED",
       "condition_summary": "Margem do ADCB de 0% para compra em moeda estrangeira. Calcular separadamente o câmbio e eventual processamento da rede.",
+      "confirmed_since": "2022-11-30",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -91,6 +92,7 @@
       "benefit": null,
       "billing_currency": "AED",
       "condition_summary": "Compra internacional: comissão internacional do FAB de 0% para esta edição Travel. A cotação da bandeira e custos de conversão feitos pelo estabelecimento são separados.",
+      "confirmed_since": "2025-03-28",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -159,6 +161,7 @@
       "benefit": null,
       "billing_currency": "AED",
       "condition_summary": "Compra em moeda diferente de AED: 0% de tarifa do RAKBANK e 1,15% de processamento Mastercard. Aplicar o câmbio da operação; compras transfronteiriças em AED e DCC seguem condições próprias.",
+      "confirmed_since": "2025-07-15",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
