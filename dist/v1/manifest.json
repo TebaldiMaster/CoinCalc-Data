@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.23-r2",
+  "catalog_version": "2026.12.23-r3",
   "files": {
     "currencies/AED": {
       "bytes": 6870,
@@ -268,11 +268,11 @@
       "version": "2026.12.23-r1"
     },
     "incidents": {
-      "bytes": 45,
+      "bytes": 1399,
       "path": "incidents.json",
-      "record_count": 0,
-      "sha256": "fd5919115948632829cd453761e017183d6e3563c831f4caf1e11350a29bb9eb",
-      "version": "2026.12.23-r2"
+      "record_count": 1,
+      "sha256": "28d28d1e6607d52befc517268dc53da301722d3b43386c9f4b8b8f398dbd9a47",
+      "version": "2026.12.23-r3"
     },
     "metadata": {
       "bytes": 398024,
@@ -285,8 +285,8 @@
       "bytes": 6984,
       "path": "rates/latest.json",
       "record_count": 16,
-      "sha256": "2b5e9c085d9f9eb392bb87c837c300adda2b0e479e2681069412aeb37a568220",
-      "version": "2026.12.22-r3"
+      "sha256": "05f1533f2d8b1f5842e25e92e8fa1edd82c3677753a5444ff01b88320c0703cc",
+      "version": "2026.12.23-r3"
     },
     "revocations": {
       "bytes": 47,
@@ -303,7 +303,7 @@
       "version": "2026.12.23-r2"
     }
   },
-  "generated_at": "2026-12-23T03:52:38Z",
+  "generated_at": "2026-12-23T04:00:54Z",
   "min_core_version": "0.5.3",
   "release_channel": "stable",
   "schema_version": 1,
