@@ -5,12 +5,12 @@
     "read_failure": 0,
     "unconfirmed": 0
   },
-  "evaluated_at": "2026-12-23T04:10:58Z",
+  "evaluated_at": "2026-12-23T04:12:01Z",
   "quarantined": [],
   "schema_version": 1,
   "valid_counts": {
     "card_rules": 640,
-    "feeds": 30,
+    "feeds": 31,
     "tax_rules": 12
   }
 }

@@ -7,6 +7,13 @@
       "reason": "akamai_waf_403_no_bypass",
       "status": "waf_fallback_active"
     },
+    "br.caixa_economica_federal": {
+      "fallback_feed_id": "fx.cb.bcb_ptax",
+      "feed_id": "fx.fallback.br_caixa",
+      "notice": "waf_daily_collection_fallback_to_estimate",
+      "reason": "http_403_to_github_no_bypass",
+      "status": "waf_fallback_active"
+    },
     "br.santander": {
       "fallback_feed_id": "fx.cb.bcb_ptax",
       "feed_id": "fx.fallback.br_santander",
@@ -59,17 +66,6 @@
       "source_url": "https://dadosabertos-p.c6bank.info/cartao/taxasCartoes/itens/ultimo",
       "stale": false,
       "status": "ok"
-    },
-    "fx.br.caixa": {
-      "adapter": "bcb_dasfn_json",
-      "base_currency": "USD",
-      "issuer_id": "br.caixa_economica_federal",
-      "quote_currency": "BRL",
-      "quote_date": "2026-12-21",
-      "rate": "5.8965",
-      "source_url": "https://api.caixa.gov.br:8443/dadosabertos/taxasCartoes/1.2.0/itens/ultimo",
-      "stale": true,
-      "status": "waf_blocked"
     },
     "fx.br.nubank": {
       "adapter": "bcb_dasfn_json",
