@@ -41,6 +41,13 @@ class ReviewChangesTest(unittest.TestCase):
         self.assertEqual((entry["changed_at"], entry["last_status"]), (since, "ok"))  # not forgotten in the next read
         self.assertNotIn("changed_at", self.read(page("Fee 3,5% and %2"), entry))  # the page went back
 
+    def test_rotating_offers_do_not_hide_the_tariff(self):
+        with mock.patch.dict(FEED, watch_only=["3%"]):
+            entry = self.read(page("Fee 3%. Today 20% off"), {})
+            entry = self.read(page("Fee 3%. Today 50% off"), entry)
+            self.assertNotIn("changed_at", entry)
+            self.assertIn("changed_at", self.read(page("Fee 4%. Today 50% off"), entry))
+
     def test_page_without_percentages_and_pdf(self):
         # Without a percentage, a new text is not a change of tariff. A percentage that appears is.
         self.assertEqual(*(collect.content_facts("tariff_source_watch", page(t)) for t in ("USD 5.10", "USD 5.20")))

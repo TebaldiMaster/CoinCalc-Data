@@ -17,6 +17,10 @@
       "max_age_hours": 192
     }
   },
+  "watch_only": {
+    "src.46775eda1512": ["3%"],
+    "src.eb79d6f76d14": ["3%"]
+  },
   "feeds": [
     {
       "feed_id": "tax.br.iof",

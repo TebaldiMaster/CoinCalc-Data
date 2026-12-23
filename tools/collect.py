@@ -344,7 +344,9 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     entry["last_status"] = "ok"
     if watched:
         # The change stays pending until a person confirms it with tools/review_changes.py.
-        entry["content_facts"] = content_facts(feed["adapter"], body)
+        facts = content_facts(feed["adapter"], body)
+        only = feed.get("watch_only")
+        entry["content_facts"] = [f for f in facts if f in only] if only else facts
         if entry["content_facts"] == entry.setdefault("reviewed_facts", entry["content_facts"]):
             entry.pop("changed_at", None)
         else:
@@ -363,9 +365,12 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
 
 def build_weekly_source_feeds(limit: int | None) -> list[dict]:
     sources = json.loads((DB_DIR / "sources.json").read_text(encoding="utf-8"))
+    # Pages with rotating offers: only these percentages, of the tariff itself, are compared.
+    only = json.loads((DB_DIR / "collectors.json").read_text(encoding="utf-8"))["watch_only"]
     watch = [
         {
             "feed_id": f"watch.{s['source_id']}",
+            "watch_only": only.get(s["source_id"]),
             "category": "issuer_tariff_weekly",
             "adapter": "tariff_source_watch",
             "url": s["url"].split("#")[0],

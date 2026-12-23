@@ -5950,22 +5950,9 @@
     "watch.src.46775eda1512": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
-      "changed_at": "2026-12-23T04:14:57Z",
       "consecutive_failures": 0,
       "content_facts": [
-        "%20",
-        "0.34%",
-        "10%",
-        "107%",
-        "171.14%",
-        "20%",
-        "3%",
-        "5%",
-        "57.0%",
-        "76.9%",
-        "76.90%",
-        "85.90%",
-        "95.9%"
+        "3%"
       ],
       "content_sha256": "cd25af285a57ef258fcbb665e001462d57fc3fd3861833f02b0a1c0ec44c0a68",
       "delay_hours": 0.0,
@@ -5979,20 +5966,7 @@
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:14:57Z",
       "reviewed_facts": [
-        "%20",
-        "0.34%",
-        "10%",
-        "100%",
-        "107%",
-        "171.14%",
-        "20%",
-        "3%",
-        "5%",
-        "57.0%",
-        "76.9%",
-        "76.90%",
-        "85.90%",
-        "95.9%"
+        "3%"
       ],
       "stale": false
     },
@@ -17211,15 +17185,9 @@
     "watch.src.eb79d6f76d14": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
-      "changed_at": "2026-12-23T04:18:12Z",
       "consecutive_failures": 0,
       "content_facts": [
-        "10%",
-        "15%",
-        "25%",
-        "3%",
-        "5%",
-        "50%"
+        "3%"
       ],
       "content_sha256": "0328b10f810f388c4a1bb3eca1c09206afa4a14a040ff3fe8682e6d4f6918a10",
       "delay_hours": 0.0,
@@ -17233,12 +17201,7 @@
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:18:12Z",
       "reviewed_facts": [
-        "10%",
-        "15%",
-        "20%",
-        "25%",
-        "3%",
-        "50%"
+        "3%"
       ],
       "stale": false
     },
