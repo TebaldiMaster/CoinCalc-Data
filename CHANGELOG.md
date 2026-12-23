@@ -4,6 +4,7 @@
 
 - Activated publication (`05.25`): `release_channel` is now `stable`.
 - Fixed the reading of Caixa's Open Finance data. The feed trusts only the ICP-Brasil v10 root, whose SHA-256 fingerprint matches the copy published by ITI.
+- Stopped the daily reading of Caixa's card rate: its server answers 403 to GitHub. Like Bradesco and Santander, Caixa now has a declared fallback, so apps do not report a permanent failure.
 - Clarified `in.gst.wise_fee`: India also charges GST on part of the amount sent. Checked the Mexican IVA against a total published by Wise.
 - Added `history[]` to card rules and taxes, with the terms that were replaced, and `tools/history.py` to record a change. The build stops if published terms change without being archived. It starts with the IOF rates since 2022-07-29 and the Saudi VAT since 2018-01-01. The Argentine perception now starts on 2024-12-19, the date of RG 5617/2024.
 - Added tariffs of earlier years, read from archived copies of the official pages (`docs/history-evidence.md`): 9 card rules with their earlier percentage, and `confirmed_since` in 240 rules, the oldest date on which the source showed the current tariff. Added `last_seen` to `history[]`, and the Ecuadorian ISD since 2019-01-01 from the SRI table.

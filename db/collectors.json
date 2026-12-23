@@ -101,13 +101,15 @@
       "max_age_hours": 96
     },
     {
-      "feed_id": "fx.br.caixa",
+      "feed_id": "fx.fallback.br_caixa",
       "category": "fx_rate_daily",
-      "adapter": "bcb_dasfn_json",
+      "adapter": "waf_fallback_declared",
       "issuer_id": "br.caixa_economica_federal",
       "base_currency": "USD",
       "quote_currency": "BRL",
-      "url": "https://api.caixa.gov.br:8443/dadosabertos/taxasCartoes/1.2.0/itens/ultimo",
+      "fallback_feed_id": "fx.cb.bcb_ptax",
+      "reason": "http_403_to_github_no_bypass",
+      "url": null,
       "max_age_hours": 96
     },
     {
