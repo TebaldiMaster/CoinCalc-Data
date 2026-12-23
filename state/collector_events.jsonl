@@ -1923,3 +1923,21 @@
 {"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.fee9c7faa741", "http_status": null, "status": "unavailable", "ts": "2026-12-23T04:18:47Z"}
 {"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffa2c77c6953", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:18:48Z"}
 {"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffd0a9bfef69", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-23T04:18:49Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.banco_bmg", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.banco_do_brasil", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.banrisul", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.c6_bank", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.nubank", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.br.unicred", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.cb.bcb_ptax", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.cb.bsi_eur_usd", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.cb.ecb_daily", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.cb.sarb_rates", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.cb.sfc_trm", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.fallback.br_bradesco", "http_status": null, "status": "waf_fallback_active", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.fallback.br_caixa", "http_status": null, "status": "waf_fallback_active", "ts": "2026-12-23T04:20:34Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.fallback.br_santander", "http_status": null, "status": "waf_fallback_active", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.at_card_complete", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.br_inter", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.pl_pko_bp", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:35Z"}
+{"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.tr_akbank", "http_status": 200, "status": "ok", "ts": "2026-12-23T04:20:35Z"}
