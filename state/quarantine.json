@@ -2,46 +2,11 @@
   "counts_by_class": {
     "confirmed_revocation": 0,
     "contradiction": 0,
-    "read_failure": 1,
+    "read_failure": 0,
     "unconfirmed": 0
   },
-  "evaluated_at": "2026-12-23T04:00:53Z",
-  "quarantined": [
-    {
-      "affected_issuer_ids": [
-        "br.caixa_economica_federal"
-      ],
-      "affected_rule_ids": [
-        "br.caixa_economica_federal.elo.caixa_elo_diners_club.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_grafite.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_mais.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_nanquim.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_sim.credit",
-        "br.caixa_economica_federal.elo.caixa_tem_elo.credit",
-        "br.caixa_economica_federal.visa.caixa_tem_visa.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_gold.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_infinite.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_infinite_investidor.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_platinum.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_sim.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_universitario.credit"
-      ],
-      "error_code": null,
-      "failure_class": "read_failure",
-      "failure_duration_hours": 0.01,
-      "feedback_eligible": false,
-      "first_detected_at": "2026-12-23T04:00:34Z",
-      "incident_id": "inc.feed.fx.br.caixa",
-      "last_checked_at": "2026-12-23T04:00:34Z",
-      "preserve_prior_data": true,
-      "prompt_error_dialog": false,
-      "reason": "waf_blocked:403",
-      "retry_next_run": true,
-      "short_name": null,
-      "target_id": "fx.br.caixa",
-      "target_type": "feed"
-    }
-  ],
+  "evaluated_at": "2026-12-23T04:08:59Z",
+  "quarantined": [],
   "schema_version": 1,
   "valid_counts": {
     "card_rules": 640,

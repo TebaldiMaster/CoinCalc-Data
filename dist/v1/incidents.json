@@ -1,35 +1,4 @@
 {
-  "incidents": [
-    {
-      "affected_issuer_ids": [
-        "br.caixa_economica_federal"
-      ],
-      "affected_rule_ids": [
-        "br.caixa_economica_federal.elo.caixa_elo_diners_club.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_grafite.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_mais.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_nanquim.credit",
-        "br.caixa_economica_federal.elo.caixa_elo_sim.credit",
-        "br.caixa_economica_federal.elo.caixa_tem_elo.credit",
-        "br.caixa_economica_federal.visa.caixa_tem_visa.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_gold.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_infinite.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_infinite_investidor.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_platinum.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_sim.credit",
-        "br.caixa_economica_federal.visa.caixa_visa_universitario.credit"
-      ],
-      "error_code": null,
-      "failure_class": "read_failure",
-      "feedback_eligible": false,
-      "incident_id": "inc.feed.fx.br.caixa",
-      "preserve_prior_data": true,
-      "prompt_error_dialog": false,
-      "reason": "waf_blocked:403",
-      "short_name": null,
-      "target_id": "fx.br.caixa",
-      "target_type": "feed"
-    }
-  ],
+  "incidents": [],
   "schema_version": 1
 }
