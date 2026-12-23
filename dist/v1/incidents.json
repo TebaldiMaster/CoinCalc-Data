@@ -1,4 +1,33 @@
 {
-  "incidents": [],
+  "incidents": [
+    {
+      "affected_issuer_ids": [
+        "br.banrisul"
+      ],
+      "affected_rule_ids": [
+        "br.banrisul.mastercard.mastercard_black.credit",
+        "br.banrisul.mastercard.mastercard_gold.credit",
+        "br.banrisul.mastercard.mastercard_libre.credit",
+        "br.banrisul.mastercard.mastercard_platinum.credit",
+        "br.banrisul.mastercard.mastercard_standard.credit",
+        "br.banrisul.mastercard.mastercard_universitario.credit",
+        "br.banrisul.visa.visa_classic.credit",
+        "br.banrisul.visa.visa_gold.credit",
+        "br.banrisul.visa.visa_infinite.credit",
+        "br.banrisul.visa.visa_platinum.credit",
+        "br.banrisul.visa.visa_universitario.credit"
+      ],
+      "error_code": null,
+      "failure_class": "read_failure",
+      "feedback_eligible": false,
+      "incident_id": "inc.feed.fx.br.banrisul",
+      "preserve_prior_data": true,
+      "prompt_error_dialog": false,
+      "reason": "unavailable:<urlopen error _ssl.c:994: The handshake operation timed out>",
+      "short_name": null,
+      "target_id": "fx.br.banrisul",
+      "target_type": "feed"
+    }
+  ],
   "schema_version": 1
 }
