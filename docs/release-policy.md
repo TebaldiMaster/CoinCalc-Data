@@ -5,7 +5,7 @@
 `CoinCalc-Data` releases are completely independent from `CoinCalc` app binary releases (`platforms/*/v0.5.3`).
 
 - **Tag format:** `data-vYYYY.MM.DD-rN` (for example, `data-v2026.12.21-r1`).
-- **Channel state:** Currently `release_channel: "unreleased_local"`. Initial public GitHub repository creation and first release activation are gated on **`05.25`**.
+- **Channel state:** `release_channel: "stable"`, active since `05.25`.
 - **Versions (`05.10`):** `build_catalog.py` compares the new files with the manifest already in `dist/v1`. If a file changed, it creates the next version (`r1` for a new day, else `rN+1`) and gives it to the changed files only. Unchanged files keep the version in which they last changed.
 - **No-op skip rule (`05.10`):** Without an effective change, the manifest stays the same and there is no release. The check is still recorded in `state/`. For this reason, distributed files hold no field that changes with time alone, such as run timestamps or delays.
 - **Anti-regression (`05.09` / `05.16`):** Clients reject incomplete, tampered (SHA-256 mismatch), incompatible (`schema_version` / `min_core_version`), or older `catalog_version` manifests, and manifests without a trusted signature. Corrections ship forward as a new revision (`-rN+1`). See [Distribution Security](distribution-security.md).
@@ -26,4 +26,4 @@ Each collection workflow calls `publish-catalog.yml`:
 - **Future changes:** they are published early in `scheduled_revisions[]` and clients apply them only from `valid_from`. A revision without a start date, or that starts before the current rule, is isolated.
 - **Past changes:** use `tools/history.py` to change a published percentage. It archives the earlier terms in `history[]` and raises `revision`. `build_catalog.py` stops if published terms changed without it. `--correction` is for a value that was wrong and never in force, so nothing is archived.
 
-Publication is off until `05.25`, with two locks: the variable `COINCALC_DATA_SCHEDULES_ENABLED`, and `release_channel: "unreleased_local"` in `build_catalog.py`, which `publish_release.py` refuses.
+To stop the schedules and the publication, set the repository variable `COINCALC_DATA_SCHEDULES_ENABLED` to `false`. `publish_release.py` also refuses `release_channel: "unreleased_local"`.

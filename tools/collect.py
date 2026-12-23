@@ -9,6 +9,7 @@ import html
 import json
 import re
 import socket
+import ssl
 import time
 import urllib.error
 import urllib.request
@@ -62,7 +63,7 @@ def resolve_url(url: str) -> str:
     return url
 
 
-def http_get(url: str, prev_state: dict, timeout: int = 12) -> dict:
+def http_get(url: str, prev_state: dict, timeout: int = 12, ca_file: str | None = None) -> dict:
     headers = {"User-Agent": USER_AGENT, "Accept": "application/json,application/xml,text/html,*/*"}
     if prev_state.get("etag"):
         headers["If-None-Match"] = prev_state["etag"]
@@ -74,12 +75,14 @@ def http_get(url: str, prev_state: dict, timeout: int = 12) -> dict:
     def ipv4_only(host, port, family=0, type=0, proto=0, flags=0):
         return orig_getaddrinfo(host, port, socket.AF_INET, type, proto, flags)
 
+    # With a CA of its own, a feed trusts only that one. Verification is never turned off.
+    context = ssl.create_default_context(cafile=str(ROOT / ca_file)) if ca_file else None
     last_err = None
     for attempt in range(3):
         try:
             socket.getaddrinfo = ipv4_only
             req = urllib.request.Request(url, headers=headers, method="GET")
-            with urllib.request.urlopen(req, timeout=timeout) as resp:
+            with urllib.request.urlopen(req, timeout=timeout, context=context) as resp:
                 body = resp.read()
                 code = resp.status
                 resp_headers = {k.lower(): v for k, v in resp.headers.items()}
@@ -279,7 +282,7 @@ def run_feed(feed: dict, prev_entry: dict) -> dict:
     url = resolve_url(feed["url"])
     watched = feed["category"] != "fx_rate_daily"
     # Without stored facts the whole page is needed, so a 304 is no use.
-    res = http_get(url, prev_entry if not watched or "content_facts" in prev_entry else {})
+    res = http_get(url, prev_entry if not watched or "content_facts" in prev_entry else {}, ca_file=feed.get("ca_file"))
     st = res["status"]
     entry["http_status"] = res.get("http_status")
 

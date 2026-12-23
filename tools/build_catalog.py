@@ -161,7 +161,7 @@ def main() -> None:
     manifest = {
         "schema_version": 1,
         "min_core_version": "0.5.3",
-        "release_channel": "unreleased_local",
+        "release_channel": "stable",
         "files": files_index,
         "totals": {
             "markets": len(markets),

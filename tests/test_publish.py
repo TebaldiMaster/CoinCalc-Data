@@ -6,6 +6,7 @@ import hashlib
 import json
 import os
 import shutil
+import ssl
 import subprocess
 import sys
 import tempfile
@@ -61,6 +62,16 @@ class CollectTest(unittest.TestCase):
                 entry = collect.run_feed(feed, entry)
             self.assertEqual(entry["last_good_payload"]["rate"], expected)
         self.assertEqual(entry["quote_date"], "2026-12-22")
+
+
+class CertificateTest(unittest.TestCase):
+    def test_a_feed_trusts_only_the_root_that_was_checked(self) -> None:
+        feeds = json.loads((sc.ROOT / "db/collectors.json").read_text())["feeds"]
+        files = {f["feed_id"]: f["ca_file"] for f in feeds if "ca_file" in f}
+        self.assertEqual(files, {"of.br.caixa": "keys/icp-brasil-v10.crt"})
+        der = ssl.PEM_cert_to_DER_cert((sc.ROOT / files["of.br.caixa"]).read_text())
+        # ICP-Brasil v10, compared with https://acraiz.icpbrasil.gov.br/credenciadas/RAIZ/ICP-Brasilv10.crt
+        self.assertEqual(hashlib.sha256(der).hexdigest(), "6e0bff069a26994c15de2c4888cc54af84882e5495b7fbf66be9ccffec7489f6")
 
 
 class FakeGitHub:

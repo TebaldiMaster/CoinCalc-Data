@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Activated publication (`05.25`): `release_channel` is now `stable`.
+- Fixed the reading of Caixa's Open Finance data. The feed trusts only the ICP-Brasil v10 root, whose SHA-256 fingerprint matches the copy published by ITI.
+- Clarified `in.gst.wise_fee`: India also charges GST on part of the amount sent. Checked the Mexican IVA against a total published by Wise.
 - Added `history[]` to card rules and taxes, with the terms that were replaced, and `tools/history.py` to record a change. The build stops if published terms change without being archived. It starts with the IOF rates since 2022-07-29 and the Saudi VAT since 2018-01-01. The Argentine perception now starts on 2024-12-19, the date of RG 5617/2024.
 - Added tariffs of earlier years, read from archived copies of the official pages (`docs/history-evidence.md`): 9 card rules with their earlier percentage, and `confirmed_since` in 240 rules, the oldest date on which the source showed the current tariff. Added `last_seen` to `history[]`, and the Ecuadorian ISD since 2019-01-01 from the SRI table.
 - Issuer tariffs are now collected every day instead of once a week (`collect-issuers-daily.yml`).
@@ -16,4 +19,3 @@
 - Initialized independent `CoinCalc-Data` repository structure (`05.06`).
 - Imported 724 audited entries from `05.05` across 62 markets, 38 currencies, and 8 networks (`640` verified including `15` Elo Internacional, `79` unavailable, `5` sanctioned).
 - Added independent `taxes.json` catalog, 38 currency shards in `dist/v1/currencies/`, canonical SHA-256 `manifest.json`, JSON Schemas, Rust reader contract, and gitignored `private/` boundary.
-- Initial public release remains gated on `05.25`.

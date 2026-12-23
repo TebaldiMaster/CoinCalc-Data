@@ -297,7 +297,7 @@
   {
     "market_iso": "IN",
     "name": "Goods and Services Tax",
-    "notes": "Incide sobre a tarifa da Wise de quem envia rúpias. Percentual informado pela Wise só na página de recebimento. Não conferido: em 22/12/2026 a Wise não informava cotação a partir da rúpia.",
+    "notes": "Incide sobre a tarifa da Wise de quem envia rúpias e também sobre uma parte do valor enviado, calculada por faixas. Aqui consta só o percentual sobre a tarifa, portanto o imposto real é maior. Em 23/12/2026 a cotação pública da Wise não incluía a rúpia.",
     "rate_pct": "18.00",
     "revision": 1,
     "source_ids": [
@@ -315,7 +315,7 @@
   {
     "market_iso": "MX",
     "name": "Impuesto al Valor Agregado",
-    "notes": "Incide sobre a tarifa da Wise de quem envia pesos mexicanos. A cotação pública da Wise não inclui este imposto. A Wise escreve apenas \"+ IVA\": o percentual foi deduzido dos totais publicados por ela.",
+    "notes": "Incide sobre a tarifa da Wise de quem envia pesos mexicanos. A cotação pública da Wise não inclui este imposto. A Wise escreve apenas \"+ IVA\": o percentual foi deduzido dos totais publicados por ela e conferido em 23/12/2026.",
     "rate_pct": "16.00",
     "revision": 1,
     "source_ids": [

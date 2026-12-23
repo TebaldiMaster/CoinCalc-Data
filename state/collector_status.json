@@ -465,13 +465,28 @@
     "of.br.caixa": {
       "adapter": "open_finance_br_cards",
       "category": "issuer_tariff_weekly",
-      "consecutive_failures": 1,
-      "delay_hours": null,
-      "format_drift_reason": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1001)>",
-      "http_status": null,
-      "last_attempt_at": "2026-12-22T00:05:17Z",
-      "last_status": "unavailable",
-      "stale": true
+      "consecutive_failures": 0,
+      "content_facts": [
+        "sha256:f9a0224cae6ca6706364f5a7347575f921028c7597731e8e046f53acdf78a981"
+      ],
+      "content_sha256": "f7e742edb9c1932d7781fe8ce0325302efedd759395f2de782583fb90855fcc6",
+      "delay_hours": 0.0,
+      "etag": null,
+      "failure_duration_hours": 0.0,
+      "first_failure_at": null,
+      "format_drift_reason": null,
+      "http_status": 200,
+      "last_attempt_at": "2026-12-23T03:52:38Z",
+      "last_good_payload": {
+        "record_count": 16
+      },
+      "last_modified": null,
+      "last_status": "ok",
+      "last_success_at": "2026-12-23T03:52:38Z",
+      "reviewed_facts": [
+        "sha256:f9a0224cae6ca6706364f5a7347575f921028c7597731e8e046f53acdf78a981"
+      ],
+      "stale": false
     },
     "of.br.unicred": {
       "adapter": "open_finance_br_cards",
@@ -818,5 +833,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-22T03:30:30Z"
+  "updated_at": "2026-12-23T03:52:38Z"
 }

@@ -31,7 +31,12 @@ Clients apply these checks in order and keep the active catalog when any of them
 
 The jobs are described in the [Release Policy](release-policy.md#publication-0510).
 
-Before the first signed release (`05.25`), create the `catalog-signing` environment on GitHub, restrict it to `main`, and store `COINCALC_SIGNING_KEY` and `COINCALC_SIGNING_PASSPHRASE` as secrets of that environment, never of the repository.
+The first signed release (`05.25`) needs the `catalog-signing` environment on GitHub, restricted to `main`, with `COINCALC_SIGNING_KEY` and `COINCALC_SIGNING_PASSPHRASE` as secrets of that environment, never of the repository. The owner stores both:
+
+```bash
+gh secret set COINCALC_SIGNING_KEY -R TebaldiMaster/CoinCalc-Data --env catalog-signing < private/signing-1.pem
+gh secret set COINCALC_SIGNING_PASSPHRASE -R TebaldiMaster/CoinCalc-Data --env catalog-signing
+```
 
 ## Create a key
 

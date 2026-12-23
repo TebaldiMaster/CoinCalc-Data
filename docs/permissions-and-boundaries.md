@@ -4,7 +4,7 @@
 
 | Path | Visibility | Purpose |
 |---|---|---|
-| `db/`, `schemas/`, `tools/`, `dist/v1/`, `docs/`, `keys/` (public keys only) | Public (when published in `05.25`) | Normalized catalog, schemas, deterministic compiler/validator, and factual distribution shards |
+| `db/`, `schemas/`, `tools/`, `dist/v1/`, `docs/`, `keys/` (public keys only) | Public | Normalized catalog, schemas, deterministic compiler/validator, and factual distribution shards |
 | `private/*` (except `.gitkeep`, `README.md`) | Strictly Private (gitignored) | Collector tokens, signing keys (`05.09`), raw third-party PDFs/HTML/spreadsheets |
 
 ## Third-Party Data Reuse Rules

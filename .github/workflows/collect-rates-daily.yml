@@ -56,7 +56,6 @@ jobs:
 
   publish:
     needs: collect-rates
-    # Off until 05.25.
     if: vars.COINCALC_DATA_SCHEDULES_ENABLED == 'true' && github.ref == 'refs/heads/main' && !inputs.dry_run
     permissions:
       contents: write

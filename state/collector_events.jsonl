@@ -404,3 +404,4 @@
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.br_inter", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-22T03:30:18Z"}
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.pl_pko_bp", "http_status": 200, "status": "ok", "ts": "2026-12-22T03:30:18Z"}
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.tr_akbank", "http_status": 200, "status": "ok", "ts": "2026-12-22T03:30:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.caixa", "http_status": 200, "status": "ok", "ts": "2026-12-23T03:52:38Z"}

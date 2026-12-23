@@ -22,7 +22,7 @@ class ReviewChangesTest(unittest.TestCase):
     def read(self, body: bytes, entry: dict) -> dict:
         self.sent = None
 
-        def get(_url, previous):
+        def get(_url, previous, ca_file=None):
             self.sent = previous
             return {"status": "ok", "http_status": 200, "body": body, "headers": {}}
 

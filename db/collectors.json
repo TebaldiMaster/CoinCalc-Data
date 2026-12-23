@@ -279,6 +279,7 @@
       "category": "issuer_tariff_weekly",
       "adapter": "open_finance_br_cards",
       "issuer_id": "br.caixa_economica_federal",
+      "ca_file": "keys/icp-brasil-v10.crt",
       "url": "https://api.openbanking.caixa.gov.br/open-banking/opendata-creditcards/v1/personal-credit-cards",
       "max_age_hours": 192
     },
