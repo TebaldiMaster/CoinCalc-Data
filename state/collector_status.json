@@ -6655,6 +6655,7 @@
     "watch.src.4f8b9c331550": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
+      "changed_at": "2026-12-23T04:20:00Z",
       "consecutive_failures": 0,
       "content_facts": [
         "0,1%",
@@ -6676,12 +6677,7 @@
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:49Z",
       "reviewed_facts": [
-        "0,1%",
-        "0,4%",
-        "0,5%",
-        "15%",
-        "40%",
-        "50%"
+        "99%"
       ],
       "stale": false
     },
