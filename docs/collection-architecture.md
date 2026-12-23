@@ -17,7 +17,7 @@
 
 ## Changed Pages
 
-Every read of a tariff or tax source is compared with the last version that a person reviewed. HTML pages are compared by the percentages in their visible text, because their bytes change on almost every read. PDFs, Open Finance data, and pages without percentages are compared by content.
+Every read of a tariff or tax source is compared with the last version that a person reviewed. HTML pages are compared by the percentages in their visible text, because their bytes change on almost every read. A page without percentages is reported only if one appears, so a change of wording alone is not. PDFs and Open Finance data are compared by content.
 
 A difference stays in `state/collector_status.json` (`changed_at`) until it is reviewed or the page goes back. Apps are not told. The `review` job of `collect-rates-daily.yml` fails every day while something is pending, so GitHub notifies the maintainer.
 

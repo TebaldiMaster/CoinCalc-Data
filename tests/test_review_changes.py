@@ -42,7 +42,11 @@ class ReviewChangesTest(unittest.TestCase):
         self.assertNotIn("changed_at", self.read(page("Fee 3,5% and %2"), entry))  # the page went back
 
     def test_page_without_percentages_and_pdf(self):
-        self.assertNotEqual(*(collect.content_facts("tariff_source_watch", page(t)) for t in ("free", "not free")))
+        # Without a percentage, a new text is not a change of tariff. A percentage that appears is.
+        self.assertEqual(*(collect.content_facts("tariff_source_watch", page(t)) for t in ("USD 5.10", "USD 5.20")))
+        entry = self.read(page("no fee"), {})
+        self.assertNotIn("changed_at", self.read(page("still no fee"), entry))
+        self.assertIn("changed_at", self.read(page("fee 3%"), entry))
         self.assertNotEqual(*(collect.content_facts("tariff_source_watch", b"%PDF-1 5% " + t) for t in (b"a", b"b")))
 
     def test_listing_and_confirmation(self):

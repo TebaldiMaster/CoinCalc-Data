@@ -782,9 +782,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:a75a1ae49307dd3211b759524985809997baba06689eda14af9df69b4fad52bc"
-      ],
       "content_sha256": "4950f68e8a9dbb4264e8f3d5fc23b0ff35af34cb4d86c1fa21825fbb76d35fd6",
       "delay_hours": 0.0,
       "etag": null,
@@ -796,18 +793,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:32Z",
-      "reviewed_facts": [
-        "sha256:a75a1ae49307dd3211b759524985809997baba06689eda14af9df69b4fad52bc"
-      ],
       "stale": false
     },
     "watch.src.02140c8fd915": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:af70ccb339848cbc3b0b823e2568fc3f9c5f872469d8f938cab8c9c0942de5e1"
-      ],
       "content_sha256": "89c885f7f393c04bbdde4fe9e0629c427419540ab385905a86ef092de0582a1d",
       "delay_hours": 0.0,
       "etag": null,
@@ -819,9 +810,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:32Z",
-      "reviewed_facts": [
-        "sha256:af70ccb339848cbc3b0b823e2568fc3f9c5f872469d8f938cab8c9c0942de5e1"
-      ],
       "stale": false
     },
     "watch.src.024a74119d6a": {
@@ -1061,9 +1049,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:dc6f354242a06d2538e9e8892506cf684371375391101724894b905cebd65352"
-      ],
       "content_sha256": "361ad9838c2bc7bf722aceb53b99e183478b9d29af517a3c3351dbefb6aa1ce2",
       "delay_hours": 0.0,
       "etag": null,
@@ -1075,9 +1060,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:02:34 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:34Z",
-      "reviewed_facts": [
-        "sha256:dc6f354242a06d2538e9e8892506cf684371375391101724894b905cebd65352"
-      ],
       "stale": false
     },
     "watch.src.06db272e6f1b": {
@@ -1170,9 +1152,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:5d848e343c070a6938ff2c769438786043e8d3e32290547edd99ee76076d9937"
-      ],
       "content_sha256": "d4c606b61cf41528779a096462614e8cd5f8bfe9796319a8100b8490a5a456e4",
       "delay_hours": 0.0,
       "etag": "W/\"14dab-6633f5061bff4\"",
@@ -1184,18 +1163,12 @@
       "last_modified": "Tue, 22 Dec 2026 21:04:02 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:35Z",
-      "reviewed_facts": [
-        "sha256:5d848e343c070a6938ff2c769438786043e8d3e32290547edd99ee76076d9937"
-      ],
       "stale": false
     },
     "watch.src.08d9607a896a": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:9a40bd04da98bc7b2e52e9d278c24900f7a8eb7e862b932b9c7cd0ce9503752f"
-      ],
       "content_sha256": "3605266e0d6785e659751b1a6080e12b2f6fcb300fca5305fc9a9f6f964e682a",
       "delay_hours": 0.0,
       "etag": "\"234fe-6633755353b66\"",
@@ -1207,9 +1180,6 @@
       "last_modified": "Tue, 22 Dec 2026 11:32:44 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:35Z",
-      "reviewed_facts": [
-        "sha256:9a40bd04da98bc7b2e52e9d278c24900f7a8eb7e862b932b9c7cd0ce9503752f"
-      ],
       "stale": false
     },
     "watch.src.08e9a3a0b73a": {
@@ -1293,9 +1263,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:8fd3424e60635aeadca1df11eb93622d3869bcb6da5b80642b4bfa1af9b6fd09"
-      ],
       "content_sha256": "7c0cb8dd660f67ee867896ef443102537257d7c8a2a7e59353a3459ad52cb51e",
       "delay_hours": 0.0,
       "etag": null,
@@ -1307,9 +1274,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:36Z",
-      "reviewed_facts": [
-        "sha256:8fd3424e60635aeadca1df11eb93622d3869bcb6da5b80642b4bfa1af9b6fd09"
-      ],
       "stale": false
     },
     "watch.src.09b468f964fc": {
@@ -1465,9 +1429,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:a9dd5825da18c2a5186a6e482e1e9b7c63a3a09c7bfac07d65cfe44f44bb4f36"
-      ],
       "content_sha256": "6e463560e72a5d3b038ec0805dc43dfda76535dc8e939a6340f2ef0674bcc64d",
       "delay_hours": 0.0,
       "etag": null,
@@ -1479,9 +1440,6 @@
       "last_modified": "Mon, 21 Dec 2026 13:31:47 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:39Z",
-      "reviewed_facts": [
-        "sha256:a9dd5825da18c2a5186a6e482e1e9b7c63a3a09c7bfac07d65cfe44f44bb4f36"
-      ],
       "stale": false
     },
     "watch.src.0b92971367c6": {
@@ -1501,9 +1459,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:d50e5760c3b34cb1c409f355f8d9996f0e8c1b2a83e5eebec1a7f5ce2b33258d"
-      ],
       "content_sha256": "d50e5760c3b34cb1c409f355f8d9996f0e8c1b2a83e5eebec1a7f5ce2b33258d",
       "delay_hours": 0.0,
       "etag": null,
@@ -1515,9 +1470,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:39Z",
-      "reviewed_facts": [
-        "sha256:d50e5760c3b34cb1c409f355f8d9996f0e8c1b2a83e5eebec1a7f5ce2b33258d"
-      ],
       "stale": false
     },
     "watch.src.0c084acfde3e": {
@@ -1637,9 +1589,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:780cbe8768097907e0260164c4ad931eeaa96de77d2e7c4c719c4d2839c010b4"
-      ],
       "content_sha256": "c4a0a646ed698daa970fa645bcc58b713856a98f15abc7aa3caf83c95a431afc",
       "delay_hours": 0.0,
       "etag": "\"46b92bcb4692dd1:0\"",
@@ -1651,18 +1600,12 @@
       "last_modified": "Tue, 22 Dec 2026 19:01:04 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:40Z",
-      "reviewed_facts": [
-        "sha256:780cbe8768097907e0260164c4ad931eeaa96de77d2e7c4c719c4d2839c010b4"
-      ],
       "stale": false
     },
     "watch.src.0e44454e202a": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:b8ec2ff2f29ff1f45a644ea41c188da1bc1783839df8dd2f483e693296293136"
-      ],
       "content_sha256": "7dd1e166abd8db0277b200992fe26679758b9506f4110290a5a3b6f27050eb1c",
       "delay_hours": 0.0,
       "etag": null,
@@ -1674,18 +1617,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:40Z",
-      "reviewed_facts": [
-        "sha256:b8ec2ff2f29ff1f45a644ea41c188da1bc1783839df8dd2f483e693296293136"
-      ],
       "stale": false
     },
     "watch.src.0e9391226f41": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:83893ef14096d7dac99dcd5b199150ed64fe66796b385cf22b2d07e31bbb23a1"
-      ],
       "content_sha256": "41fcaa1ca256eaca2d684974b733c5b923c265cc319d31ab732e0fcd8fd5734f",
       "delay_hours": 0.0,
       "etag": null,
@@ -1697,9 +1634,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:40Z",
-      "reviewed_facts": [
-        "sha256:83893ef14096d7dac99dcd5b199150ed64fe66796b385cf22b2d07e31bbb23a1"
-      ],
       "stale": false
     },
     "watch.src.0ef0e3c29d8a": {
@@ -1840,9 +1774,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:19c8a07cf8dbdc4a148aa851345deef556dfb84365dee2f26569b0cd46a4115c"
-      ],
       "content_sha256": "0cbc7e6c719807163db549d1808f1a7ce9f954ab45991033ec39dfabc35fcb42",
       "delay_hours": 0.0,
       "etag": "\"1b65tkr8bp5kva\"",
@@ -1854,9 +1785,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:43Z",
-      "reviewed_facts": [
-        "sha256:19c8a07cf8dbdc4a148aa851345deef556dfb84365dee2f26569b0cd46a4115c"
-      ],
       "stale": false
     },
     "watch.src.115f03028e43": {
@@ -2313,9 +2241,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:78749e9ed55e8b1cb1277b8b1c51d92c48c3ee65102694d700693498d5d02267"
-      ],
       "content_sha256": "70b4d88431fe534e8e5651a34c184603e56e8fb9c3ed6e78193d80560ba347d8",
       "delay_hours": 0.0,
       "etag": null,
@@ -2327,9 +2252,6 @@
       "last_modified": "Thu, 26 Nov 2026 00:16:14 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:46Z",
-      "reviewed_facts": [
-        "sha256:78749e9ed55e8b1cb1277b8b1c51d92c48c3ee65102694d700693498d5d02267"
-      ],
       "stale": false
     },
     "watch.src.16ac427d629b": {
@@ -2359,9 +2281,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:58949742d1805fd814daac589466cf74757bba8596c08dec373c7032d30871c8"
-      ],
       "content_sha256": "58949742d1805fd814daac589466cf74757bba8596c08dec373c7032d30871c8",
       "delay_hours": 0.0,
       "etag": "\"0x8DEFC33EBAE6007\"",
@@ -2373,9 +2292,6 @@
       "last_modified": "Mon, 17 Aug 2026 07:48:26 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:47Z",
-      "reviewed_facts": [
-        "sha256:58949742d1805fd814daac589466cf74757bba8596c08dec373c7032d30871c8"
-      ],
       "stale": false
     },
     "watch.src.1702370cc29b": {
@@ -2487,9 +2403,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3dce3622bb507be725efeca3797e76a692683dbcf8e7aaa4d3c5c584bcb6b8e3"
-      ],
       "content_sha256": "3bc9c7ad4d0af9ac598967ba301ea9949ad8b012ad378b391a39de845ac472d8",
       "delay_hours": 0.0,
       "etag": null,
@@ -2501,9 +2414,6 @@
       "last_modified": "Sat, 19 Dec 2026 19:05:36 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:48Z",
-      "reviewed_facts": [
-        "sha256:3dce3622bb507be725efeca3797e76a692683dbcf8e7aaa4d3c5c584bcb6b8e3"
-      ],
       "stale": false
     },
     "watch.src.189edeb8a7ed": {
@@ -2570,9 +2480,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:dd70936d64eb2a8e282d7a336444b4f2ae5662538b50a283d6cda7b482d895b9"
-      ],
       "content_sha256": "04762978f6b18f1c672145a2e65fad20d4130b1300c62be05f5a37d1748992ef",
       "delay_hours": 0.0,
       "etag": null,
@@ -2584,9 +2491,6 @@
       "last_modified": "Fri, 04 Dec 2026 17:28:00 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:48Z",
-      "reviewed_facts": [
-        "sha256:dd70936d64eb2a8e282d7a336444b4f2ae5662538b50a283d6cda7b482d895b9"
-      ],
       "stale": false
     },
     "watch.src.19cc4b9df981": {
@@ -2881,9 +2785,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:4a736517ed4bd71cb4fc474af26902330ab67c7fc4072a256437f14d7aaad010"
-      ],
       "content_sha256": "bb3adcd3c997e1c1e36e783e37cbaf046fdefab50a94fbcb141e94cce66187cc",
       "delay_hours": 0.0,
       "etag": "\"353ae-66223694e8b00\"",
@@ -2895,9 +2796,6 @@
       "last_modified": "Tue, 08 Dec 2026 18:21:30 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:52Z",
-      "reviewed_facts": [
-        "sha256:4a736517ed4bd71cb4fc474af26902330ab67c7fc4072a256437f14d7aaad010"
-      ],
       "stale": false
     },
     "watch.src.1e533bab6c9f": {
@@ -3125,9 +3023,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:0e7c657566166c72279ff8696615191eaa1153c59c2779481f5fd146304d3dd3"
-      ],
       "content_sha256": "a4595694ad8bcd490ba51a10641f122a1a85665f04632536b8ab5861c3b2c543",
       "delay_hours": 0.0,
       "etag": null,
@@ -3139,9 +3034,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:56Z",
-      "reviewed_facts": [
-        "sha256:0e7c657566166c72279ff8696615191eaa1153c59c2779481f5fd146304d3dd3"
-      ],
       "stale": false
     },
     "watch.src.22f89f1abe1b": {
@@ -3279,9 +3171,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:2e915b723bbe6a919ad90c1b7ddefb00a83bcbdd40a9ebf20e7a4eb8a266a836"
-      ],
       "content_sha256": "27dd6bbd40509ca7874efe8db748703c2b1e01361a044a73fdc8eb4023056aa7",
       "delay_hours": 0.0,
       "etag": null,
@@ -3293,9 +3182,6 @@
       "last_modified": "Wed, 23 Dec 2026 02:11:16 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:02:59Z",
-      "reviewed_facts": [
-        "sha256:2e915b723bbe6a919ad90c1b7ddefb00a83bcbdd40a9ebf20e7a4eb8a266a836"
-      ],
       "stale": false
     },
     "watch.src.266758320f71": {
@@ -3553,9 +3439,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:99a48b56a72cf8d36d8c32b180f94e81f0e58e83cfdfffbd173f7b53717d600d"
-      ],
       "content_sha256": "99a48b56a72cf8d36d8c32b180f94e81f0e58e83cfdfffbd173f7b53717d600d",
       "delay_hours": 0.0,
       "etag": "\"0x8DEF6D360D392FD\"",
@@ -3567,9 +3450,6 @@
       "last_modified": "Mon, 10 Aug 2026 11:34:45 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:01Z",
-      "reviewed_facts": [
-        "sha256:99a48b56a72cf8d36d8c32b180f94e81f0e58e83cfdfffbd173f7b53717d600d"
-      ],
       "stale": false
     },
     "watch.src.26c931ff5f8b": {
@@ -3912,9 +3792,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:0eb235602595ff099f612992031853b659087351e2cd4dbcd7fcac7bf6db6f92"
-      ],
       "content_sha256": "67d148faba0541b34f7ae940c8e18ff94c987232e55d614f5c9b046086db0dae",
       "delay_hours": 0.0,
       "etag": null,
@@ -3926,9 +3803,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:06Z",
-      "reviewed_facts": [
-        "sha256:0eb235602595ff099f612992031853b659087351e2cd4dbcd7fcac7bf6db6f92"
-      ],
       "stale": false
     },
     "watch.src.298edc3e4c98": {
@@ -3985,9 +3859,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:d6e36f9edead080a73b57853a6383ded812aa131a1959e1a238e58f17c64e809"
-      ],
       "content_sha256": "fb5d4de5842ed7e5f1f4971a8c5e6fa2d78e96b627c5bdc66fa68218173650d7",
       "delay_hours": 0.0,
       "etag": null,
@@ -3999,9 +3870,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:07Z",
-      "reviewed_facts": [
-        "sha256:d6e36f9edead080a73b57853a6383ded812aa131a1959e1a238e58f17c64e809"
-      ],
       "stale": false
     },
     "watch.src.2aaed162ec51": {
@@ -4044,9 +3912,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:8171dd554656fe82f0c1c809d36b7145b04bf528e764c1fbc1068d3e4ae37b6d"
-      ],
       "content_sha256": "8171dd554656fe82f0c1c809d36b7145b04bf528e764c1fbc1068d3e4ae37b6d",
       "delay_hours": 0.0,
       "etag": "\"1778676561:dtagent10263230921131557e+4Y:dtagent10263230921131557e+4Y\"",
@@ -4058,9 +3923,6 @@
       "last_modified": "Wed, 13 May 2026 12:49:19 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:09Z",
-      "reviewed_facts": [
-        "sha256:8171dd554656fe82f0c1c809d36b7145b04bf528e764c1fbc1068d3e4ae37b6d"
-      ],
       "stale": false
     },
     "watch.src.2c4124943bec": {
@@ -4668,9 +4530,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:b50a1d03a634586147cb4ed99fefb5475d8ff71746eca064ce4a81f27911c6db"
-      ],
       "content_sha256": "04d760a6d4a2d3c8b7476006cb96af73ff2d50b852714d6b8305482bf7704516",
       "delay_hours": 0.0,
       "etag": null,
@@ -4682,9 +4541,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:03:11 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:11Z",
-      "reviewed_facts": [
-        "sha256:b50a1d03a634586147cb4ed99fefb5475d8ff71746eca064ce4a81f27911c6db"
-      ],
       "stale": false
     },
     "watch.src.2e16927ecd8f": {
@@ -5163,9 +5019,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:6a0e4dba8022111d3aaf8abe30267c59ff0f598527077bd332a2e2da66dc464e"
-      ],
       "content_sha256": "566e0f29e15f58a8abd35233ec6adb550deeeb696b3f4920b54ffd88486f2ce2",
       "delay_hours": 0.0,
       "etag": "\"11b6zxxwz151sz5\"",
@@ -5177,9 +5030,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:25Z",
-      "reviewed_facts": [
-        "sha256:6a0e4dba8022111d3aaf8abe30267c59ff0f598527077bd332a2e2da66dc464e"
-      ],
       "stale": false
     },
     "watch.src.35e9c6cfc2f7": {
@@ -5381,9 +5231,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:cf5c1486a8e103a7e345911cc767bf5bf9c83340ad428531f44d149a841809b3"
-      ],
       "content_sha256": "e2c6e74631cec5d98a4268d6d6f539684f28a49430c853cc502b7428dece70db",
       "delay_hours": 0.0,
       "etag": null,
@@ -5395,9 +5242,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:30Z",
-      "reviewed_facts": [
-        "sha256:cf5c1486a8e103a7e345911cc767bf5bf9c83340ad428531f44d149a841809b3"
-      ],
       "stale": false
     },
     "watch.src.3abf2c0b4eaa": {
@@ -5527,9 +5371,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:37515635cc6d1a5875c2727c9e272b7b019adb025bb51e15a54b4715caf07232"
-      ],
       "content_sha256": "7151154330818c6134901356d790166030ac8045cea28a5dfddd6cfecdad004b",
       "delay_hours": 0.0,
       "etag": "\"dab99024e2224ef5945b8cbf67c53c09\"",
@@ -5541,9 +5382,6 @@
       "last_modified": "Tue, 22 Dec 2026 23:50:30 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:32Z",
-      "reviewed_facts": [
-        "sha256:37515635cc6d1a5875c2727c9e272b7b019adb025bb51e15a54b4715caf07232"
-      ],
       "stale": false
     },
     "watch.src.3cded102bb50": {
@@ -5713,9 +5551,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3c1526c8539c79a130894b0f4d79e09a6876bf186e213183180ccd2f74b71f34"
-      ],
       "content_sha256": "2ac0469459fd4a7834bebbc5526a9489c9b220a4191de6419db6672f710bdfe5",
       "delay_hours": 0.0,
       "etag": "\"20152cf14692dd1:0\"",
@@ -5727,9 +5562,6 @@
       "last_modified": "Tue, 22 Dec 2026 19:02:08 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:37Z",
-      "reviewed_facts": [
-        "sha256:3c1526c8539c79a130894b0f4d79e09a6876bf186e213183180ccd2f74b71f34"
-      ],
       "stale": false
     },
     "watch.src.41e323c4a345": {
@@ -5772,9 +5604,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3dd65dc5e6fc582dd4af81feeb228098624d058f7b9837493e08a7e5ab5bbc62"
-      ],
       "content_sha256": "428a558dcf4f2050a379168dd2a127901326f2361d6555dc149e3e65b25533e2",
       "delay_hours": 0.0,
       "etag": null,
@@ -5786,9 +5615,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:38Z",
-      "reviewed_facts": [
-        "sha256:3dd65dc5e6fc582dd4af81feeb228098624d058f7b9837493e08a7e5ab5bbc62"
-      ],
       "stale": false
     },
     "watch.src.43263424efeb": {
@@ -5841,9 +5667,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:2562f04bbcdfb612373ee69bd09132d0bae4947999eef2fbf0c969c8c3475ce4"
-      ],
       "content_sha256": "d18c4856c8254a6b754805e8f37c5afa9c85703c78d66f5f8643a55737ee91ad",
       "delay_hours": 0.0,
       "etag": "W/\"41bf4edc38b825d8dd4548f6ebc0d737\"",
@@ -5855,9 +5678,6 @@
       "last_modified": "Tue, 22 Dec 2026 22:09:23 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:38Z",
-      "reviewed_facts": [
-        "sha256:2562f04bbcdfb612373ee69bd09132d0bae4947999eef2fbf0c969c8c3475ce4"
-      ],
       "stale": false
     },
     "watch.src.447a1fcd84bb": {
@@ -5995,9 +5815,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:04fd35390dc8fa03b18102e1e35d5d23bf1addc768a4522d08f72af2e81ec52b"
-      ],
       "content_sha256": "9be2fa2b8d0e3f49b412e94f6f58393df9f29680e00c3a206e25da7e905fb70f",
       "delay_hours": 0.0,
       "etag": null,
@@ -6009,9 +5826,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:40Z",
-      "reviewed_facts": [
-        "sha256:04fd35390dc8fa03b18102e1e35d5d23bf1addc768a4522d08f72af2e81ec52b"
-      ],
       "stale": false
     },
     "watch.src.46426e3204ac": {
@@ -6467,9 +6281,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:e7e21540ad5e8488db3c9b9451eaf468780f924279055f08e7bba0eb3d984063"
-      ],
       "content_sha256": "f7478e892339d05f150d41328fd502d1ae0724c0d3452c7071d93472aec6f20f",
       "delay_hours": 0.0,
       "etag": "\"c13c738623bf01cf81e06d00e87d87e830e16498470c4380cae00a09a9dcb568\"",
@@ -6481,9 +6292,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:44Z",
-      "reviewed_facts": [
-        "sha256:e7e21540ad5e8488db3c9b9451eaf468780f924279055f08e7bba0eb3d984063"
-      ],
       "stale": false
     },
     "watch.src.4b2b21ce58f8": {
@@ -6725,9 +6533,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:191e44cf13d2a77a112af86c257f7013b4218f2043bb0c5c8dcb42b14a3c97e2"
-      ],
       "content_sha256": "d1c19391204972342ef322c67d1a2ba0c6f183204561936c5a5d5ee8fc522b76",
       "delay_hours": 0.0,
       "etag": null,
@@ -6739,9 +6544,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:47Z",
-      "reviewed_facts": [
-        "sha256:191e44cf13d2a77a112af86c257f7013b4218f2043bb0c5c8dcb42b14a3c97e2"
-      ],
       "stale": false
     },
     "watch.src.4daf7c2f6791": {
@@ -6775,9 +6577,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:ff8314dcf954c93a3b0e84046c10317a7da59fbe6938035e6f6640d098d5ecb6"
-      ],
       "content_sha256": "be0a34f6c5d1930305a01ac0ceaf4608da86a009b99f5d4687fdde82a8b03f90",
       "delay_hours": 0.0,
       "etag": null,
@@ -6789,9 +6588,6 @@
       "last_modified": "Thu, 17 Dec 2026 08:40:18 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:47Z",
-      "reviewed_facts": [
-        "sha256:ff8314dcf954c93a3b0e84046c10317a7da59fbe6938035e6f6640d098d5ecb6"
-      ],
       "stale": false
     },
     "watch.src.4ee8b5297fe3": {
@@ -6920,9 +6716,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:00e64baed36bd4db7a193f373d14c019be111a13cc839388eb286b19307430b4"
-      ],
       "content_sha256": "962ebef7dd08e86067676ebc80b6c53416bb6b9045a8bc95deee79d439c3625e",
       "delay_hours": 0.0,
       "etag": null,
@@ -6934,9 +6727,6 @@
       "last_modified": "Tue, 23 Dec 2025 04:03:49 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:49Z",
-      "reviewed_facts": [
-        "sha256:00e64baed36bd4db7a193f373d14c019be111a13cc839388eb286b19307430b4"
-      ],
       "stale": false
     },
     "watch.src.4fe9409f4d7b": {
@@ -7528,9 +7318,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:bea8e3a4edc9aaf3aa80f317abb2d2bdf5807f3ccd811376e3d2988115b2753e"
-      ],
       "content_sha256": "bea8e3a4edc9aaf3aa80f317abb2d2bdf5807f3ccd811376e3d2988115b2753e",
       "delay_hours": 0.0,
       "etag": null,
@@ -7542,9 +7329,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:03:57Z",
-      "reviewed_facts": [
-        "sha256:bea8e3a4edc9aaf3aa80f317abb2d2bdf5807f3ccd811376e3d2988115b2753e"
-      ],
       "stale": false
     },
     "watch.src.57888425d6b4": {
@@ -7804,9 +7588,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:1e1ed06bda52502f794fb2062aefb4c9d94fc3ea7566383efdffe653aecfc77c"
-      ],
       "content_sha256": "1e1ed06bda52502f794fb2062aefb4c9d94fc3ea7566383efdffe653aecfc77c",
       "delay_hours": 0.0,
       "etag": null,
@@ -7818,18 +7599,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:01Z",
-      "reviewed_facts": [
-        "sha256:1e1ed06bda52502f794fb2062aefb4c9d94fc3ea7566383efdffe653aecfc77c"
-      ],
       "stale": false
     },
     "watch.src.59688a812dcc": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:d9e7c492a2d0b07c5f488b0a377b3478f26cfd576cdb4423efe40bbd0433db04"
-      ],
       "content_sha256": "171f85e5868544e1e906709bea12be128d3f33e4d36cf3a4728107a158452393",
       "delay_hours": 0.0,
       "etag": null,
@@ -7841,9 +7616,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:01Z",
-      "reviewed_facts": [
-        "sha256:d9e7c492a2d0b07c5f488b0a377b3478f26cfd576cdb4423efe40bbd0433db04"
-      ],
       "stale": false
     },
     "watch.src.599a568a394b": {
@@ -8013,9 +7785,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3fc5b40b74626f469623f6bbd9091178b24235bcb6d3b9e775e74d056dfc5d2f"
-      ],
       "content_sha256": "6a11fcfbf880df257e9186d92e598071c67501e7c891ff4001596db97b9d204e",
       "delay_hours": 0.0,
       "etag": null,
@@ -8027,9 +7796,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:02Z",
-      "reviewed_facts": [
-        "sha256:3fc5b40b74626f469623f6bbd9091178b24235bcb6d3b9e775e74d056dfc5d2f"
-      ],
       "stale": false
     },
     "watch.src.5b8eb778691f": {
@@ -8059,9 +7825,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:19c67b3b74698c7151e57d1ff579c7e742351da65f8c06d5f15de3532f0d12ca"
-      ],
       "content_sha256": "9bd2f81446de8c489881df3fa0e42e09da92b10b185be379bc8547b8f1710cec",
       "delay_hours": 0.0,
       "etag": null,
@@ -8073,9 +7836,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:02Z",
-      "reviewed_facts": [
-        "sha256:19c67b3b74698c7151e57d1ff579c7e742351da65f8c06d5f15de3532f0d12ca"
-      ],
       "stale": false
     },
     "watch.src.5bbe48ddc367": {
@@ -8190,9 +7950,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:906e59f44318ed698e44aafef3fe4a620bb679fbcd5206bcfac6418a247eaa5f"
-      ],
       "content_sha256": "906e59f44318ed698e44aafef3fe4a620bb679fbcd5206bcfac6418a247eaa5f",
       "delay_hours": 0.0,
       "etag": null,
@@ -8204,9 +7961,6 @@
       "last_modified": "Wed, 25 Nov 2026 15:56:57 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:04Z",
-      "reviewed_facts": [
-        "sha256:906e59f44318ed698e44aafef3fe4a620bb679fbcd5206bcfac6418a247eaa5f"
-      ],
       "stale": false
     },
     "watch.src.5f1f183a1866": {
@@ -8799,9 +8553,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:a8f95e982d95f3ef2d7909114d4dbf9e3bcfa4740b2e5d41787e0797540afacd"
-      ],
       "content_sha256": "9bb8281bb6ba92f34eba4c54891e8a26b21b9cdc2864c72e267da0e7c459fe29",
       "delay_hours": 0.0,
       "etag": null,
@@ -8813,9 +8564,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:08Z",
-      "reviewed_facts": [
-        "sha256:a8f95e982d95f3ef2d7909114d4dbf9e3bcfa4740b2e5d41787e0797540afacd"
-      ],
       "stale": false
     },
     "watch.src.68427e80d6ca": {
@@ -9169,9 +8917,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:dd0436ccb6df0b375c434f515daaf05c93e0b48f506b2190e9a685ce75892f94"
-      ],
       "content_sha256": "64ff92c622a41e0e65fa558a53dfcdf05e0b3a0c9d5221d3b8cafa09648dc62f",
       "delay_hours": 0.0,
       "etag": null,
@@ -9183,18 +8928,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:13Z",
-      "reviewed_facts": [
-        "sha256:dd0436ccb6df0b375c434f515daaf05c93e0b48f506b2190e9a685ce75892f94"
-      ],
       "stale": false
     },
     "watch.src.6dceb01cff51": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:ca732fd80f3a2b88cfee1222efb49538764d84aca6f34510e7288a1e3b9f998f"
-      ],
       "content_sha256": "d6abf4e97cdf9aa5becab995db0bd2dce977c1ebfebcc5d15f97fe08f82c8344",
       "delay_hours": 0.0,
       "etag": null,
@@ -9206,9 +8945,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:14Z",
-      "reviewed_facts": [
-        "sha256:ca732fd80f3a2b88cfee1222efb49538764d84aca6f34510e7288a1e3b9f998f"
-      ],
       "stale": false
     },
     "watch.src.6dfcb404fc8a": {
@@ -9362,9 +9098,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:42700afbed65d2f761a65aba56605e0a0928790a798bc68da5ba8815df93f361"
-      ],
       "content_sha256": "42700afbed65d2f761a65aba56605e0a0928790a798bc68da5ba8815df93f361",
       "delay_hours": 0.0,
       "etag": null,
@@ -9376,9 +9109,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:04:18 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:17Z",
-      "reviewed_facts": [
-        "sha256:42700afbed65d2f761a65aba56605e0a0928790a798bc68da5ba8815df93f361"
-      ],
       "stale": false
     },
     "watch.src.6f87cfc6540d": {
@@ -9578,9 +9308,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:59afd1e112fb60d6d03b5d3f18347dbed8afd86a2dccf4488cef797a7e5dd8ed"
-      ],
       "content_sha256": "4b4562c77df31a92d3422f9beda0b5b4c704242f171fc288d18b1272f8470d92",
       "delay_hours": 0.0,
       "etag": "\"4b16d-6634192ff84b8\"",
@@ -9592,9 +9319,6 @@
       "last_modified": "Tue, 22 Dec 2026 23:45:50 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:23Z",
-      "reviewed_facts": [
-        "sha256:59afd1e112fb60d6d03b5d3f18347dbed8afd86a2dccf4488cef797a7e5dd8ed"
-      ],
       "stale": false
     },
     "watch.src.7198f66e6f16": {
@@ -9978,9 +9702,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:241c624739f40ad80357dc567717ec47c9673269cd3984a421a93ca1a7f9007c"
-      ],
       "content_sha256": "738570bc2e423a82c27ad473821a18c6827ef6bbe4e7cbb3c07e4774d2bb8ea2",
       "delay_hours": 0.0,
       "etag": "\"39b04da1645e5e61ceeba03752f6df15\"",
@@ -9992,9 +9713,6 @@
       "last_modified": "Tue, 22 Dec 2026 23:08:56 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:35Z",
-      "reviewed_facts": [
-        "sha256:241c624739f40ad80357dc567717ec47c9673269cd3984a421a93ca1a7f9007c"
-      ],
       "stale": false
     },
     "watch.src.76c948f080d8": {
@@ -10245,9 +9963,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:6bf535e9b0debc84148b742a89af68d5e3252d5d76bd4cbfa85d02528aea6860"
-      ],
       "content_sha256": "e0735115172784f06f22b760644953c685075701cd0decd7b0492e6185139bf5",
       "delay_hours": 0.0,
       "etag": null,
@@ -10259,9 +9974,6 @@
       "last_modified": "Thu, 17 Dec 2026 08:40:32 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:38Z",
-      "reviewed_facts": [
-        "sha256:6bf535e9b0debc84148b742a89af68d5e3252d5d76bd4cbfa85d02528aea6860"
-      ],
       "stale": false
     },
     "watch.src.7a7565d3287c": {
@@ -10281,9 +9993,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3f9cbd8b475fdd6b7e2097504932796edbbb02b695d2e05a07102639fd3ed618"
-      ],
       "content_sha256": "321bbdc287a9849e7074a4edee921cd5a80518f9c2ff90d9673faed3fd1d79d5",
       "delay_hours": 0.0,
       "etag": null,
@@ -10295,9 +10004,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:39Z",
-      "reviewed_facts": [
-        "sha256:3f9cbd8b475fdd6b7e2097504932796edbbb02b695d2e05a07102639fd3ed618"
-      ],
       "stale": false
     },
     "watch.src.7afd7a19d249": {
@@ -10450,9 +10156,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:a6d566eb54dbb8d6c278cf8e3729c8ca5e883ef579c5b441a7ba5526c44714f8"
-      ],
       "content_sha256": "383d47acbaa47af0f10c8ae6bec709d03a641984e94aa4a3bab6e684d1813d59",
       "delay_hours": 0.0,
       "etag": "W/\"1b7c5-6634530c3f272\"",
@@ -10464,9 +10167,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:04:42 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:41Z",
-      "reviewed_facts": [
-        "sha256:a6d566eb54dbb8d6c278cf8e3729c8ca5e883ef579c5b441a7ba5526c44714f8"
-      ],
       "stale": false
     },
     "watch.src.7cb653e422fa": {
@@ -11064,9 +10764,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:4189026e479c8dc11ac2f2fae67fd0ac8d15abd224ef2a082806f627a731701b"
-      ],
       "content_sha256": "b8bb17db7cfbd47a09cba05b794d1b3e22fa0445ce20411a2ece688903b3ca27",
       "delay_hours": 0.0,
       "etag": null,
@@ -11078,18 +10775,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:53Z",
-      "reviewed_facts": [
-        "sha256:4189026e479c8dc11ac2f2fae67fd0ac8d15abd224ef2a082806f627a731701b"
-      ],
       "stale": false
     },
     "watch.src.8545e3480885": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:f7f0c742836db52a62eced925eeef5cc4e861c3ba958c816546c99e46ea204fe"
-      ],
       "content_sha256": "f7f0c742836db52a62eced925eeef5cc4e861c3ba958c816546c99e46ea204fe",
       "delay_hours": 0.0,
       "etag": null,
@@ -11101,9 +10792,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:53Z",
-      "reviewed_facts": [
-        "sha256:f7f0c742836db52a62eced925eeef5cc4e861c3ba958c816546c99e46ea204fe"
-      ],
       "stale": false
     },
     "watch.src.8627fdd06d04": {
@@ -11319,9 +11007,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:7168a9fc78f9aeac5bf5fe8b8c7056de5fd29e57e3b85c2c031982c76481569a"
-      ],
       "content_sha256": "9aa802d13130e17c8fc8844d902bfc85952cfef24988060154e0970129d1c732",
       "delay_hours": 0.0,
       "etag": null,
@@ -11333,9 +11018,6 @@
       "last_modified": "Tue, 22 Dec 2026 15:38:24 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:55Z",
-      "reviewed_facts": [
-        "sha256:7168a9fc78f9aeac5bf5fe8b8c7056de5fd29e57e3b85c2c031982c76481569a"
-      ],
       "stale": false
     },
     "watch.src.883b9aca1b9e": {
@@ -11388,9 +11070,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3c7187d2dfd2588e334245667ffa4f05ca46e24a3ae099a2d0a94ad24782be28"
-      ],
       "content_sha256": "15c4a4dd2b5cb0e117edf572cd7f71b01d626c0b2b1f90d7e349665e1fef39aa",
       "delay_hours": 0.0,
       "etag": "\"c508n2hkeh6d30\"",
@@ -11402,9 +11081,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:55Z",
-      "reviewed_facts": [
-        "sha256:3c7187d2dfd2588e334245667ffa4f05ca46e24a3ae099a2d0a94ad24782be28"
-      ],
       "stale": false
     },
     "watch.src.88ff5738ecdc": {
@@ -11434,9 +11110,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:54beb26ce316d30844f2e8074ca0c4cdd77408a8b3c092a1f26f7c241a727cad"
-      ],
       "content_sha256": "8e1fdd9b67b7ccdb1519cad7ade8e2fbfbf769b5490e730655c42a57facd7bc6",
       "delay_hours": 0.0,
       "etag": null,
@@ -11448,9 +11121,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:04:56 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:56Z",
-      "reviewed_facts": [
-        "sha256:54beb26ce316d30844f2e8074ca0c4cdd77408a8b3c092a1f26f7c241a727cad"
-      ],
       "stale": false
     },
     "watch.src.8a424b8663a0": {
@@ -11482,9 +11152,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:37ab79da7cf9998e2ea0460c7a53b08ad80f7677ddd46aaacc39a8c3dc9b37e4"
-      ],
       "content_sha256": "2b3d119fb2b7d6604f10a2099a2d9a19eb1bf9c17a8733676b242d633bf54b42",
       "delay_hours": 0.0,
       "etag": null,
@@ -11496,9 +11163,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:56Z",
-      "reviewed_facts": [
-        "sha256:37ab79da7cf9998e2ea0460c7a53b08ad80f7677ddd46aaacc39a8c3dc9b37e4"
-      ],
       "stale": false
     },
     "watch.src.8a62021da905": {
@@ -11528,9 +11192,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:331f08253ff6b3b72176c6571ef620eaf800e6f8c5f212ab684523f26c7dce0b"
-      ],
       "content_sha256": "44c332c9199ee91101dd2decca2639622577b9e81ef7ff7c842b11f237d76a3f",
       "delay_hours": 0.0,
       "etag": null,
@@ -11542,9 +11203,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:04:57Z",
-      "reviewed_facts": [
-        "sha256:331f08253ff6b3b72176c6571ef620eaf800e6f8c5f212ab684523f26c7dce0b"
-      ],
       "stale": false
     },
     "watch.src.8a86d4f2e38f": {
@@ -12202,9 +11860,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:2e932008c81e8f01c30043ada5a715fcae6dfa031d1e43d51d42424445c7c90b"
-      ],
       "content_sha256": "07adda3a285f6f11b174de7a35a56fa1fa7e921604ee6da8fcae3f86ee876d46",
       "delay_hours": 0.0,
       "etag": null,
@@ -12216,9 +11871,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:09Z",
-      "reviewed_facts": [
-        "sha256:2e932008c81e8f01c30043ada5a715fcae6dfa031d1e43d51d42424445c7c90b"
-      ],
       "stale": false
     },
     "watch.src.93d3261e6698": {
@@ -12304,9 +11956,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:5a9d969470a41c5894b3b3013121574edc3d4f01dbc29dbf54e55dc9646ed25d"
-      ],
       "content_sha256": "44be817919ad8abea952f37dd6dfa009d77f1a14d118c2fe40ffc6d72929841f",
       "delay_hours": 0.0,
       "etag": null,
@@ -12318,9 +11967,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:12Z",
-      "reviewed_facts": [
-        "sha256:5a9d969470a41c5894b3b3013121574edc3d4f01dbc29dbf54e55dc9646ed25d"
-      ],
       "stale": false
     },
     "watch.src.94f360e0b767": {
@@ -12354,9 +12000,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:88fe26fb637ef6e570a3f44fe2e16b129327f9c3fb40c04cb967fec0ead78daa"
-      ],
       "content_sha256": "9486ed27e7d66ce055f11c1363b0704f8e16d9b84d3133c51b56ea9a2f76e81e",
       "delay_hours": 0.0,
       "etag": "W/\"1030-NOmpXxqMlR37FMkkIic0D6GfKzl\"",
@@ -12368,18 +12011,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:15Z",
-      "reviewed_facts": [
-        "sha256:88fe26fb637ef6e570a3f44fe2e16b129327f9c3fb40c04cb967fec0ead78daa"
-      ],
       "stale": false
     },
     "watch.src.95d2cb1fd4ed": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:f4bf105edb94b683fd369531430afe5a7c16996b903917a979d7a9e5709cffda"
-      ],
       "content_sha256": "932043834c5404bd65b0fb0a9780ecd62904435dafcea107106ec5ec61108dd1",
       "delay_hours": 0.0,
       "etag": null,
@@ -12391,9 +12028,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:16Z",
-      "reviewed_facts": [
-        "sha256:f4bf105edb94b683fd369531430afe5a7c16996b903917a979d7a9e5709cffda"
-      ],
       "stale": false
     },
     "watch.src.96314b99e84f": {
@@ -12664,9 +12298,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:cc6556b0c6ea9d6d35845d301023ce6a9307c6c6074bba8b9617baf9669c8c0b"
-      ],
       "content_sha256": "cc6556b0c6ea9d6d35845d301023ce6a9307c6c6074bba8b9617baf9669c8c0b",
       "delay_hours": 0.0,
       "etag": null,
@@ -12678,9 +12309,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:05:20 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:20Z",
-      "reviewed_facts": [
-        "sha256:cc6556b0c6ea9d6d35845d301023ce6a9307c6c6074bba8b9617baf9669c8c0b"
-      ],
       "stale": false
     },
     "watch.src.998aeb118bf2": {
@@ -12710,9 +12338,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:4047ac421f054c42d56d714733e5e4360c27bb322add7a165b1ec4b9a2109524"
-      ],
       "content_sha256": "e3d30d9e91845c7bf08aac10fb335622208b39b75bfd446bd1efb14ac4d14862",
       "delay_hours": 0.0,
       "etag": null,
@@ -12724,9 +12349,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:21Z",
-      "reviewed_facts": [
-        "sha256:4047ac421f054c42d56d714733e5e4360c27bb322add7a165b1ec4b9a2109524"
-      ],
       "stale": false
     },
     "watch.src.99b131a20f59": {
@@ -12756,9 +12378,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:f8b5d7a49eb34c54779abdd548990a2274c962fc6f24ca6469dde0a9ccd9eff9"
-      ],
       "content_sha256": "c082484f71c8115c672b29392430279ce65cb00664af796dac461f626de90afb",
       "delay_hours": 0.0,
       "etag": "\"1797996743-0\"",
@@ -12770,9 +12389,6 @@
       "last_modified": "Wed, 23 Dec 2026 03:32:23 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:21Z",
-      "reviewed_facts": [
-        "sha256:f8b5d7a49eb34c54779abdd548990a2274c962fc6f24ca6469dde0a9ccd9eff9"
-      ],
       "stale": false
     },
     "watch.src.9b2b07d0fd6b": {
@@ -12873,9 +12489,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3b04f68ded25b44171222604a9b93a1d5039ceb30e6824e82788423f52fc89be"
-      ],
       "content_sha256": "9543ba0772220fe4930ea6f8764fd05d0c59b329c6f33d7f7e18508899c5666f",
       "delay_hours": 0.0,
       "etag": "W/\"466d-FTZEA8uaa0QmDSK8/+l0zAHa+k0\"",
@@ -12887,9 +12500,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:23Z",
-      "reviewed_facts": [
-        "sha256:3b04f68ded25b44171222604a9b93a1d5039ceb30e6824e82788423f52fc89be"
-      ],
       "stale": false
     },
     "watch.src.9c810da0e966": {
@@ -13243,9 +12853,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:cb1b3da793d42730cd7d4188df3099b568addf34e73a3a392510f846c3eebfdf"
-      ],
       "content_sha256": "9caf8a7f51b17c564a0585084761dc6120bdd88209a795e90aa3e3fd4b61964c",
       "delay_hours": 0.0,
       "etag": null,
@@ -13257,9 +12864,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:26Z",
-      "reviewed_facts": [
-        "sha256:cb1b3da793d42730cd7d4188df3099b568addf34e73a3a392510f846c3eebfdf"
-      ],
       "stale": false
     },
     "watch.src.a4bb6b211eb0": {
@@ -13547,9 +13151,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:fcd72e5d0d3cd738b0adfc2aadfa1a2483046f366b25494d0b59b01c84b6bfe3"
-      ],
       "content_sha256": "fcd72e5d0d3cd738b0adfc2aadfa1a2483046f366b25494d0b59b01c84b6bfe3",
       "delay_hours": 0.0,
       "etag": null,
@@ -13561,9 +13162,6 @@
       "last_modified": "Tue, 20 May 2025 11:25:10 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:28Z",
-      "reviewed_facts": [
-        "sha256:fcd72e5d0d3cd738b0adfc2aadfa1a2483046f366b25494d0b59b01c84b6bfe3"
-      ],
       "stale": false
     },
     "watch.src.a95216e62b08": {
@@ -13675,9 +13273,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:6c5326f369cb73c75f4c49aca85db72c2ea63bc0558a96ad846e6a50453e7e2b"
-      ],
       "content_sha256": "de31977151ef98adccc5b2492945af4ad934b968816793dc645d448ef8e03cff",
       "delay_hours": 0.0,
       "etag": null,
@@ -13689,9 +13284,6 @@
       "last_modified": "Wed, 23 Dec 2026 01:12:09 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:29Z",
-      "reviewed_facts": [
-        "sha256:6c5326f369cb73c75f4c49aca85db72c2ea63bc0558a96ad846e6a50453e7e2b"
-      ],
       "stale": false
     },
     "watch.src.aa6c34d775e8": {
@@ -13996,9 +13588,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:116084eb26632caa87d629f488f8e61f75b697c53e8802f32852e73ad9f4eb0f"
-      ],
       "content_sha256": "8abf2cbac85933e6fe2806c907f7cb1816dd4ddf1de267ed7b4d752ad21791d7",
       "delay_hours": 0.0,
       "etag": null,
@@ -14010,18 +13599,12 @@
       "last_modified": "Wed, 23 Dec 2026 04:05:35 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:35Z",
-      "reviewed_facts": [
-        "sha256:116084eb26632caa87d629f488f8e61f75b697c53e8802f32852e73ad9f4eb0f"
-      ],
       "stale": false
     },
     "watch.src.adf1f71edd95": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:e58b6b8cf9b5dfeda07e8a0134296aee2bcdf1da19a628ba930a87f5e8be0c3a"
-      ],
       "content_sha256": "d43d629de42cdcf204274d410bb1cf29d1b271a6d5b2d960ae3da35478e4be04",
       "delay_hours": 0.0,
       "etag": "\"cbd7d8e9a20f5c74362c18eec33811f9\"",
@@ -14033,9 +13616,6 @@
       "last_modified": "Mon, 02 Nov 2026 14:17:22 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:36Z",
-      "reviewed_facts": [
-        "sha256:e58b6b8cf9b5dfeda07e8a0134296aee2bcdf1da19a628ba930a87f5e8be0c3a"
-      ],
       "stale": false
     },
     "watch.src.ae43f65ae879": {
@@ -14079,9 +13659,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:dbaef8043b214da67444d301dbba5a2cf0542aeb1e08b0564f74fd31b3fd3fda"
-      ],
       "content_sha256": "31a8211e4fbdeadb81cf913864cf7b0626553c0454c90c4e4cdbb0acc615d636",
       "delay_hours": 0.0,
       "etag": null,
@@ -14093,18 +13670,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:37Z",
-      "reviewed_facts": [
-        "sha256:dbaef8043b214da67444d301dbba5a2cf0542aeb1e08b0564f74fd31b3fd3fda"
-      ],
       "stale": false
     },
     "watch.src.af19372c00d4": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:50831dc44e20c4cd13c2a0aa16d318eca761628bbc5d376c81189b14cd7edebf"
-      ],
       "content_sha256": "813f112b2933d037e426a57d637934bebfb1c7b7a5fabc4b9acf2b4912b1c923",
       "delay_hours": 0.0,
       "etag": "\"6b0d339b-6dbc\"",
@@ -14116,9 +13687,6 @@
       "last_modified": "Mon, 30 Nov 2026 08:28:11 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:38Z",
-      "reviewed_facts": [
-        "sha256:50831dc44e20c4cd13c2a0aa16d318eca761628bbc5d376c81189b14cd7edebf"
-      ],
       "stale": false
     },
     "watch.src.b1a7042e16dc": {
@@ -14171,9 +13739,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:7b5268e18f2afea9e051f3bc7986f3d93c15c4b35aa2650f47816c42ff342aee"
-      ],
       "content_sha256": "7b5268e18f2afea9e051f3bc7986f3d93c15c4b35aa2650f47816c42ff342aee",
       "delay_hours": 0.0,
       "etag": null,
@@ -14185,9 +13750,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:39Z",
-      "reviewed_facts": [
-        "sha256:7b5268e18f2afea9e051f3bc7986f3d93c15c4b35aa2650f47816c42ff342aee"
-      ],
       "stale": false
     },
     "watch.src.b23b881e30ce": {
@@ -14307,9 +13869,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:c25bb5e9be57fd947d505b8249080fba3b9e57d7fbaf4249b2067a186cb07615"
-      ],
       "content_sha256": "cad356f161bca41219bb47a379fa5a7ac7889ec408e301f084a28cd9861e3358",
       "delay_hours": 0.0,
       "etag": null,
@@ -14321,9 +13880,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:41Z",
-      "reviewed_facts": [
-        "sha256:c25bb5e9be57fd947d505b8249080fba3b9e57d7fbaf4249b2067a186cb07615"
-      ],
       "stale": false
     },
     "watch.src.b3d0f2a3057e": {
@@ -14503,9 +14059,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:c85e8536b67b9ee826e7bfa8a849a281514df72e623bce5cd4ce8559c787244e"
-      ],
       "content_sha256": "c85e8536b67b9ee826e7bfa8a849a281514df72e623bce5cd4ce8559c787244e",
       "delay_hours": 0.0,
       "etag": null,
@@ -14517,18 +14070,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:43Z",
-      "reviewed_facts": [
-        "sha256:c85e8536b67b9ee826e7bfa8a849a281514df72e623bce5cd4ce8559c787244e"
-      ],
       "stale": false
     },
     "watch.src.b5d91eab6d77": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:6ca77f77f323ebfdb29c7149ea8544883c79639ed9fab8580c3fd37cc122e8fd"
-      ],
       "content_sha256": "61f6d4edfb06e7a8680ca7699f7438911b506ee4a1a826159d4bcf5ef2068c56",
       "delay_hours": 0.0,
       "etag": "\"4wps5lew2r24lx\"",
@@ -14540,18 +14087,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:43Z",
-      "reviewed_facts": [
-        "sha256:6ca77f77f323ebfdb29c7149ea8544883c79639ed9fab8580c3fd37cc122e8fd"
-      ],
       "stale": false
     },
     "watch.src.b785f88bbb45": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:02b191c20add1abbb34358eb9f7cbd3953032b703e9b4b37a5e7500911809304"
-      ],
       "content_sha256": "f1d78064cf88863d1984c30214a7b7c90ed1fdb0ce20f867988119079aaf0a15",
       "delay_hours": 0.0,
       "etag": "\"1797932917\"",
@@ -14563,9 +14104,6 @@
       "last_modified": "Tue, 22 Dec 2026 09:48:37 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:44Z",
-      "reviewed_facts": [
-        "sha256:02b191c20add1abbb34358eb9f7cbd3953032b703e9b4b37a5e7500911809304"
-      ],
       "stale": false
     },
     "watch.src.b7eab133425e": {
@@ -14641,9 +14179,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:81819141ae7ce6c3ef48bdcd070ba9304901605451bcf69177a768ab6f17923c"
-      ],
       "content_sha256": "97bbded5f42883364e3e06edbd1d1c4411428f91e65862ea9480b088483d523a",
       "delay_hours": 0.0,
       "etag": null,
@@ -14655,18 +14190,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:44Z",
-      "reviewed_facts": [
-        "sha256:81819141ae7ce6c3ef48bdcd070ba9304901605451bcf69177a768ab6f17923c"
-      ],
       "stale": false
     },
     "watch.src.b84aa76ea6af": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:999c279743749712dfcf4ca329d55e071eb076693f8b506ee1c72c1360cf0aab"
-      ],
       "content_sha256": "99a4db6f47259eda0ffe78651b3bca8a29b3da106614a5977988c26e2f27eb48",
       "delay_hours": 0.0,
       "etag": null,
@@ -14678,9 +14207,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:44Z",
-      "reviewed_facts": [
-        "sha256:999c279743749712dfcf4ca329d55e071eb076693f8b506ee1c72c1360cf0aab"
-      ],
       "stale": false
     },
     "watch.src.b8b0327ab735": {
@@ -14746,9 +14272,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:168e47a8aecdf54dd99e90042f4d8ce110bc3cf07aaf08f3350194df5c2e5d88"
-      ],
       "content_sha256": "b6c40cf9163b0a959de509119cc1037ce2cd90bcb1623aff06cb9aa7ef131a43",
       "delay_hours": 0.0,
       "etag": null,
@@ -14760,9 +14283,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:45Z",
-      "reviewed_facts": [
-        "sha256:168e47a8aecdf54dd99e90042f4d8ce110bc3cf07aaf08f3350194df5c2e5d88"
-      ],
       "stale": false
     },
     "watch.src.bacb84b6b434": {
@@ -14917,9 +14437,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3450e83ab4ed0cd75ec4b7ae844df108283d6c1adb824699805465c851390bfd"
-      ],
       "content_sha256": "7cb21ca782d972f50c09dfa5085b4abc2629f26cdfeb63d862f7c63f4170d00d",
       "delay_hours": 0.0,
       "etag": "W/\"fa76c-LmdZwsLiJqei5C9BcXxz0qJR6oc\"",
@@ -14931,9 +14448,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:47Z",
-      "reviewed_facts": [
-        "sha256:3450e83ab4ed0cd75ec4b7ae844df108283d6c1adb824699805465c851390bfd"
-      ],
       "stale": false
     },
     "watch.src.bdb9d4a2a6ae": {
@@ -15173,9 +14687,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:9eef79073b9f7cfc25b024b62ac023869c2636fecce4ea40663819d18d695501"
-      ],
       "content_sha256": "0dfa4735fe1b294f2764816dfd227b04d6c3e24cebee4f08e06a3bef8a7d1588",
       "delay_hours": 0.0,
       "etag": null,
@@ -15187,9 +14698,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:05:50Z",
-      "reviewed_facts": [
-        "sha256:9eef79073b9f7cfc25b024b62ac023869c2636fecce4ea40663819d18d695501"
-      ],
       "stale": false
     },
     "watch.src.c25f89146899": {
@@ -15432,9 +14940,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3fb8e4ba60d91d57f6611f7c4ac409b8fbb9365540e4195646550d0ac07ae0d3"
-      ],
       "content_sha256": "238fa706e10c18a565b270fe00063cb7fd67a1e44caf81325fc69520eb9237e3",
       "delay_hours": 0.0,
       "etag": null,
@@ -15446,18 +14951,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:12Z",
-      "reviewed_facts": [
-        "sha256:3fb8e4ba60d91d57f6611f7c4ac409b8fbb9365540e4195646550d0ac07ae0d3"
-      ],
       "stale": false
     },
     "watch.src.c93eecfa9756": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:a5d3d77bb6cd72f0df1cba5375b2460b71102019538c9d552985edced3b0c1a1"
-      ],
       "content_sha256": "06c4d5f1274136ccd56c8a7680c70fdc912af666d17de53a07a2e0750d064c72",
       "delay_hours": 0.0,
       "etag": null,
@@ -15469,9 +14968,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:12Z",
-      "reviewed_facts": [
-        "sha256:a5d3d77bb6cd72f0df1cba5375b2460b71102019538c9d552985edced3b0c1a1"
-      ],
       "stale": false
     },
     "watch.src.ca6962dd7713": {
@@ -15751,9 +15247,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:f5a005167c14157d1294d52329bb6d5bd7ebef4412f32fd07be872278fd5241d"
-      ],
       "content_sha256": "b0acfb124394ea399d3e937677f58ebeb1e276ee3ace7d6072d3803f9bd436c4",
       "delay_hours": 0.0,
       "etag": "\"3c33c-6622368ae393e\"",
@@ -15765,9 +15258,6 @@
       "last_modified": "Tue, 08 Dec 2026 18:21:19 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:19Z",
-      "reviewed_facts": [
-        "sha256:f5a005167c14157d1294d52329bb6d5bd7ebef4412f32fd07be872278fd5241d"
-      ],
       "stale": false
     },
     "watch.src.cfc82594b77e": {
@@ -15974,9 +15464,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:0fcfef62ca77f1b2033e5936e5e329fa660eda2bc3d5dc4b4840ffbf222f5a7f"
-      ],
       "content_sha256": "6af59acbc9272e5b5f7ae7f7f8f3682cd58a55b0a45ecb11787e7b7535551a9f",
       "delay_hours": 0.0,
       "etag": "\"6b0d338a-78d9\"",
@@ -15988,9 +15475,6 @@
       "last_modified": "Mon, 30 Nov 2026 08:27:54 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:28Z",
-      "reviewed_facts": [
-        "sha256:0fcfef62ca77f1b2033e5936e5e329fa660eda2bc3d5dc4b4840ffbf222f5a7f"
-      ],
       "stale": false
     },
     "watch.src.d30bb7682591": {
@@ -16171,9 +15655,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:759a0fd59ad8a3b3a675a0a5d30ec6200d4831b879e8c6e8d1937562f850bfab"
-      ],
       "content_sha256": "47bbadae75b51c779218da0f036e4b492f5ce1a9f0eafbbb8be3e0779e7629fd",
       "delay_hours": 0.0,
       "etag": null,
@@ -16185,9 +15666,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:33Z",
-      "reviewed_facts": [
-        "sha256:759a0fd59ad8a3b3a675a0a5d30ec6200d4831b879e8c6e8d1937562f850bfab"
-      ],
       "stale": false
     },
     "watch.src.d6d932895dae": {
@@ -16732,9 +16210,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:b8868a73591af1b6e74146eb3a940ac57dd01764407f5be029313fe31236309d"
-      ],
       "content_sha256": "5ff97937d65e852ae0d04669ebd29082d4aba1a0d27216385c971897374c2e0e",
       "delay_hours": 0.0,
       "etag": "\"1797929570\"",
@@ -16746,9 +16221,6 @@
       "last_modified": "Tue, 22 Dec 2026 08:52:50 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:45Z",
-      "reviewed_facts": [
-        "sha256:b8868a73591af1b6e74146eb3a940ac57dd01764407f5be029313fe31236309d"
-      ],
       "stale": false
     },
     "watch.src.df29b26cfa55": {
@@ -17214,9 +16686,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:049ead115aa5d2d2e9a02486aaa91ade25e1f315c78cc287110c0aecb870e9ac"
-      ],
       "content_sha256": "8c17a9705a82672ffeea69dea3b1d06f759c4871836577a52cc149519bc71a4e",
       "delay_hours": 0.0,
       "etag": "\"6952e603-15d7\"",
@@ -17228,9 +16697,6 @@
       "last_modified": "Mon, 29 Dec 2025 20:35:15 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:56Z",
-      "reviewed_facts": [
-        "sha256:049ead115aa5d2d2e9a02486aaa91ade25e1f315c78cc287110c0aecb870e9ac"
-      ],
       "stale": false
     },
     "watch.src.e6b5133063f6": {
@@ -17287,9 +16753,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:ac3e12c11eb200473ce54c5a24f7486f7c0496af4b26ff64295a55ebac3f59ce"
-      ],
       "content_sha256": "3987a7abd33eb754cfb56b0910d8aa3c60e904380843bfe22e2665069ccf3d45",
       "delay_hours": 0.0,
       "etag": null,
@@ -17301,9 +16764,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:57Z",
-      "reviewed_facts": [
-        "sha256:ac3e12c11eb200473ce54c5a24f7486f7c0496af4b26ff64295a55ebac3f59ce"
-      ],
       "stale": false
     },
     "watch.src.e78044d67209": {
@@ -17359,9 +16819,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:3309654ddda4a8b0ed2db9b79eda9d3822799a9bd449797176b228bb2f2e045f"
-      ],
       "content_sha256": "cd95ba3e989b05a141f9e0b1321e79e12ad9df600567a914b960d503140fdc61",
       "delay_hours": 0.0,
       "etag": null,
@@ -17373,9 +16830,6 @@
       "last_modified": "Wed, 23 Dec 2026 02:16:32 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:06:59Z",
-      "reviewed_facts": [
-        "sha256:3309654ddda4a8b0ed2db9b79eda9d3822799a9bd449797176b228bb2f2e045f"
-      ],
       "stale": false
     },
     "watch.src.e9262e12a420": {
@@ -17535,9 +16989,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:25fdab2027d86810808fafa7a7932cf8d5ed53a63b9dfcbd9ce7be992bcbcbc3"
-      ],
       "content_sha256": "f610bfe55ac342c70d6806d58c13b6510eaeac86750e692506d7d29d5e163678",
       "delay_hours": 0.0,
       "etag": "\"BE0EA02784BFC9A2\"",
@@ -17549,9 +17000,6 @@
       "last_modified": "Tue, 22 Dec 2026 10:23:49 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:01Z",
-      "reviewed_facts": [
-        "sha256:25fdab2027d86810808fafa7a7932cf8d5ed53a63b9dfcbd9ce7be992bcbcbc3"
-      ],
       "stale": false
     },
     "watch.src.ec0f9038457b": {
@@ -17829,9 +17277,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:c8a0b330cd53b1acb029b4398e7837ebc78b95931e715fe69cfb6dd5af00de0b"
-      ],
       "content_sha256": "5d5a549842d3fcbf88b2f0b522ce5d6b18ab9b7d8c4f5968af5832dbd565c107",
       "delay_hours": 0.0,
       "etag": null,
@@ -17843,9 +17288,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:13Z",
-      "reviewed_facts": [
-        "sha256:c8a0b330cd53b1acb029b4398e7837ebc78b95931e715fe69cfb6dd5af00de0b"
-      ],
       "stale": false
     },
     "watch.src.f0a9afbe506d": {
@@ -17927,9 +17369,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:66a5e0f7ef36696b2a54e22847377c00633effffd4c7955720d0541a83934882"
-      ],
       "content_sha256": "5ff15000f17f8af839c3fa15b1c750764eaf7c319bd23ff3bba1914b6938981b",
       "delay_hours": 0.0,
       "etag": "W/\"hfwkbof4f3b7mg\"",
@@ -17941,9 +17380,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:15Z",
-      "reviewed_facts": [
-        "sha256:66a5e0f7ef36696b2a54e22847377c00633effffd4c7955720d0541a83934882"
-      ],
       "stale": false
     },
     "watch.src.f2a7db1eda22": {
@@ -17985,9 +17421,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:2824efb1c20e23277a861d263ad75bcb14c51f518988a0a90903d14b80323630"
-      ],
       "content_sha256": "a0f3876deaaa43cb5f4ead45c03803214605f6d0ef1a34e5243a44477719ef73",
       "delay_hours": 0.0,
       "etag": "\"ac85096f27fe94697407ee7103782ea0:1726861320.372025\"",
@@ -17999,18 +17432,12 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:16Z",
-      "reviewed_facts": [
-        "sha256:2824efb1c20e23277a861d263ad75bcb14c51f518988a0a90903d14b80323630"
-      ],
       "stale": false
     },
     "watch.src.f2e4e26146d0": {
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:fc3385354ca5dae847615a758d3e27b442222f1999d9200930d00d56120cc5b6"
-      ],
       "content_sha256": "af5a308b71f9611462fb6433401fabfb0479138a3018168dc21548a58d1645f1",
       "delay_hours": 0.0,
       "etag": null,
@@ -18022,9 +17449,6 @@
       "last_modified": null,
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:17Z",
-      "reviewed_facts": [
-        "sha256:fc3385354ca5dae847615a758d3e27b442222f1999d9200930d00d56120cc5b6"
-      ],
       "stale": false
     },
     "watch.src.f335241825bb": {
@@ -18361,9 +17785,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:6695a1fa01ac1c950085cbe2a0eece38d726551db78d844a3604a3530ce6a36b"
-      ],
       "content_sha256": "fea19650dfb3e653f95e3e3eda9aaa3f016f3c520681665a86cfe423955246a4",
       "delay_hours": 0.0,
       "etag": null,
@@ -18375,9 +17796,6 @@
       "last_modified": "Wed, 23 Dec 2026 04:07:29 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:28Z",
-      "reviewed_facts": [
-        "sha256:6695a1fa01ac1c950085cbe2a0eece38d726551db78d844a3604a3530ce6a36b"
-      ],
       "stale": false
     },
     "watch.src.f7be948db56e": {
@@ -18433,9 +17851,6 @@
       "adapter": "tariff_source_watch",
       "category": "issuer_tariff_weekly",
       "consecutive_failures": 0,
-      "content_facts": [
-        "sha256:1b17305447c41f641e5227af39befdd13cf6259a489f0ea1f90e2647e877b382"
-      ],
       "content_sha256": "45f1ba4988719fdd0f18d4bf1960b94849e4ec4c087563edb380fd1f8ff25f15",
       "delay_hours": 0.0,
       "etag": null,
@@ -18447,9 +17862,6 @@
       "last_modified": "Wed, 23 Dec 2026 01:24:34 GMT",
       "last_status": "ok",
       "last_success_at": "2026-12-23T04:07:34Z",
-      "reviewed_facts": [
-        "sha256:1b17305447c41f641e5227af39befdd13cf6259a489f0ea1f90e2647e877b382"
-      ],
       "stale": false
     },
     "watch.src.f8bf738f961c": {

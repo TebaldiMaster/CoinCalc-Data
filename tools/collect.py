@@ -222,10 +222,8 @@ def content_facts(adapter: str, body: bytes) -> list[str]:
     elif not body.startswith(b"%PDF-"):
         text = re.sub(r"(?is)<(script|style|noscript|template|svg)\b.*?</\1\s*>|<!--.*?-->", " ", body.decode("utf-8", "ignore"))
         text = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", text)).split())
-        # shortcut: a page without percentages is compared by its whole text, add a parser if it raises false alerts
-        if found := {re.sub(r"\s", "", item) for item in PERCENT_RE.findall(text)}:
-            return sorted(found)
-        body = text.encode()
+        # shortcut: a page without percentages is reported only if one appears. Its text changes almost every day.
+        return sorted({re.sub(r"\s", "", item) for item in PERCENT_RE.findall(text)})
     return ["sha256:" + hashlib.sha256(body).hexdigest()]
 
 
