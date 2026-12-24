@@ -3467,3 +3467,11 @@
 {"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.fee9c7faa741", "http_status": null, "status": "unavailable", "ts": "2026-12-24T12:59:23Z"}
 {"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffa2c77c6953", "http_status": 200, "status": "ok", "ts": "2026-12-24T12:59:24Z"}
 {"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffd0a9bfef69", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-24T12:59:25Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ae.vat", "http_status": null, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ar.rg_arca", "http_status": 200, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.br.iof", "http_status": 200, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ec.isd", "http_status": null, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.in.gst", "http_status": 200, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.pt.imposto_selo", "http_status": null, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.sa.vat", "http_status": null, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.uy.iva", "http_status": null, "status": "ok", "ts": "2026-12-24T13:01:14Z"}
