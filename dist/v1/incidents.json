@@ -17,14 +17,14 @@
         "br.banrisul.visa.visa_platinum.credit",
         "br.banrisul.visa.visa_universitario.credit"
       ],
-      "error_code": null,
+      "error_code": "CC-DATA-009",
       "failure_class": "read_failure",
-      "feedback_eligible": false,
+      "feedback_eligible": true,
       "incident_id": "inc.feed.fx.br.banrisul",
       "preserve_prior_data": true,
-      "prompt_error_dialog": false,
+      "prompt_error_dialog": true,
       "reason": "unavailable:<urlopen error _ssl.c:994: The handshake operation timed out>",
-      "short_name": null,
+      "short_name": "SOURCE_READ_STALLED",
       "target_id": "fx.br.banrisul",
       "target_type": "feed"
     }

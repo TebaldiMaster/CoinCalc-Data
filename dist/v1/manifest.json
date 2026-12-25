@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.25-r3",
+  "catalog_version": "2026.12.25-r4",
   "files": {
     "currencies/AED": {
       "bytes": 6870,
@@ -268,11 +268,11 @@
       "version": "2026.12.23-r1"
     },
     "incidents": {
-      "bytes": 1167,
+      "bytes": 1191,
       "path": "incidents.json",
       "record_count": 1,
-      "sha256": "4a5fca5605f15cc22ae6b7a2d284497c2d8d4c809dd067b32bc7163a7f19e366",
-      "version": "2026.12.25-r2"
+      "sha256": "16a725b0b9c900833bffff9cb3f1ed3ba8e07b04bc960f44b0fd48eca1890c29",
+      "version": "2026.12.25-r4"
     },
     "metadata": {
       "bytes": 398024,
@@ -303,7 +303,7 @@
       "version": "2026.12.23-r2"
     }
   },
-  "generated_at": "2026-12-25T19:25:22Z",
+  "generated_at": "2026-12-25T22:20:33Z",
   "min_core_version": "0.5.3",
   "release_channel": "stable",
   "schema_version": 1,
