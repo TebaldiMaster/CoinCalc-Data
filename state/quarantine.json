@@ -2,10 +2,10 @@
   "counts_by_class": {
     "confirmed_revocation": 0,
     "contradiction": 0,
-    "read_failure": 1,
+    "read_failure": 2,
     "unconfirmed": 0
   },
-  "evaluated_at": "2026-12-24T22:22:36Z",
+  "evaluated_at": "2026-12-25T03:57:24Z",
   "quarantined": [
     {
       "affected_issuer_ids": [
@@ -26,7 +26,7 @@
       ],
       "error_code": null,
       "failure_class": "read_failure",
-      "failure_duration_hours": 26.71,
+      "failure_duration_hours": 32.29,
       "feedback_eligible": false,
       "first_detected_at": "2026-12-23T19:39:45Z",
       "incident_id": "inc.feed.fx.br.banrisul",
@@ -38,12 +38,30 @@
       "short_name": null,
       "target_id": "fx.br.banrisul",
       "target_type": "feed"
+    },
+    {
+      "affected_issuer_ids": [],
+      "affected_rule_ids": [],
+      "error_code": null,
+      "failure_class": "read_failure",
+      "failure_duration_hours": 0.01,
+      "feedback_eligible": false,
+      "first_detected_at": "2026-12-25T03:56:30Z",
+      "incident_id": "inc.feed.tax.br.iof",
+      "last_checked_at": "2026-12-25T03:56:30Z",
+      "preserve_prior_data": true,
+      "prompt_error_dialog": false,
+      "reason": "unavailable:<urlopen error timed out>",
+      "retry_next_run": true,
+      "short_name": null,
+      "target_id": "tax.br.iof",
+      "target_type": "feed"
     }
   ],
   "schema_version": 1,
   "valid_counts": {
     "card_rules": 640,
-    "feeds": 30,
+    "feeds": 29,
     "tax_rules": 12
   }
 }
