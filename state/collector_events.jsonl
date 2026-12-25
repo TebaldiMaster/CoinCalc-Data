@@ -3509,3 +3509,736 @@
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.pt.imposto_selo", "http_status": null, "status": "ok", "ts": "2026-12-25T03:56:30Z"}
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.sa.vat", "http_status": null, "status": "ok", "ts": "2026-12-25T03:56:30Z"}
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.uy.iva", "http_status": null, "status": "ok", "ts": "2026-12-25T03:56:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.banco_bmg", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.banco_do_brasil", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.banrisul", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.caixa", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "of.br.unicred", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.00b60cb7ea88", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:46:21Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.01179b4a7669", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0151ab1b654f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.01927d2e8bdb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0201ee646473", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.02140c8fd915", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.024a74119d6a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0365e30d44a8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.039ca6fbc455", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.03c37f39e055", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.03fbd22c50cc", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.04340b9f1495", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.049ff547bb3b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.04e4d952cdc3", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.05a29210f4f9", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.05cec7e1096a", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:46:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.064420a4afd9", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.068e8fe9f2f3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.06db272e6f1b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": "Remote end closed connection without response", "feed_id": "watch.src.07090131172b", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0778aed1b7b2", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.07ab4ae85de0", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0890872b765b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.08d9607a896a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.08e9a3a0b73a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.09049ececf37", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0907c574c638", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0980add43685", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.09b468f964fc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:27Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.09fbb1992f93", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0a2b61fd8b3a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0a80a912bcd7", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0b32f522b207", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0b35851e31fb", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0b5ec7c9f600", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0b7eec2f557d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0b92971367c6", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0bf09d60b2d8", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0c084acfde3e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0c43d9383770", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 302", "feed_id": "watch.src.0cb8f3cc7940", "http_status": 302, "status": "unavailable", "ts": "2026-12-25T12:46:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0d16df06b2dd", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0dd81b111906", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:30Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>", "feed_id": "watch.src.0e1708fe3dd1", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:30Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [Errno -2] Name or service not known>", "feed_id": "watch.src.0e44454e202a", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0e9391226f41", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0ef0e3c29d8a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0f40dff10083", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0f94c06a0201", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0fa2145a59f1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.0fc83ae62126", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.111387a2e2cd", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.112fb269c67c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.115f03028e43", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.117ca6904451", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.11bd7ef1035b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.11ddfe6ae45b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1237f2d53653", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1244fbf1d7bd", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.130ef47f8c32", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.133cff6c8781", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.137c48d73eeb", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.137dde11328a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:36Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>", "feed_id": "watch.src.1385091f301e", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.13bb007ce45b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.13f129aa0cb5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.140989d14f19", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:38Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>", "feed_id": "watch.src.141e2fad19ee", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.145b48c5610e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1543c3fe5106", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.16ac427d629b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.16f440340906", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1702370cc29b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.17ba83fd6b47", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.181992004fa9", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.187d2cb9c3f5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.189edeb8a7ed", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1908b2adee5b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1944be4c581f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.19cc4b9df981", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.19e5ade22b51", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1a6ed5ee98d4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:44Z"}
+{"category": "issuer_tariff_weekly", "detail": "Remote end closed connection without response", "feed_id": "watch.src.1a7bf47fd342", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1b96108ce984", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1bb0a99e506f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1bd0ae99d72d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1d7ed1774069", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:46Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.1d844a94dd72", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e2935642364", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e4ae8d2e57d", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:46:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e4b36a60929", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e4e3c6d69fe", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e533bab6c9f", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:49Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.1e75ff05086e", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e7ee024b762", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1e87d0208521", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1f05e5c0ff35", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1f4044f86d9b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.1f65168a08f6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:46:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.201620c61f92", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.20d601bd380f", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:46:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.21e342d9efe1", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:46:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.229180b899c9", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.22ae6bac85cd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.22f89f1abe1b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:46:57Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.231863c61198", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:46:58Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.2318d2ff56f0", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.23ad9c52ee29", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.23c2fab19ade", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.24a6179dc02c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.25f87183bc1c", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2641641484dd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.266758320f71", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.267b074be34b", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2682b3b76ac2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.26bafcf61350", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:07Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.26c931ff5f8b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.26d5a70b57a2", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.279c5f8ee957", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.27cc3114b0f8", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.280f0ef1cee1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.286032b6edeb", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.28861af5b910", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.289c64d6ea40", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.28b27f42c753", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.28c81b0e7b72", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:11Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.28d3501bb9bd", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.28e862b6b8dc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2950357a84eb", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2981b2c69d11", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2983026f1834", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.298edc3e4c98", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.29efae922b59", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2a9e00d2342d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2aaed162ec51", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2b26bde6214b", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2b6339170809", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2c4124943bec", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2c723942a162", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2cc5e3b5f6ae", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2d1562f7ab14", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:18Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2da818b2f1b4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2de618c98c12", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2e16927ecd8f", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2e2d3b225a29", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2e61ea02a723", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.2f5d5b2c3529", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.30b8982b40c6", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.30c675cc41e9", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.30f86bf516b3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3101e7e2d538", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.31c0d00d1afc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3233999f01cb", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3252407355f2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.326450d78bd9", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.32bfff923800", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.33924fa31ec2", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.33a190105795", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:28Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.34bab062d35d", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.34e40d484349", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.354c3011040c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.35d60a2d61cd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.35e9c6cfc2f7", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3785f1fdab0d", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.38296c5c785d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.382d5ab4bb1f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:32Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.3840894a8bea", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.38abf8205640", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3913b30f30ad", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3a8d17e4ae87", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3abf2c0b4eaa", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3aee4f91fb8f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3bc5b26843e7", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3cc35a0481cb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3cded102bb50", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3d8e087503d0", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:39Z"}
+{"category": "issuer_tariff_weekly", "detail": "expected_pdf_magic_missing", "feed_id": "watch.src.3d968457caee", "http_status": 200, "status": "format_drift", "ts": "2026-12-25T12:47:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3df81dee7f57", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3e4681585ca0", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3ebfc4aed713", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.3f23e1d4c5f3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:43Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error _ssl.c:994: The handshake operation timed out>", "feed_id": "watch.src.4013d554a0c5", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.41e323c4a345", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.42895f4b288a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.42f32aa461e7", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.43263424efeb", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.439fba63fc53", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.445c70d6f797", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.447a1fcd84bb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.451443b30c41", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.45d4e0f37fab", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.45fa51414d64", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:47:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.460f537e9a1b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.463495e88a0f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.46426e3204ac", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.46775eda1512", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.46b487383135", "http_status": 200, "status": "waf_blocked", "ts": "2026-12-25T12:47:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.46d4f3f475b1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.46e429fe2c84", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.47a878f5dcc2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.47c5cb09b168", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.48b2c863ed57", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.49115dfe5df6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.497311580ae3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.49e6c945dc73", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4a892331feeb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:47:57Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.4a8b87f5aacc", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:47:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4a8d45f91e9f", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4af90c334d54", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4b24033de47c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:47:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4b2b21ce58f8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4b2e14ca834e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:01Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>", "feed_id": "watch.src.4b4c3e0f8868", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4b9a9f2308f5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4bdb3213f578", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4c15ad0d5bc4", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4cc234a25248", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:04Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4cc24035e76f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:04Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4cc4d6dab3b7", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4d4bad38302a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4d621ba0b270", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4d9c0ceceae6", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:05Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 502", "feed_id": "watch.src.4daf7c2f6791", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4dccb1ec64c1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4ee8b5297fe3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:06Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.4ef444353676", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4f3e0af1c252", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:08Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.sebbanka.lv'. (_ssl.c:1011)>", "feed_id": "watch.src.4f7d32cf562a", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4f8b9c331550", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4f9b055782c1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4fe7dfbdfcd5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.4fe9409f4d7b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:11Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.4ffe448e80dd", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:12Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.5020b9eb8f58", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.50f4c93992d8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:12Z"}
+{"category": "issuer_tariff_weekly", "detail": "expected_pdf_magic_missing", "feed_id": "watch.src.51616ba8aab3", "http_status": 200, "status": "format_drift", "ts": "2026-12-25T12:48:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5177184b73e5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5205d3e94bc2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5211cabbe48d", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.522a70720920", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.52c0efac418b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.52f246764fdf", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.53aa78e2ed39", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.53c254965474", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.53fe5c558e82", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.550e60ad47b1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5558dce14317", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5565153892df", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5565cdea1631", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.558031d97969", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.559bbf2e922d", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.55a6533b88f3", "http_status": 200, "status": "waf_blocked", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.5623b44f1886", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5629bea91bde", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.568995c15862", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.568c58b7b5ce", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.56f003ed5917", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:18Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.57888425d6b4", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:18Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.578951959123", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:18Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.57aa18424db6", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.57c75dd4899a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.57d0b99f0028", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.580993840bca", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:20Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.58a758c57a62", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.58d3ba0da03c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.592229146a12", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5930f6a58674", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.594259d271ec", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5942e97e3d2e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.59688a812dcc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.599a568a394b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5a4ffa37883d", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5aaf8c989487", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5ad81a316900", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5ae7886afcbc", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5b15599eec36", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5b8eb778691f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5bb8008fb159", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5bbe48ddc367", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5c90d9793128", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5ce53464bf90", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5cf7110fc3e6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5d627a4b2fea", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:26Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.5e4667418bee", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5e9fd6ae078e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.5f1f183a1866", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6017914089cd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.603e1e0da829", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.611abfa388ca", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.613bea85de63", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.617e5f8afc62", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6254b911d51f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6289e2e0dc50", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.62a7a8efa3e2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.63b36fa095d1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:28Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.647e7c6813ce", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.64d04fbcce67", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.64daba7834bb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.64e090483162", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.656b206f4d81", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6610bd2674be", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.662c27634f83", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.670437362cd9", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.673c137cc10c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.67508f06467d", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.675194377abf", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:31Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.679698b7149c", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.679cd1a4272a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.68427e80d6ca", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.689fbb9afdf4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.68e8ad0688bb", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.692d8c3b4592", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.69c54a2d1c98", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6a7d4d19a917", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:35Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.6a8b99b321c1", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6adb7c01e480", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6b053b5cb13c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6bc180a0cef2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6c3c7574619d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6c7ea809a7f3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:41Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.6cae76e21827", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:48:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6cc6ff267c7c", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6d5b199cfba5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6d9a3e9559a3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6dceb01cff51", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6dfcb404fc8a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6e2eb3d64766", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6e6854008cd4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6ed395d2d184", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6ee7cab3054e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6f5605d9057b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6f87cfc6540d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6f8e7f785860", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6fa1ef971403", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.6fd8a26e1238", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.702ff84f4161", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:56Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.7059418a28da", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.70d1efb006ea", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.710dd209235f", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:48:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7198f66e6f16", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:48:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.719d1a172aee", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.719e6c80b756", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:48:58Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.71a8a344888c", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:48:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.71dc3e887072", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.71ddffae8fc1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:00Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>", "feed_id": "watch.src.72f440c7dd97", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7357a94b5951", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7379f39ae3a3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7390fffcbaa1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.73cfdb648a55", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:01Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.74fb1f9c5071", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7533058cc179", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7560698cda5e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.75864be31c47", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.75fba67e447e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7692f78ca7d0", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7696813e46dc", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.76c948f080d8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7728978cdd63", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7784058eaa78", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.77b9448cbadc", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.78042956072a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:07Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 400", "feed_id": "watch.src.7872f43a6d33", "http_status": 400, "status": "unavailable", "ts": "2026-12-25T12:49:08Z"}
+{"category": "issuer_tariff_weekly", "detail": "Remote end closed connection without response", "feed_id": "watch.src.789fe4facedd", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.791dcff867e2", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.791f01546512", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7988b487dc30", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.79a3ea0fd00d", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.79a6e602f7b5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7a43fd2c103e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:10Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 400", "feed_id": "watch.src.7a7565d3287c", "http_status": 400, "status": "unavailable", "ts": "2026-12-25T12:49:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7afa7fc68204", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7afd7a19d249", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7b301314e8e5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7b317a17b53b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7b5996a6889c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7ba92ae83c08", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7babbc8a2bd4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7c5b96f32b8f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7cb653e422fa", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:12Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.7cfb7ac0cf5c", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7d080cfb9e5c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7d11da4ac77e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7d24ad407cfb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7d340538977f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7d452bfd3bab", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:17Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.7f53115cbf37", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7f6be6893e3b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.7fb84dcc5b21", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:20Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.7fbf364d7b17", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8008ea9e942f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8099f144d29c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.813f2cb4a509", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.815a00d4190c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.815f21429b65", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.819e752d38d1", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.81baa5dc43e0", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.82000180439a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.826597b725dc", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8289e7a9bbf0", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.82cf527ff85a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.82de29ac4c90", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.830c1ff2379a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.831edf7670b6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.83afcf931197", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.845c7fb2f63c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8523e5c7f19f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8545e3480885", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8627fdd06d04", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8628a594b559", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.863325e92f60", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8665bdcc57b6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.87011862f9b4", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.878882c0a867", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.87a9d95ef7a6", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.87e47b96f108", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.883b9aca1b9e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.884c05eb482b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.88aa7f2930fd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.88ff5738ecdc", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.89de927cb593", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8a424b8663a0", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8a534ee9d4cc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8a62021da905", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8a861cbc2300", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8a86d4f2e38f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8ab15ff4f752", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:30Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.bochkholdings.com'. (_ssl.c:1011", "feed_id": "watch.src.8b2e60ba4bbb", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:30Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.8b5c5063b67e", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8bafd1f95939", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8bf6b326e4d3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:32Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 401", "feed_id": "watch.src.8ca1beb5b441", "http_status": 401, "status": "unavailable", "ts": "2026-12-25T12:49:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8d200aafccd9", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8e256cd1fb3c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:33Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 400", "feed_id": "watch.src.8ee2ac607f6b", "http_status": 400, "status": "unavailable", "ts": "2026-12-25T12:49:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.8f9b7f0ed260", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.903c5d2d9605", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.90b9987e33d4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.90c539d23a58", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.91241b9a5b0a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.913e4c492c25", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.91644f6b8cd1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.91d3affe9554", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9277bbfdbc6c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.92b2d8204d29", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.92f1275cc37e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.939b0b3e5be4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.93d3261e6698", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.942ef61ff7de", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.949b80f8ce2c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.94b2cb5f05ca", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.94f360e0b767", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9514aed11fb8", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.95d2cb1fd4ed", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.96314b99e84f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.965476b9ce35", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.96d12a18a1ac", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.96e00016af4a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.97377825022a", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9791483cafd0", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.97e727371806", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.98139514f5f1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9845c522d089", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9859b94bfb0c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.98d342ef9be9", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.998aeb118bf2", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.99a35bfeda38", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.99b131a20f59", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9b01bacd262c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9b2b07d0fd6b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9b44e4ab0298", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9bcf38f04a8c", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9c70c94bad5a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9c77c38b6e44", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9c810da0e966", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9d84dc9676bc", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9dfc2d96c040", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9f0e56c00c51", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9f7d26b36dc2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9f7ea2d002b5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.9f8a4bf5ffc3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a111e1633b16", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a125cc524c86", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a17e0c7518b5", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a1ac67798594", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a1fbf1f7304e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a2009aafa346", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a2b4d0cf5509", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a2c84e29aab3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a3a41ca4b2d1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a439a8f0a242", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a47187d9f9eb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.a4bb6b211eb0", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a4fe69457c8a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a545e1f70b76", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:47Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a59911dfbf07", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a5aa58be8bf5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a5d5e22e7ace", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:49Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [Errno -2] Name or service not known>", "feed_id": "watch.src.a5e70d997c79", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a6e858fed782", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a775ed1d219c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a7765574c866", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a7c32d892f7d", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a947589367d6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a95216e62b08", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:51Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.a958ca3f42d2", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a9bcafe28af3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.a9eddb625b5d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.aa3c56a8d3d3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.aa4b1c54d959", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.aa6c34d775e8", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.aa8840ed94ce", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ab0587cf5191", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ab0ac4ef48af", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ab3e9f4172ef", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ab8d897d0a0b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.abc92de685e3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.abee5bb33db3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.abfd1f921c8d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ac7c8f61c3d7", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.acc753fb7405", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:49:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.acf67007a89b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.addf9ced7fa3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.adf1f71edd95", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ae43f65ae879", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ae88cecf1409", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.af19372c00d4", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:49:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b1a7042e16dc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:49:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b1e3fe864c5a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b225b419a722", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b23b881e30ce", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b28624d8b625", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b2a304b6c506", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b37d362287ea", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b3d0f2a3057e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b413e35f7474", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:04Z"}
+{"category": "issuer_tariff_weekly", "detail": "expected_pdf_magic_missing", "feed_id": "watch.src.b4eef95d172d", "http_status": 200, "status": "format_drift", "ts": "2026-12-25T12:50:04Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b4f797c9f2a4", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b567cfce5c9e", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:05Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b57eb30f40fd", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:06Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>", "feed_id": "watch.src.b59701bc382a", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b5d02d0aee73", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b5d91eab6d77", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b785f88bbb45", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:07Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b7eab133425e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b7ffd35a3b38", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b84aa76ea6af", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b8b0327ab735", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:08Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b9caef623f34", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b9cc4d9c1471", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.b9ce6cbd83d5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bacb84b6b434", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bb15a607c61e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bb601e2848ad", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bc5eba191bdb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bcedd4b9d48e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bd099aa745c1", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bd0ce55ad151", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:11Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 500", "feed_id": "watch.src.bdb9d4a2a6ae", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bdfb0c8748b5", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:12Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.be1232ea6b6a", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.bfc19f349bd7", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c0d8b7c6da9e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c11a2bbccb25", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c155fe45186a", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c1809cbcd8c3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c1ae1a25c546", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c1d4088e2380", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c25f89146899", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c26577de91be", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:15Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1011)>", "feed_id": "watch.src.c3bea874c302", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c43fb66225a1", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:16Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.c44bb8248dcd", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:16Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.c51cec4d95dc", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:19Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.c5a61e435282", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:22Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.c5c115440391", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:50:31Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c6485623b183", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c6a3189bb7ab", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:32Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.c777536fc67c", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c795a9e7c167", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c824a7874d72", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:34Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.c8660ca495e8", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:50:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c8c615e17f88", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.c93eecfa9756", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:36Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ca6962dd7713", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cad250fb57fc", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cafd6e7962d3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cb23c759a820", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cb5ff839386e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cbf7b91f01bd", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cc19c9da4959", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cd62b3c4e130", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cda7c0c101ef", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:38Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)>", "feed_id": "watch.src.cddac5c7da40", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ce498826e7b1", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:39Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.ce68478936f2", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ceb7f70eabe8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cfa6486154d7", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cfc82594b77e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.cfd55844f6ce", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d0a6c06fac52", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d10637098aa2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d1dd7ccd8778", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d2f1b3df87c6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d3028d1f97d3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d30bb7682591", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d34710d5956e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:52Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.d3dc2c4413ad", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d3fc0bb8c553", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 404", "feed_id": "watch.src.d47f218a72ba", "http_status": 404, "status": "unavailable", "ts": "2026-12-25T12:50:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d4f2ed416884", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d5933405daef", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:56Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d599b510522d", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d5d8efd76793", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:57Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d6d932895dae", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:50:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d6f8c476bc99", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:50:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d7245d06dca5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:50:59Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.d789e111d2f7", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:50:59Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d7a3c8f889ed", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d7e1a6b44264", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:00Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d857ff440611", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d994d2e79dfb", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.d9dbf33450ff", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.da95cb25ea15", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:01Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.db0a1e85642c", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:02Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.db40f5873e8b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:02Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 500", "feed_id": "watch.src.db524bb73cb4", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:03Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.dbc1b08a03d3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:04Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.dc49740c696f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:06Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.dd6e3aa56003", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:09Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.dd73910bbe44", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:10Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.dd8960022932", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:10Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.dda32ec84c28", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ddda3b379738", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:11Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.de5c67e04fba", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:12Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.deea7702a720", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.df08cf40c423", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:13Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.df29b26cfa55", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:14Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.df4677a25a0c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:14Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>", "feed_id": "watch.src.e05cb0d7d792", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:15Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e09ffca17bf5", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e0df635af1aa", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:16Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e160d6736dd5", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e17053e9edf1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:17Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e2369a4f6a03", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:18Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e23fbaf7b88a", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:18Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.e267d9374213", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e34f77f8d507", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e36fa4fd91f1", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:19Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e407355254c3", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e49dbc2e64d0", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:20Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e4ce60610405", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:21Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e4f0a9918f68", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e5ac5811e190", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:22Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e5f40b8e3856", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e611f9138bf6", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e616e7abc38f", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:23Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e6b5133063f6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:24Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e7185829c83e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:25Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 502", "feed_id": "watch.src.e73219c5378e", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e78044d67209", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e82184f2fd60", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:25Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e8bc49d75675", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e8f04261e19f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e9262e12a420", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:26Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e99f30648ac5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.e9ecb633d268", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ea139247fa3c", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:27Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ea16558b4a56", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.eb468e7bf84d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.eb79d6f76d14", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:28Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.eb7a2e41b75b", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ec0f9038457b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:29Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ecd97289ae6a", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ed41ffadcde7", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:30Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ed5529d51dfc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:32Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.edb005ab6b81", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:33Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ee9b5d4a4437", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ef29e9f40396", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:34Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ef39047974f3", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:35Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ef8ffa752e6c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:37Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ef9c8fc0c9cf", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.efc024af274b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:38Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f0a1bcf170e0", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:39Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f0a9afbe506d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f16e79be23bc", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f1ebdb43c5ee", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:40Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f2242d1f2d00", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f2a7db1eda22", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f2ab15aed81b", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f2e4e26146d0", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:41Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f335241825bb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f3b6aa02c2f4", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f4573dff22a8", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f4cd9811593f", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f5901390b492", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:42Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f59b464b02e6", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f5e69fb9b214", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:43Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f640d34f12ae", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f6bf91b12f49", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f73e5e95e15e", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:44Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f74ca8ea87eb", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:45Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.f76222eaf9aa", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:45Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f793e51df939", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:46Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.f7be948db56e", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:46Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.f7d354b63eea", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:46Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f89c588e09e7", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:48Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f8be296b3d00", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:49Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.f8bf738f961c", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fa6dec548db5", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fa7b139b0850", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:50Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fb52165ec263", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fb813d083c3a", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fb82c86de587", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fb99cd9ef814", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:51Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fba537f8315e", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fbae11be1eb2", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fbbbb894266e", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:52Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fc092e8e74de", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fc2e3caad95d", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:53Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fc39af00c1ba", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:53Z"}
+{"category": "issuer_tariff_weekly", "detail": "The read operation timed out", "feed_id": "watch.src.fc45a5ec4f04", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:54Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fe5d3d2d6b9c", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "HTTP 503", "feed_id": "watch.src.feb200f4adb9", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.fedfcfc44173", "http_status": 403, "status": "waf_blocked", "ts": "2026-12-25T12:51:55Z"}
+{"category": "issuer_tariff_weekly", "detail": "<urlopen error timed out>", "feed_id": "watch.src.fee9c7faa741", "http_status": null, "status": "unavailable", "ts": "2026-12-25T12:51:55Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffa2c77c6953", "http_status": 200, "status": "ok", "ts": "2026-12-25T12:51:58Z"}
+{"category": "issuer_tariff_weekly", "detail": null, "feed_id": "watch.src.ffd0a9bfef69", "http_status": 304, "status": "unchanged_304", "ts": "2026-12-25T12:51:59Z"}
