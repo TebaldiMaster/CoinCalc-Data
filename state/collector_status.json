@@ -558,9 +558,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "stale": false
     },
     "tax.ar.rg_arca": {
@@ -575,11 +575,11 @@
       "failure_duration_hours": 0.0,
       "first_failure_at": null,
       "format_drift_reason": null,
-      "http_status": 200,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "http_status": 304,
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_modified": "Sat, 26 Dec 2026 03:55:11 GMT",
-      "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_status": "unchanged_304",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "reviewed_facts": [
         "sha256:6c5326f369cb73c75f4c49aca85db72c2ea63bc0558a96ad846e6a50453e7e2b"
       ],
@@ -588,7 +588,7 @@
     "tax.br.iof": {
       "adapter": "tax_html_watch",
       "category": "tax_regulation_6h",
-      "consecutive_failures": 0,
+      "consecutive_failures": 1,
       "content_facts": [
         "0,0082%",
         "0,38%",
@@ -597,15 +597,15 @@
         "5%"
       ],
       "content_sha256": "a6d14a200f7f398dee0e754bb13c6be223c609ee1fa76a89794521b5e52e32fa",
-      "delay_hours": 0.0,
+      "delay_hours": 8.26,
       "etag": null,
-      "failure_duration_hours": 0.0,
-      "first_failure_at": null,
-      "format_drift_reason": null,
-      "http_status": 200,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "failure_duration_hours": 0.01,
+      "first_failure_at": "2026-12-26T12:10:05Z",
+      "format_drift_reason": "<urlopen error timed out>",
+      "http_status": null,
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_modified": null,
-      "last_status": "ok",
+      "last_status": "unavailable",
       "last_success_at": "2026-12-26T03:55:11Z",
       "reviewed_facts": [
         "0,0082%",
@@ -614,7 +614,7 @@
         "3,5%",
         "5%"
       ],
-      "stale": false
+      "stale": true
     },
     "tax.ec.isd": {
       "adapter": "tax_linked_rule_watch",
@@ -624,9 +624,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "stale": false
     },
     "tax.in.gst": {
@@ -640,17 +640,17 @@
         "3.5%",
         "3.50%"
       ],
-      "content_sha256": "b6558d155ada03a94b18002b926add84c811d83118ec73c4ba0b3920f3d16d70",
+      "content_sha256": "963773711f7d4e731888da1d22f79daee64e744cbae615ef40619255a5ab99a0",
       "delay_hours": 0.0,
       "etag": null,
       "failure_duration_hours": 0.0,
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": 200,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_modified": null,
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "reviewed_facts": [
         "0.99%",
         "1.49%",
@@ -668,9 +668,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "stale": false
     },
     "tax.sa.vat": {
@@ -681,9 +681,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "stale": false
     },
     "tax.uy.iva": {
@@ -694,9 +694,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-26T03:55:11Z",
+      "last_attempt_at": "2026-12-26T12:10:05Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-26T03:55:11Z",
+      "last_success_at": "2026-12-26T12:10:05Z",
       "stale": false
     },
     "watch.src.00b60cb7ea88": {
@@ -18762,5 +18762,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:09:25Z"
+  "updated_at": "2026-12-26T12:10:44Z"
 }
