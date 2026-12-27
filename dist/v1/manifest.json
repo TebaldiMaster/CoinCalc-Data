@@ -1,5 +1,5 @@
 {
-  "catalog_version": "2026.12.26-r3",
+  "catalog_version": "2026.12.27-r1",
   "files": {
     "currencies/AED": {
       "bytes": 6870,
@@ -285,8 +285,8 @@
       "bytes": 6891,
       "path": "rates/latest.json",
       "record_count": 15,
-      "sha256": "743ece5fc1ffc723f546928ff5b46ddf78fc52f3c32e7e7f1152eb43268b8248",
-      "version": "2026.12.26-r2"
+      "sha256": "00972752641f18fbf754f5c46e59f3abc9d28e096081334302d7bf60220b3236",
+      "version": "2026.12.27-r1"
     },
     "revocations": {
       "bytes": 47,
@@ -303,7 +303,7 @@
       "version": "2026.12.23-r2"
     }
   },
-  "generated_at": "2026-12-26T21:14:46Z",
+  "generated_at": "2026-12-27T18:33:42Z",
   "min_core_version": "0.5.3",
   "release_channel": "stable",
   "schema_version": 1,
