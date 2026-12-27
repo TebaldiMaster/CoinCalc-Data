@@ -27,6 +27,20 @@
       "short_name": "SOURCE_READ_STALLED",
       "target_id": "fx.br.banrisul",
       "target_type": "feed"
+    },
+    {
+      "affected_issuer_ids": [],
+      "affected_rule_ids": [],
+      "error_code": null,
+      "failure_class": "read_failure",
+      "feedback_eligible": false,
+      "incident_id": "inc.feed.tax.br.iof",
+      "preserve_prior_data": true,
+      "prompt_error_dialog": false,
+      "reason": "unavailable:<urlopen error timed out>",
+      "short_name": null,
+      "target_id": "tax.br.iof",
+      "target_type": "feed"
     }
   ],
   "schema_version": 1
