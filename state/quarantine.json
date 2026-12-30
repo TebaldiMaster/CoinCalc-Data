@@ -5,7 +5,7 @@
     "read_failure": 1,
     "unconfirmed": 0
   },
-  "evaluated_at": "2026-12-30T13:27:23Z",
+  "evaluated_at": "2026-12-30T23:38:50Z",
   "quarantined": [
     {
       "affected_issuer_ids": [
@@ -26,11 +26,11 @@
       ],
       "error_code": "CC-DATA-009",
       "failure_class": "read_failure",
-      "failure_duration_hours": 161.79,
+      "failure_duration_hours": 171.98,
       "feedback_eligible": true,
-      "first_detected_at": "2026-12-23T19:39:45Z",
+      "first_detected_at": "2026-12-24T19:37:19Z",
       "incident_id": "inc.feed.fx.br.banrisul",
-      "last_checked_at": "2026-12-29T20:54:24Z",
+      "last_checked_at": "2026-12-30T23:37:45Z",
       "preserve_prior_data": true,
       "prompt_error_dialog": true,
       "reason": "unavailable:<urlopen error _ssl.c:994: The handshake operation timed out>",
