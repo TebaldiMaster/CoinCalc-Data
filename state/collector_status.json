@@ -559,9 +559,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "stale": false
     },
     "tax.ar.rg_arca": {
@@ -570,17 +570,17 @@
       "changed_at": "2026-12-23T22:27:03Z",
       "consecutive_failures": 0,
       "content_facts": [],
-      "content_sha256": "0340d5969479c260564036be6d3716dde732c5f678594ca6a1ceacf8ac044ca6",
+      "content_sha256": "a3112c85345c6c6f981d3f0373706a0d170ebb82b46df94f792d124a41259dae",
       "delay_hours": 0.0,
       "etag": null,
       "failure_duration_hours": 0.0,
       "first_failure_at": null,
       "format_drift_reason": null,
-      "http_status": 304,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
-      "last_modified": "Wed, 30 Dec 2026 18:52:58 GMT",
-      "last_status": "unchanged_304",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "http_status": 200,
+      "last_attempt_at": "2026-12-31T22:58:27Z",
+      "last_modified": "Thu, 31 Dec 2026 22:58:28 GMT",
+      "last_status": "ok",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "reviewed_facts": [
         "sha256:6c5326f369cb73c75f4c49aca85db72c2ea63bc0558a96ad846e6a50453e7e2b"
       ],
@@ -604,10 +604,10 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": 200,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_modified": null,
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "reviewed_facts": [
         "0,0082%",
         "0,38%",
@@ -625,9 +625,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "stale": false
     },
     "tax.in.gst": {
@@ -641,17 +641,17 @@
         "3.5%",
         "3.50%"
       ],
-      "content_sha256": "38997309b61d2fd8675e25cfcad17aca7e917a7d81e9504e4b9f458372c22b0c",
+      "content_sha256": "963773711f7d4e731888da1d22f79daee64e744cbae615ef40619255a5ab99a0",
       "delay_hours": 0.0,
       "etag": null,
       "failure_duration_hours": 0.0,
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": 200,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_modified": null,
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "reviewed_facts": [
         "0.99%",
         "1.49%",
@@ -669,9 +669,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "stale": false
     },
     "tax.sa.vat": {
@@ -682,9 +682,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "stale": false
     },
     "tax.uy.iva": {
@@ -695,9 +695,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2026-12-31T13:44:46Z",
+      "last_attempt_at": "2026-12-31T22:58:27Z",
       "last_status": "ok",
-      "last_success_at": "2026-12-31T13:44:46Z",
+      "last_success_at": "2026-12-31T22:58:27Z",
       "stale": false
     },
     "watch.src.00b60cb7ea88": {
@@ -18788,5 +18788,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-12-31T20:38:48Z"
+  "updated_at": "2026-12-31T22:58:30Z"
 }
