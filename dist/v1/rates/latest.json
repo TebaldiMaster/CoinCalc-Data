@@ -39,7 +39,7 @@
       "base_currency": "USD",
       "issuer_id": "br.banco_do_brasil",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-31",
+      "quote_date": "2027-01-01",
       "rate": "5.9039",
       "source_url": "https://api-dadosabertos-ws.bb.com.br/dadosabertos/v1/taxasCartoes/itens/ultimo",
       "stale": false,
@@ -61,7 +61,7 @@
       "base_currency": "USD",
       "issuer_id": "br.c6_bank",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-31",
+      "quote_date": "2027-01-01",
       "rate": "5.9742",
       "source_url": "https://dadosabertos-p.c6bank.info/cartao/taxasCartoes/itens/ultimo",
       "stale": false,
@@ -72,7 +72,7 @@
       "base_currency": "USD",
       "issuer_id": "br.nubank",
       "quote_currency": "BRL",
-      "quote_date": "2026-12-30",
+      "quote_date": "2026-12-31",
       "rate": "5.9039",
       "source_url": "https://dadosabertos.nubank.com.br/taxasCartoes/itens/ultimo",
       "stale": false,
@@ -108,8 +108,8 @@
       "quote_date": "2026-12-31",
       "rate": "1.0585",
       "source_url": "https://api.bsi.si/exchange/daily?code=USD&date={yyyy_mm}",
-      "stale": false,
-      "status": "ok"
+      "stale": true,
+      "status": "format_drift"
     },
     "fx.cb.ecb_daily": {
       "adapter": "ecb_daily_xml",
