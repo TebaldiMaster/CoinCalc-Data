@@ -5,7 +5,7 @@
     "read_failure": 2,
     "unconfirmed": 0
   },
-  "evaluated_at": "2027-01-01T20:58:14Z",
+  "evaluated_at": "2027-01-01T23:02:09Z",
   "quarantined": [
     {
       "affected_issuer_ids": [
@@ -26,7 +26,7 @@
       ],
       "error_code": "CC-DATA-009",
       "failure_class": "read_failure",
-      "failure_duration_hours": 217.31,
+      "failure_duration_hours": 219.37,
       "feedback_eligible": true,
       "first_detected_at": "2026-12-26T18:15:36Z",
       "incident_id": "inc.feed.fx.br.banrisul",
@@ -44,7 +44,7 @@
       "affected_rule_ids": [],
       "error_code": null,
       "failure_class": "read_failure",
-      "failure_duration_hours": 0.01,
+      "failure_duration_hours": 2.08,
       "feedback_eligible": false,
       "first_detected_at": "2027-01-01T20:57:26Z",
       "incident_id": "inc.feed.fx.cb.bsi_eur_usd",

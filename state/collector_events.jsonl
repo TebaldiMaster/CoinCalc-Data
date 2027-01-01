@@ -1,11 +1,3 @@
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ae.vat", "http_status": null, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ar.rg_arca", "http_status": 200, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.br.iof", "http_status": 200, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ec.isd", "http_status": null, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.in.gst", "http_status": 200, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.pt.imposto_selo", "http_status": null, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.sa.vat", "http_status": null, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
-{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.uy.iva", "http_status": null, "status": "ok", "ts": "2026-12-25T22:20:00Z"}
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ae.vat", "http_status": null, "status": "ok", "ts": "2026-12-26T03:55:11Z"}
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ar.rg_arca", "http_status": 200, "status": "ok", "ts": "2026-12-26T03:55:11Z"}
 {"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.br.iof", "http_status": 200, "status": "ok", "ts": "2026-12-26T03:55:11Z"}
@@ -5415,3 +5407,11 @@
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.br_inter", "http_status": 304, "status": "unchanged_304", "ts": "2027-01-01T20:57:26Z"}
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.pl_pko_bp", "http_status": 200, "status": "ok", "ts": "2027-01-01T20:57:26Z"}
 {"category": "fx_rate_daily", "detail": null, "feed_id": "fx.html.tr_akbank", "http_status": 200, "status": "ok", "ts": "2027-01-01T20:57:26Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ae.vat", "http_status": null, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ar.rg_arca", "http_status": 304, "status": "unchanged_304", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.br.iof", "http_status": 200, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.ec.isd", "http_status": null, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.in.gst", "http_status": 200, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.pt.imposto_selo", "http_status": null, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.sa.vat", "http_status": null, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
+{"category": "tax_regulation_6h", "detail": null, "feed_id": "tax.uy.iva", "http_status": null, "status": "ok", "ts": "2027-01-01T23:01:58Z"}
