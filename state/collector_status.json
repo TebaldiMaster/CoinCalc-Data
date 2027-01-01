@@ -559,9 +559,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "stale": false
     },
     "tax.ar.rg_arca": {
@@ -570,17 +570,17 @@
       "changed_at": "2026-12-23T22:27:03Z",
       "consecutive_failures": 0,
       "content_facts": [],
-      "content_sha256": "a3112c85345c6c6f981d3f0373706a0d170ebb82b46df94f792d124a41259dae",
+      "content_sha256": "de764aa4be6e70333fe0be33a07cde6468019e8207d77b36a1408401a2c88e3d",
       "delay_hours": 0.0,
       "etag": null,
       "failure_duration_hours": 0.0,
       "first_failure_at": null,
       "format_drift_reason": null,
-      "http_status": 304,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
-      "last_modified": "Thu, 31 Dec 2026 22:58:28 GMT",
-      "last_status": "unchanged_304",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "http_status": 200,
+      "last_attempt_at": "2027-01-01T14:14:17Z",
+      "last_modified": "Fri, 01 Jan 2027 04:08:52 GMT",
+      "last_status": "ok",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "reviewed_facts": [
         "sha256:6c5326f369cb73c75f4c49aca85db72c2ea63bc0558a96ad846e6a50453e7e2b"
       ],
@@ -604,10 +604,10 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": 200,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_modified": null,
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "reviewed_facts": [
         "0,0082%",
         "0,38%",
@@ -625,9 +625,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "stale": false
     },
     "tax.in.gst": {
@@ -648,10 +648,10 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": 200,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_modified": null,
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "reviewed_facts": [
         "0.99%",
         "1.49%",
@@ -669,9 +669,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "stale": false
     },
     "tax.sa.vat": {
@@ -682,9 +682,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "stale": false
     },
     "tax.uy.iva": {
@@ -695,9 +695,9 @@
       "first_failure_at": null,
       "format_drift_reason": null,
       "http_status": null,
-      "last_attempt_at": "2027-01-01T04:43:49Z",
+      "last_attempt_at": "2027-01-01T14:14:17Z",
       "last_status": "ok",
-      "last_success_at": "2027-01-01T04:43:49Z",
+      "last_success_at": "2027-01-01T14:14:17Z",
       "stale": false
     },
     "watch.src.00b60cb7ea88": {
@@ -18797,5 +18797,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2027-01-01T14:12:01Z"
+  "updated_at": "2027-01-01T14:14:19Z"
 }

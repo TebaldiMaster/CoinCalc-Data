@@ -5,7 +5,7 @@
     "read_failure": 1,
     "unconfirmed": 0
   },
-  "evaluated_at": "2027-01-01T14:12:12Z",
+  "evaluated_at": "2027-01-01T14:14:31Z",
   "quarantined": [
     {
       "affected_issuer_ids": [
@@ -26,7 +26,7 @@
       ],
       "error_code": "CC-DATA-009",
       "failure_class": "read_failure",
-      "failure_duration_hours": 210.54,
+      "failure_duration_hours": 210.58,
       "feedback_eligible": true,
       "first_detected_at": "2026-12-25T19:24:25Z",
       "incident_id": "inc.feed.fx.br.banrisul",
