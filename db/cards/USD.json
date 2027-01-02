@@ -194,7 +194,9 @@
     {
       "benefit": null,
       "billing_currency": "USD",
-      "condition_summary": "Compra em moeda estrangeira: comissão de 3% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "condition_summary": "Compra em moeda estrangeira: comissão de 3,15% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "confirmed_since": "2026-01-31",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -202,7 +204,7 @@
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
         "markup_mode": "added",
-        "markup_pct": "3.00",
+        "markup_pct": "3.15",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "pa.bac",
@@ -212,25 +214,27 @@
       "product_id": "pa.bac.clasica",
       "product_name": "Clásica",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "pa.bac.mastercard.clasica.credit",
       "scheduled_revisions": [],
       "source_ids": [
         "src.024a74119d6a",
         "src.117ca6904451",
-        "src.611abfa388ca",
+        "src.19309db3e125",
         "src.e09ffca17bf5"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
       "billing_currency": "USD",
-      "condition_summary": "Compra em moeda estrangeira: comissão de 3% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "condition_summary": "Compra em moeda estrangeira: comissão de 3,15% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "confirmed_since": "2026-01-31",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -238,7 +242,7 @@
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
         "markup_mode": "added",
-        "markup_pct": "3.00",
+        "markup_pct": "3.15",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "pa.bac",
@@ -248,25 +252,27 @@
       "product_id": "pa.bac.destiny_black",
       "product_name": "Destiny Black",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "pa.bac.mastercard.destiny_black.credit",
       "scheduled_revisions": [],
       "source_ids": [
         "src.024a74119d6a",
         "src.117ca6904451",
-        "src.611abfa388ca",
+        "src.19309db3e125",
         "src.e09ffca17bf5"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
       "billing_currency": "USD",
-      "condition_summary": "Compra em moeda estrangeira: comissão de 3% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "condition_summary": "Compra em moeda estrangeira: comissão de 3,15% no crédito do BAC Panamá. A conversão para a fatura em USD continua sujeita à cotação aplicável.",
+      "confirmed_since": "2026-01-31",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -274,7 +280,7 @@
         "fixed_fee_currency": null,
         "intermediate_currency": "USD",
         "markup_mode": "added",
-        "markup_pct": "3.00",
+        "markup_pct": "3.15",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "pa.bac",
@@ -284,20 +290,20 @@
       "product_id": "pa.bac.clasica",
       "product_name": "Clásica",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "pa.bac.visa.clasica.credit",
       "scheduled_revisions": [],
       "source_ids": [
         "src.024a74119d6a",
         "src.117ca6904451",
-        "src.611abfa388ca",
+        "src.19309db3e125",
         "src.e09ffca17bf5"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -335,7 +341,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -403,7 +409,7 @@
       "tax_rule_ids": [],
       "valid_from": "2026-09-30",
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -441,7 +447,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -476,7 +482,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -511,7 +517,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -546,7 +552,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -581,7 +587,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -616,7 +622,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -651,7 +657,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -718,7 +724,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -753,7 +759,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -787,7 +793,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -821,7 +827,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -855,7 +861,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -889,7 +895,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,

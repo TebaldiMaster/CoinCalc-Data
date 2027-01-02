@@ -33,7 +33,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -67,7 +67,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -101,7 +101,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -135,7 +135,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -169,7 +169,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -203,7 +203,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -236,7 +236,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -264,13 +264,13 @@
       "rule_id": "ca.rbc.visa.avion_visa_infinite.credit",
       "scheduled_revisions": [],
       "source_ids": [
-        "src.68427e80d6ca"
+        "src.5856d12260c2"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -303,7 +303,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -336,7 +336,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -369,7 +369,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -402,7 +402,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -435,7 +435,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     }
   ],
   "schema_version": 1

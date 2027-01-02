@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- Reviewed the whole card catalog on 2027-01-02 (`docs/review-2027-01.md`). Corrected BAC Panama (3.15%), easybank Gold in Germany (0% since 2026-12-21), the start date of the new Absa tariff (2027-01-05) and the end of the Caixa Geral de Depósitos campaign (2027-01-15). Replaced the sources that had moved.
 - Activated publication (`05.25`): `release_channel` is now `stable`.
 - Fixed the reading of Caixa's Open Finance data. The feed trusts only the ICP-Brasil v10 root, whose SHA-256 fingerprint matches the copy published by ITI.
 - Stopped the daily reading of Caixa's card rate: its server answers 403 to GitHub. Like Bradesco and Santander, Caixa now has a declared fallback, so apps do not report a permanent failure.

@@ -22,8 +22,9 @@
     {
       "benefit": null,
       "billing_currency": "ZAR",
-      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente até 04/01/2027 (subindo para 2,75% em 05/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
       "confirmed_since": "2026-04-07",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -41,14 +42,14 @@
       "product_id": "za.absa.gold",
       "product_name": "Gold",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "za.absa.visa.gold.credit",
       "scheduled_revisions": [
         {
           "markup_pct": "2.75",
-          "note": "Absa 2027 Pricing Brochure Note 7",
-          "revision": 2,
-          "valid_from": "2027-01-01"
+          "note": "Absa 2027 Pricing Brochure Note 7, effective 05 January 2027",
+          "revision": 3,
+          "valid_from": "2027-01-05"
         }
       ],
       "source_ids": [
@@ -59,14 +60,15 @@
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
-      "valid_until": "2026-12-31",
-      "verified_at": "2026-12-21"
+      "valid_until": "2027-01-04",
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
       "billing_currency": "ZAR",
-      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente até 04/01/2027 (subindo para 2,75% em 05/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
       "confirmed_since": "2026-04-07",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -84,14 +86,14 @@
       "product_id": "za.absa.premium",
       "product_name": "Premium",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "za.absa.visa.premium.credit",
       "scheduled_revisions": [
         {
           "markup_pct": "2.75",
-          "note": "Absa 2027 Pricing Brochure Note 7",
-          "revision": 2,
-          "valid_from": "2027-01-01"
+          "note": "Absa 2027 Pricing Brochure Note 7, effective 05 January 2027",
+          "revision": 3,
+          "valid_from": "2027-01-05"
         }
       ],
       "source_ids": [
@@ -102,14 +104,15 @@
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
-      "valid_until": "2026-12-31",
-      "verified_at": "2026-12-21"
+      "valid_until": "2027-01-04",
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
       "billing_currency": "ZAR",
-      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente em 2026 (subindo para 2,75% em 01/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
+      "condition_summary": "Taxa de câmbio da bandeira Visa (taxa do próprio cartão, conforme decisão aprovada na 05.05) + tarifa fixa de conversão cambial de 2,50% vigente até 04/01/2027 (subindo para 2,75% em 05/01/2027, conforme guias oficiais 2026 Nota 13 e 2027 Nota 7).",
       "confirmed_since": "2026-04-07",
+      "corrects_revision": 1,
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -127,14 +130,14 @@
       "product_id": "za.absa.student",
       "product_name": "Student",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "za.absa.visa.student.credit",
       "scheduled_revisions": [
         {
           "markup_pct": "2.75",
-          "note": "Absa 2027 Pricing Brochure Note 7",
-          "revision": 2,
-          "valid_from": "2027-01-01"
+          "note": "Absa 2027 Pricing Brochure Note 7, effective 05 January 2027",
+          "revision": 3,
+          "valid_from": "2027-01-05"
         }
       ],
       "source_ids": [
@@ -145,8 +148,8 @@
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
-      "valid_until": "2026-12-31",
-      "verified_at": "2026-12-21"
+      "valid_until": "2027-01-04",
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -180,7 +183,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -215,7 +218,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -250,7 +253,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     }
   ],
   "schema_version": 1

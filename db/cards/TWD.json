@@ -54,7 +54,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -89,7 +89,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -124,7 +124,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -159,7 +159,7 @@
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -186,14 +186,14 @@
       "rule_id": "tw.taishin.jcb.richart.credit",
       "scheduled_revisions": [],
       "source_ids": [
-        "src.7059418a28da",
+        "src.b2ed8e81dc5e",
         "src.e5f40b8e3856"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -220,14 +220,14 @@
       "rule_id": "tw.taishin.mastercard.richart_business_titanium.credit",
       "scheduled_revisions": [],
       "source_ids": [
-        "src.7059418a28da",
+        "src.b2ed8e81dc5e",
         "src.e5f40b8e3856"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -254,14 +254,14 @@
       "rule_id": "tw.taishin.visa.richart_business_signature.credit",
       "scheduled_revisions": [],
       "source_ids": [
-        "src.7059418a28da",
+        "src.b2ed8e81dc5e",
         "src.e5f40b8e3856"
       ],
       "status": "verified",
       "tax_rule_ids": [],
       "valid_from": null,
       "valid_until": null,
-      "verified_at": "2026-12-21"
+      "verified_at": "2027-01-02"
     }
   ],
   "schema_version": 1
