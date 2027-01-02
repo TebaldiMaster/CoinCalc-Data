@@ -140,6 +140,16 @@
     "url": "https://www.bbva.es/personas/productos/tarjetas/infinite-alto-valor-banca-privada.html"
   },
   {
+    "source_id": "src.0520593f601e",
+    "url": "https://www.feib.com.tw/upload/creditcard/pdf/ForeignFee.pdf",
+    "domain": "www.feib.com.tw",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.bbva.pe",
@@ -168,6 +178,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.064420a4afd9",
     "url": "https://www.commbank.com.au/credit-cards/commbank-neo.html"
+  },
+  {
+    "source_id": "src.064f7698e3ec",
+    "url": "https://www.saisoncard.co.jp/customer-support/information/20261111/",
+    "domain": "www.saisoncard.co.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -268,6 +288,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.0907c574c638",
     "url": "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/comision-por-compras-en-otras-divisas"
+  },
+  {
+    "source_id": "src.093513b8037b",
+    "url": "https://www.bunq.com/personal/features/credit-cards",
+    "domain": "www.bunq.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -560,6 +590,16 @@
     "url": "https://www.baccredomatic.com/es-pa/personas/tarjetas/level/visa/clasica"
   },
   {
+    "source_id": "src.1193e21aa0ed",
+    "url": "https://support.neofinancial.com/en/articles/14009843-fees-on-your-credit-card",
+    "domain": "support.neofinancial.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.rb.cz",
@@ -580,6 +620,16 @@
     "url": "https://www.bna.com.ar/Personas"
   },
   {
+    "source_id": "src.11f4e921e7cf",
+    "url": "https://faq.viewcard.co.jp/faq/show/67?site_domain=default",
+    "domain": "faq.viewcard.co.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.luminor.lt",
@@ -598,6 +648,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.1244fbf1d7bd",
     "url": "https://www.kb.cz/getmedia/fb0d4892-5a12-424a-b9a2-44d1728e4885/Podminky-osobnich-kreditnich-karet.pdf#page=9"
+  },
+  {
+    "source_id": "src.126a07ea0dad",
+    "url": "https://www.orico.co.jp/information/service/20250805_01.html",
+    "domain": "www.orico.co.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_json_200",
@@ -628,6 +688,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.133cff6c8781",
     "url": "https://service.ctbcbank.com/FAQ/Page01?kmid=4724"
+  },
+  {
+    "source_id": "src.13634f99aec0",
+    "url": "https://www.halifax.co.uk/travel/using-debit-credit-cards-abroad.html",
+    "domain": "www.halifax.co.uk",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -730,6 +800,16 @@
     "url": "https://www.easybank.de/resource/blob/123008/1c85b92f9bad468109b0f277a8d62fa6/preisverzeichnis-easybank-kreditkarte-gold-data.pdf"
   },
   {
+    "source_id": "src.162c7e83b72c",
+    "url": "https://media.ttbbank.com/1/document/credit-card/credit_card_tc_book_en_v5.pdf",
+    "domain": "media.ttbbank.com",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.hsbc.com.sg",
@@ -738,6 +818,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.16ac427d629b",
     "url": "https://www.hsbc.com.sg/credit-cards/products/revolution/"
+  },
+  {
+    "source_id": "src.16b1e27ab2fd",
+    "url": "https://www.anpost.com/Money/Credit-Card/Flex-Purchase-Offer",
+    "domain": "www.anpost.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -898,6 +988,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.1bd0ae99d72d",
     "url": "https://www.bancodelpacifico.com/BancoPacifico/media/pdf/TranspInformacion/2026/Solicitud-de-tarjetas-natural.pdf"
+  },
+  {
+    "source_id": "src.1d210ed60694",
+    "url": "https://www.honest.co.id/en/faq/honest-card-beralih-ke-visa",
+    "domain": "www.honest.co.id",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -1120,6 +1220,16 @@
     "url": "https://anb.com.sa/documents/55607/0/Credit%2BCard%2BTerms%2Band%2Bconditions%2B-%2BEN-%2BUpdated%2Bcopy.pdf/db369e63-2280-b727-db68-e678200cdb67?t=1736932162246#page=4"
   },
   {
+    "source_id": "src.2342792e1c41",
+    "url": "https://www.fidelity.com/spend-save/visa-signature-card",
+    "domain": "www.fidelity.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.otpbanka.hr",
@@ -1138,6 +1248,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.23c2fab19ade",
     "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/kartice/PLSP-1_EURO_FO_NLB-spl-pog-kart.pdf"
+  },
+  {
+    "source_id": "src.241fd2aa5143",
+    "url": "https://www.anwb.nl/creditcard/gold-card",
+    "domain": "www.anwb.nl",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -1208,6 +1328,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.2682b3b76ac2",
     "url": "https://www.mbank.sk/pomoc/info/karty/mKreditka_faq.html"
+  },
+  {
+    "source_id": "src.26a116ef228d",
+    "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/bank/fees-guides/discovery-bank-black-credit-card-fees.pdf",
+    "domain": "www.discovery.co.za",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -1490,6 +1620,16 @@
     "url": "https://personal.nedbank.co.za/bank/credit-cards/faq.html"
   },
   {
+    "source_id": "src.2d538c85a1c0",
+    "url": "https://www.jcb.co.jp/ordercard/special/travel_abroad_creditcard.html",
+    "domain": "www.jcb.co.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "bnl.it",
@@ -1578,6 +1718,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.30b8982b40c6",
     "url": "https://www.bankfab.com/en-ae/personal/credit-cards/fab-travel-credit-card"
+  },
+  {
+    "source_id": "src.30c496462ad6",
+    "url": "https://www.latitudefinancial.com.au/credit-cards/28-degrees/",
+    "domain": "www.latitudefinancial.com.au",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -1730,6 +1880,16 @@
     "url": "https://www.bancolombia.com/personas/productos/tarjetas-credito/visa/clasica"
   },
   {
+    "source_id": "src.362d9a5aeb83",
+    "url": "https://www.ambank.com.my/docs/ambankretaillibraries/credit-cards-doc/feesnchargescreditcard.pdf?sfvrsn=1db6b770_1",
+    "domain": "www.ambank.com.my",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.scotiabank.com",
@@ -1800,6 +1960,16 @@
     "url": "https://www.aib.ie/our-products/credit-cards/Credit-Card-Fees-and-Charges"
   },
   {
+    "source_id": "src.39ce11797959",
+    "url": "https://www.hometrust.ca/en/credit-cards/preferred-visa-card",
+    "domain": "www.hometrust.ca",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.fnb.co.za",
@@ -1828,6 +1998,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.3aee4f91fb8f",
     "url": "https://seb.se/privat/tjanster/aktuella-priser"
+  },
+  {
+    "source_id": "src.3ba2c836c7a0",
+    "url": "https://www.megabank.com.tw/personal/credit-card/legal-announcemet/revolving-credit-fee",
+    "domain": "www.megabank.com.tw",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -1860,6 +2040,16 @@
     "url": "https://www.macro.com.ar/1517364254078/cl-0907p.pdf#page=35"
   },
   {
+    "source_id": "src.3d05721f3ea6",
+    "url": "https://www.bekb.ch/-/media/bekb/portal/documents/preisuebersicht-chf-bekb.pdf?vs=27&sc_lang=de",
+    "domain": "www.bekb.ch",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.westpac.co.nz",
@@ -1888,6 +2078,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.3df81dee7f57",
     "url": "https://www.scotiabank.com.uy/Personas/Tarjetas/Tipos-de-tarjetas/mastercard/master-internacional"
+  },
+  {
+    "source_id": "src.3e0c89a38a0b",
+    "url": "https://www.firstdirect.com/travel-and-international/travel-help-and-advice/using-your-cards-outside-the-uk/",
+    "domain": "www.firstdirect.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -1950,6 +2150,16 @@
     "url": "https://www.hpb.hr/UserDocsImages/Kartice/26/Op%C4%87i%20uvjeti%20za%20izdavanje%20i%20kori%C5%A1tenje%20VISA%20kartice%20na%20rate%20za%20fizi%C4%8Dke%20osobe_72026.pdf?vel=344600#page=15"
   },
   {
+    "source_id": "src.42f246d8d4f9",
+    "url": "https://www.intesasanpaolo.com/it/persone-e-famiglie/prodotti/carte/carte-di-credito/xme-credit-card.html",
+    "domain": "www.intesasanpaolo.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.westpac.com.au",
@@ -2010,6 +2220,16 @@
     "url": "https://www.boi.org.il/en/economic-roles/financial-markets/exchange-rates/"
   },
   {
+    "source_id": "src.4507354fd46e",
+    "url": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-elite-credit-card",
+    "domain": "www.citi.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.credit-agricole.fr",
@@ -2040,6 +2260,16 @@
     "url": "https://www.bov.com/bov-skypass-credit-card"
   },
   {
+    "source_id": "src.460e6e4c7c52",
+    "url": "https://www.eastwestbanker.com/cards/credit-cards/fees-and-charges",
+    "domain": "www.eastwestbanker.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.slsp.sk",
@@ -2058,6 +2288,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.463495e88a0f",
     "url": "https://www.zaba.hr/home/standardna-mastercard-kartica"
+  },
+  {
+    "source_id": "src.463e44f27230",
+    "url": "https://www.navyfederal.org/loans-cards/credit-cards/features.html",
+    "domain": "www.navyfederal.org",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -2128,6 +2368,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.47c5cb09b168",
     "url": "https://www.ubs.com/ch/de/help/key4/prepaidcard.html"
+  },
+  {
+    "source_id": "src.48414c5d2387",
+    "url": "https://www.megabank.com.tw/personal/credit-card/card/overview/cash-rebate-biz",
+    "domain": "www.megabank.com.tw",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -2208,6 +2458,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.4af90c334d54",
     "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/cardholder-agreement.pdf#page=20"
+  },
+  {
+    "source_id": "src.4b19e7e4154f",
+    "url": "https://www.santander.co.uk/personal/credit-cards/all-in-one-credit-card/",
+    "domain": "www.santander.co.uk",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -2330,6 +2590,16 @@
     "url": "https://www.davibank.com/personas/tarjeta-de-credito/tarjetas-propias/platinum"
   },
   {
+    "source_id": "src.4d5f7e685c30",
+    "url": "https://www.ing.de/girokonto/konditionen/",
+    "domain": "www.ing.de",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.otpbanka.hr",
@@ -2430,6 +2700,16 @@
     "url": "https://www.hsbc.com.sg/credit-cards/products/visa-platinum/"
   },
   {
+    "source_id": "src.4fdcfaf35b1d",
+    "url": "https://www.hsbc.com.my/credit-cards/products/",
+    "domain": "www.hsbc.com.my",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "ajuda.c6bank.com.br",
@@ -2468,6 +2748,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.5020b9eb8f58",
     "url": "https://www.raiffeisen.lu/sites/default/files/2025-07/Tarifs_et_conditions_2258_fr_01082025.pdf#page=19"
+  },
+  {
+    "source_id": "src.5053155d0d9f",
+    "url": "https://lukb.ch/.dam/7c03a81d-8b3a-4c39-95ab-406a118652f0/LUKB-Dienstleistungspreise-Privatkunden.pdf",
+    "domain": "lukb.ch",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -2520,6 +2810,16 @@
     "url": "https://www.nlb.si/content/dam/nlb/pdf-files/osebne-finance/tarifa-za-prebivalstvo.pdf"
   },
   {
+    "source_id": "src.521a8ca46deb",
+    "url": "https://www.ing.com.au/rates-and-fees/credit-cards-fees.html",
+    "domain": "www.ing.com.au",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.hsbc.com.hk",
@@ -2548,6 +2848,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.52f246764fdf",
     "url": "https://www.santander.com.br/cartao-de-credito/aadvantage/black/"
+  },
+  {
+    "source_id": "src.53a44bc3a634",
+    "url": "https://www.citi.com/credit-cards/citi-costco-anywhere-visa-credit-card",
+    "domain": "www.citi.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -2790,6 +3100,16 @@
     "url": "https://cdn.erstegroup.com/content/dam/hr/ebc/www_erstebank_hr/gradani/downloads/racuni-i-kartice/kartice/kreditne/opci-uvjeti-okvirnog-ugovora-o-izdavanju-i-koristenju-diners-club-visa-i-mastercard-kartica-za-gradane.pdf#page=12"
   },
   {
+    "source_id": "src.5913f70c6f3d",
+    "url": "https://www.bunq.com/personal-account/banking-features/zero-fx",
+    "domain": "www.bunq.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.bancsabadell.com",
@@ -2980,6 +3300,16 @@
     "url": "https://wise.com/in/pricing/receive"
   },
   {
+    "source_id": "src.5dcea553c398",
+    "url": "https://www.sc.com/my/credit-cards/journey/",
+    "domain": "www.sc.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.bancoppel.com",
@@ -3060,6 +3390,16 @@
     "url": "https://www.alahli.com/-/media/project/snb/snb-web/documents/2025/tc/cc-en-terms-and-conditions-form-2026-cc-only.pdf"
   },
   {
+    "source_id": "src.6183b9137764",
+    "url": "https://www.cr.mufg.jp/member/new/20260515_02.html",
+    "domain": "www.cr.mufg.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.bancolombia.com",
@@ -3090,6 +3430,16 @@
     "url": "https://www.kb.cz/cs/podpora/platebni-karty/jak-muzu-vyuzivat-letistni-salonky"
   },
   {
+    "source_id": "src.62fb88d95c6d",
+    "url": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+    "domain": "creditcards.chase.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.hsbc.com.sg",
@@ -3098,6 +3448,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.63b36fa095d1",
     "url": "https://www.hsbc.com.sg/content/dam/hsbc/sg/documents/credit-cards/cardholder-agreement.pdf#page=19"
+  },
+  {
+    "source_id": "src.645014a9345c",
+    "url": "https://personal.nedbank.co.za/content/dam/nedbank/pdfs/rates-and-fees/amex-credit-card-fee-schedule-2027.pdf",
+    "domain": "personal.nedbank.co.za",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -3308,6 +3668,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.6a8b99b321c1",
     "url": "https://www.viseca.ch/de/kundendienst/gebuhrenubersicht-kredit-und-prepaid-karten"
+  },
+  {
+    "source_id": "src.6a8dce2aa9af",
+    "url": "https://www.tangerine.ca/en/personal/spend/credit-cards/world-credit-card",
+    "domain": "www.tangerine.ca",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4280,6 +4650,16 @@
     "url": "https://cdn.erstegroup.com/content/dam/si/spksi/www_sparkasse_si/dev/kartice/dokumentacija/SPP-MC-FO.pdf#page=13"
   },
   {
+    "source_id": "src.849a1e348e8c",
+    "url": "https://www.hsbc.com.my/content/dam/hsbc/my/docs/credit-card-product-disclosure.pdf",
+    "domain": "www.hsbc.com.my",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.raiffeisen.hu",
@@ -4298,6 +4678,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.8545e3480885",
     "url": "https://gate.erstebank.hu/ebh_internet_hird_frontend/document/download?documentId=%7BDFA0E1F0-F62A-49DD-89D6-803D4684D1E8%7D"
+  },
+  {
+    "source_id": "src.85614540cfc5",
+    "url": "https://migrosbank.ch/migrosbank/privatpersonen/konten-karten/zahlen/cumulus",
+    "domain": "migrosbank.ch",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -4340,6 +4730,16 @@
     "url": "https://www.kb.cz/getmedia/08366df6-da3e-4747-b04c-f750faa53ccb/Letak-a-karta.pdf#page=1"
   },
   {
+    "source_id": "src.86af3a9822f4",
+    "url": "https://www.americanexpress.com/es-mx/la-vida-con-amex/viajes-y-estilo-de-vida/usar-tarjeta-en-el-extranjero/",
+    "domain": "www.americanexpress.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.csob.sk",
@@ -4348,6 +4748,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.87011862f9b4",
     "url": "https://www.csob.sk/documents/11005/640235/OP_KK.pdf/fe4b72b1-cddb-4650-83b1-87ae4209b67f?download=true&t=1795071903675&version=3.0#page=9"
+  },
+  {
+    "source_id": "src.871527718ad0",
+    "url": "https://www.americanexpress.com/th/en/charge-cards/thai-platinum-card/",
+    "domain": "www.americanexpress.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4428,6 +4838,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.89de927cb593",
     "url": "https://app.bot.or.th/1213/MCPD/ProductApp/Credit"
+  },
+  {
+    "source_id": "src.8a3d5edca699",
+    "url": "https://www.discovery.co.za/bank/info-and-tips-travel-benefits-and-rewards",
+    "domain": "www.discovery.co.za",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4550,6 +4970,16 @@
     "url": "https://nubank.com.br/contratos"
   },
   {
+    "source_id": "src.8c7864a991e5",
+    "url": "https://www.honest.co.id/en/credit-card-benefit/foreign-international-transaction",
+    "domain": "www.honest.co.id",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "halvacard.ru",
@@ -4588,6 +5018,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.8e7148792d21",
     "url": "https://www.argentina.gob.ar/normativa/nacional/resoluci%C3%B3n-5617-2024-407430/actualizacion"
+  },
+  {
+    "source_id": "src.8e81d6dece1a",
+    "url": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+    "domain": "creditcards.chase.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4730,6 +5170,16 @@
     "url": "https://www.bancobpm.it/DWN/trasparenza/Documenti/64760.pdf#page=5"
   },
   {
+    "source_id": "src.92c47728e47c",
+    "url": "https://www.santander.co.uk/personal/credit-cards/santander-world-elite-mastercard/",
+    "domain": "www.santander.co.uk",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.pbz.hr",
@@ -4738,6 +5188,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.92f1275cc37e",
     "url": "https://www.pbz.hr/document/documents/PBZ/other_all_naknade/pbz-naknade-poslovanje-gradjani-17112026.pdf#page=10"
+  },
+  {
+    "source_id": "src.93684ec55432",
+    "url": "https://www.wealthsimple.com/en-ca/wealthsimple-visa-infinite-privilege-card",
+    "domain": "www.wealthsimple.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4768,6 +5228,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.942ef61ff7de",
     "url": "https://www.csas.cz/cs/osobni-finance/ucty-karty/kreditni-karta?gclsrc=aw.ds"
+  },
+  {
+    "source_id": "src.9465032f9d1e",
+    "url": "https://www.tangerine.ca/en/faq/are-there-any-fees-associated-with-the-tangerine-credit-card",
+    "domain": "www.tangerine.ca",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -4818,6 +5288,26 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.9514aed11fb8",
     "url": "https://banco.bradesco/cartoes/aeternum/"
+  },
+  {
+    "source_id": "src.95799c09ac21",
+    "url": "https://www.bankwest.com.au/credit-cards/no-annual-fee",
+    "domain": "www.bankwest.com.au",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
+    "source_id": "src.9598a075a342",
+    "url": "https://uk.virginmoney.com/cards/using-your-credit-card-abroad/",
+    "domain": "uk.virginmoney.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -5020,6 +5510,16 @@
     "url": "https://danskebank.dk/PDF/PRISER-VILKAAR-FAKTAARK/Generelle-vilkaar/PRISBOGDB.pdf#page=13"
   },
   {
+    "source_id": "src.9c316e7de663",
+    "url": "https://www.wealthsimple.com/en-ca/wealthsimple-visa-infinite-card",
+    "domain": "www.wealthsimple.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.baccredomatic.com",
@@ -5048,6 +5548,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.9c810da0e966",
     "url": "https://www.pkobp.pl/api/public/9f1a14a3-1d4a-4ba2-b1ec-cf787df3cb9e.pdf?content-disposition=filename%3DDzia%C5%82_I._Karty_kredytowe_w_ofercie.pdf#page=1"
+  },
+  {
+    "source_id": "src.9d03d8291969",
+    "url": "https://card.nonghyup.com/file/ebank/product/info/O21001.pdf",
+    "domain": "card.nonghyup.com",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -5338,6 +5848,26 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.a7c32d892f7d",
     "url": "https://assets.ctfassets.net/catp2t59asao/77bbEw4Lh9bIKUl836Ro1A/7cd0648bfe645075d38546a867651c64/Tarifas-Tarjetas-de-Credito-Octubre-2026.pdf"
+  },
+  {
+    "source_id": "src.a825729dc011",
+    "url": "https://www.apple.com/apple-card/",
+    "domain": "www.apple.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
+    "source_id": "src.a8526f746c0c",
+    "url": "https://www.alliancebank.com.my/fees-and-charges",
+    "domain": "www.alliancebank.com.my",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -5790,6 +6320,16 @@
     "url": "https://api.caixa.gov.br:8443/dadosabertos/taxasCartoes/1.2.0/itens/ultimo"
   },
   {
+    "source_id": "src.b6a2dffc5c3b",
+    "url": "https://www.affinalways.com/storage/AffinAlways%20Collaterals/Personal%20Collaterals/Cards%20Conventional/PDS/CreditCard-PDS-ENG.pdf",
+    "domain": "www.affinalways.com",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.globalbank.com.pa",
@@ -5838,6 +6378,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.b8b0327ab735",
     "url": "https://www.citibank.com.sg/pdf/0323/citibank-pricing-guide.pdf"
+  },
+  {
+    "source_id": "src.b9322cc0b5e6",
+    "url": "https://www.io.pe/blog/tarjeta-credito-io-extranjero/",
+    "domain": "www.io.pe",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -5970,6 +6520,16 @@
     "url": "https://www.ing.nl/particulier/betalen/creditcards"
   },
   {
+    "source_id": "src.bfa17d67a0dc",
+    "url": "https://www.bancobasa.com.py/storage/app/media/pdf/Tarifarios/2026/tarifario-septiembre-2026-basa-web.pdf",
+    "domain": "www.bancobasa.com.py",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.otpbank.hu",
@@ -6070,6 +6630,16 @@
     "url": "https://pdf.mbank.cz/mbankcz/ind/podminky_pro_platebni_karty_platne_a_ucinne_od_1.6.2026_revize.pdf#page=4"
   },
   {
+    "source_id": "src.c2a9b2c0d433",
+    "url": "https://www.io.pe/tarjeta-de-credito/",
+    "domain": "www.io.pe",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "dcard.docomo.ne.jp",
@@ -6100,6 +6670,16 @@
     "url": "https://www.bancognb.com.py/public/tarjetas-credito.jsp"
   },
   {
+    "source_id": "src.c4b071fe3801",
+    "url": "https://www.openbank.es/en/credit-card-visa-opencredit/",
+    "domain": "www.openbank.es",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.sab.com",
@@ -6120,6 +6700,16 @@
     "url": "https://nieuws.ing.nl/nl-NL/266767-ing-introduceert-nieuwe-pakketten-voor-particuliere-klanten-in-nederland/"
   },
   {
+    "source_id": "src.c5bcbee64925",
+    "url": "https://www.anpost.com/Money/Help-Support/Credit-Card-FAQ",
+    "domain": "www.anpost.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.bluorbank.lv",
@@ -6138,6 +6728,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.c6485623b183",
     "url": "https://www.avantmoney.ie/credit-cards/rewardplus"
+  },
+  {
+    "source_id": "src.c677ffff6c66",
+    "url": "https://www.migrosbank.ch/de/privatpersonen/konten-karten/karten/visa-free.html",
+    "domain": "www.migrosbank.ch",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -6200,6 +6800,16 @@
     "url": "https://api.e-unicred.com.br/open-banking/opendata-creditcards/v1/personal-credit-cards"
   },
   {
+    "source_id": "src.c8a2dfecdab2",
+    "url": "https://www.klar.mx/soporte-faq",
+    "domain": "www.klar.mx",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.americanexpress.com",
@@ -6218,6 +6828,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.c93eecfa9756",
     "url": "https://www.otpbanka.si/kartice"
+  },
+  {
+    "source_id": "src.c9f0fed7c5dd",
+    "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/bank/fees-guides/discovery-bank-platinum-credit-card-fees.pdf",
+    "domain": "www.discovery.co.za",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -6290,6 +6910,16 @@
     "url": "https://www.rb.cz/attachments/podminky/2026/05/obchodni-podminky-pro-vydavani-a-pouzivani-kreditnich-karet-01052026.pdf#page=12"
   },
   {
+    "source_id": "src.cd550011e8ed",
+    "url": "https://www.ing.com.au/credit-cards/orange-one.html",
+    "domain": "www.ing.com.au",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.lhv.ee",
@@ -6318,6 +6948,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.cddac5c7da40",
     "url": "https://sovcombank.ru/document/17749#page=4"
+  },
+  {
+    "source_id": "src.ce40ba78c2e5",
+    "url": "https://www.rogersbank.com/en/rogers_red_worldelite_mastercard_details/",
+    "domain": "www.rogersbank.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "search_excerpt",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -6530,6 +7170,26 @@
     "url": "https://newsroom.wf.com/English/news-releases/news-release-details/2022/Wells-Fargo-to-Launch-AutographSM-a-New-Visa-Rewards-Credit-Card-that-Offers-3X-Points-Across-Top-Spending-Categories/default.aspx"
   },
   {
+    "source_id": "src.d5dbd630f3eb",
+    "url": "https://www.lifecard.co.jp/howto/payment/shopping.html",
+    "domain": "www.lifecard.co.jp",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
+    "source_id": "src.d6ca0d035296",
+    "url": "https://www.anwb.nl/creditcard/informatie/betalen/betalen-in-het-buitenland",
+    "domain": "www.anwb.nl",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.raiffeisen.hu",
@@ -6610,6 +7270,26 @@
     "url": "https://www.ubs.com/content/dam/assets/rc/services/accounts-and-cards/cards-and-twint/static/fact-sheets/factsheet-platinum-de.pdf#page=3"
   },
   {
+    "source_id": "src.d85dacffb481",
+    "url": "https://www.discovery.co.za/wcm/discoverycoza/assets/bank/fees-guides/discovery-bank-purple-fees.pdf",
+    "domain": "www.discovery.co.za",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
+    "source_id": "src.d97855ba2b21",
+    "url": "https://www.ocbc.com.my/iwov-resources/my/ocbc/personal/pdf/cards/card-services/pds-credit-card.pdf",
+    "domain": "www.ocbc.com.my",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_pdf_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "assets.ctfassets.net",
@@ -6628,6 +7308,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.d9dbf33450ff",
     "url": "https://www.kiwibank.co.nz/personal-banking/credit-cards/zero-visa/"
+  },
+  {
+    "source_id": "src.da0330e4db84",
+    "url": "https://www.firstdirect.com/rates-and-charges/charges/",
+    "domain": "www.firstdirect.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -6790,6 +7480,16 @@
     "url": "https://www.santander.com.uy/manual-de-tarifas?tipo=tarjetas_de_credito"
   },
   {
+    "source_id": "src.df2bf20a2562",
+    "url": "https://www.io.pe/tarjeta-de-credito/sin-membresia/",
+    "domain": "www.io.pe",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.hpb.hr",
@@ -6798,6 +7498,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.df4677a25a0c",
     "url": "https://www.hpb.hr/hr/tecajna-lista-za-karticne-transakcije/2390"
+  },
+  {
+    "source_id": "src.e00cf75b8302",
+    "url": "https://www.laboralkutxa.com/es/personas/cuentas-y-tarjetas/tarjetas/visa-credito-go/",
+    "domain": "www.laboralkutxa.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -6848,6 +7558,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.e17053e9edf1",
     "url": "https://www.wizink.pt/public/cambio-moeda"
+  },
+  {
+    "source_id": "src.e1c9e3750ed7",
+    "url": "https://www.federal.bank.in/scapia",
+    "domain": "www.federal.bank.in",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",
@@ -7000,6 +7720,16 @@
     "url": "https://www.caixabank.es/deployedfiles/particulares/Estaticos/pdf/Tarjetas/INE-CLASSIC.pdf#page=10"
   },
   {
+    "source_id": "src.e70f904b72c7",
+    "url": "https://www.anwb.nl/creditcard/silver-card",
+    "domain": "www.anwb.nl",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.metrobank.com.ph",
@@ -7068,6 +7798,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.e9262e12a420",
     "url": "https://www.bank-of-china.com/sg/bcservice/bc1/201711/t20171123_10753280.html"
+  },
+  {
+    "source_id": "src.e999fa63b07f",
+    "url": "https://www.ueno.com.py/wp-content/uploads/2026/09/tarifario_Setiembre_2026.pdf",
+    "domain": "www.ueno.com.py",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_html_200",
@@ -7450,6 +8190,16 @@
     "url": "https://www.idfcfirst.bank.in/credit-card/wow"
   },
   {
+    "source_id": "src.f65332d02acf",
+    "url": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+    "domain": "www.usbank.com",
+    "kind": "official_html",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_html_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
+  },
+  {
     "access_mode": "direct_html_200",
     "collector_category": "issuer_tariff_weekly",
     "domain": "www.kbc.be",
@@ -7688,6 +8438,16 @@
     "reuse_permission": "factual_citation_only",
     "source_id": "src.fc45a5ec4f04",
     "url": "https://www.macro.com.ar/selecta/consumos-en-dolares"
+  },
+  {
+    "source_id": "src.fcf3ff0a7e0e",
+    "url": "https://www.cler.ch/-/media/files/bc/privatkunden/konten-und-karten/9010015_kartengebuehren_de.pdf",
+    "domain": "www.cler.ch",
+    "kind": "official_pdf",
+    "collector_category": "issuer_tariff_weekly",
+    "access_mode": "direct_pdf_200",
+    "reuse_permission": "factual_citation_only",
+    "last_verified_at": "2027-01-02"
   },
   {
     "access_mode": "direct_pdf_200",

@@ -188,8 +188,7 @@
     {
       "benefit": null,
       "billing_currency": "ZAR",
-      "condition_summary": "American Express Gold pessoal. Tarifa de conversão de 2% na compra estrangeira segundo a FAQ dos cartões de crédito Nedbank. Exigir câmbio efetivo para ZAR.",
-      "confirmed_since": "2023-03-15",
+      "condition_summary": "3% de conversão em compras em moeda estrangeira, pelo guia válido desde 01/01/2027. O guia também lista uma tarifa de compra internacional de 2,5% com teto por operação, sem dizer quando se aplica; ela não está somada aqui.",
       "fallback_notice": null,
       "fx_model": {
         "base_rate_kind": "network",
@@ -197,7 +196,109 @@
         "fixed_fee_currency": null,
         "intermediate_currency": null,
         "markup_mode": "added",
-        "markup_pct": "2.00",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.discovery_bank",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.discovery_bank.black",
+      "product_name": "Black",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.discovery_bank.visa.black.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.26a116ef228d",
+        "src.8a3d5edca699"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2027-01-01",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "3% de conversão em compras em moeda estrangeira, pelo guia válido desde 01/01/2027. O guia também lista uma tarifa de compra internacional de 2,5% com teto por operação, sem dizer quando se aplica; ela não está somada aqui.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.discovery_bank",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.discovery_bank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.discovery_bank.visa.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8a3d5edca699",
+        "src.c9f0fed7c5dd"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2027-01-01",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "3% de conversão em compras em moeda estrangeira, pelo guia válido desde 01/01/2027. O guia também lista uma tarifa de compra internacional de 2,5% com teto por operação, sem dizer quando se aplica; ela não está somada aqui.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.discovery_bank",
+      "market_iso": "ZA",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.discovery_bank.purple",
+      "product_name": "Purple",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.discovery_bank.visa.purple.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8a3d5edca699",
+        "src.d85dacffb481"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2027-01-01",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "American Express Gold pessoal. Tarifa de conversão de 2,5% em toda compra estrangeira, pela tabela válida desde 01/01/2027. Antes, 2%. Exigir câmbio efetivo para ZAR.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
         "quote_timing": "purchase_date"
       },
       "issuer_id": "za.nedbank",
@@ -207,16 +308,74 @@
       "product_id": "za.nedbank.gold",
       "product_name": "Gold",
       "reuse_permission": "factual_parameters_only",
-      "revision": 1,
+      "revision": 2,
       "rule_id": "za.nedbank.amex.gold.credit",
       "scheduled_revisions": [],
       "source_ids": [
         "src.09049ececf37",
-        "src.2d1562f7ab14"
+        "src.645014a9345c"
       ],
       "status": "verified",
       "tax_rule_ids": [],
-      "valid_from": null,
+      "valid_from": "2027-01-01",
+      "valid_until": null,
+      "verified_at": "2027-01-02",
+      "history": [
+        {
+          "fx_model": {
+            "base_rate_kind": "network",
+            "fixed_fee_amount": null,
+            "fixed_fee_currency": null,
+            "intermediate_currency": null,
+            "markup_mode": "added",
+            "markup_pct": "2.00",
+            "quote_timing": "purchase_date"
+          },
+          "benefit": null,
+          "revision": 1,
+          "valid_from": null,
+          "valid_until": null,
+          "scheduled_revisions": [],
+          "verified_at": "2027-01-02",
+          "confirmed_since": "2023-03-15",
+          "source_ids": [
+            "src.09049ececf37",
+            "src.2d1562f7ab14"
+          ],
+          "replaced_on": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "benefit": null,
+      "billing_currency": "ZAR",
+      "condition_summary": "2,5% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Tabela válida desde 01/01/2027.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "za.nedbank",
+      "market_iso": "ZA",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "za.nedbank.platinum",
+      "product_name": "Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "za.nedbank.amex.platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.645014a9345c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2027-01-01",
       "valid_until": null,
       "verified_at": "2027-01-02"
     },

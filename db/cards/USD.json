@@ -695,6 +695,39 @@
     {
       "benefit": null,
       "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "us.apple_card",
+      "market_iso": "US",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.apple_card.apple_card",
+      "product_name": "Apple Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.apple_card.mastercard.apple_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.a825729dc011"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
       "condition_summary": "0% de comissão em compra internacional. A versão Visa consta do catálogo do banco.",
       "fallback_notice": null,
       "fx_model": {
@@ -764,6 +797,72 @@
     {
       "benefit": null,
       "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "us.chase",
+      "market_iso": "US",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.chase.aeroplan",
+      "product_name": "Aeroplan",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.chase.mastercard.aeroplan.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.8e81d6dece1a"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "us.chase",
+      "market_iso": "US",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.chase.marriott_bonvoy_boundless",
+      "product_name": "Marriott Bonvoy Boundless",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.chase.visa.marriott_bonvoy_boundless.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.62fb88d95c6d"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
       "condition_summary": "Chase Sapphire Preferred Visa. Comissão de transação internacional de 0%. Confirmar a taxa de conversão da rede no processamento.",
       "confirmed_since": "2022-11-25",
       "fallback_notice": null,
@@ -798,6 +897,39 @@
     {
       "benefit": null,
       "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "us.citi",
+      "market_iso": "US",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.citi.aadvantage_platinum_select",
+      "product_name": "AAdvantage Platinum Select",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.citi.mastercard.aadvantage_platinum_select.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4507354fd46e"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
       "condition_summary": "Tarifa de transação estrangeira de 0%. Exigir câmbio da rede.",
       "confirmed_since": "2024-05-13",
       "fallback_notice": null,
@@ -822,6 +954,39 @@
       "scheduled_revisions": [],
       "source_ids": [
         "src.47a878f5dcc2"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "us.citi",
+      "market_iso": "US",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.citi.costco_anywhere",
+      "product_name": "Costco Anywhere",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.citi.visa.costco_anywhere.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.53a44bc3a634"
       ],
       "status": "verified",
       "tax_rule_ids": [],
@@ -890,6 +1055,138 @@
       "scheduled_revisions": [],
       "source_ids": [
         "src.445c70d6f797"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "us.fidelity",
+      "market_iso": "US",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.fidelity.rewards_visa_signature",
+      "product_name": "Rewards Visa Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.fidelity.visa.rewards_visa_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2342792e1c41"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "us.navy_federal",
+      "market_iso": "US",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.navy_federal.more_rewards",
+      "product_name": "More Rewards",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.navy_federal.amex.more_rewards.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.463e44f27230"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "us.navy_federal",
+      "market_iso": "US",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.navy_federal.flagship_premier",
+      "product_name": "Flagship Premier",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.navy_federal.visa.flagship_premier.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.463e44f27230"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "USD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "us.us_bank",
+      "market_iso": "US",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "us.us_bank.altitude_connect",
+      "product_name": "Altitude Connect",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "us.us_bank.visa.altitude_connect.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.f65332d02acf"
       ],
       "status": "verified",
       "tax_rule_ids": [],

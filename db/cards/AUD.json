@@ -96,6 +96,39 @@
     {
       "benefit": null,
       "billing_currency": "AUD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "au.bankwest",
+      "market_iso": "AU",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "au.bankwest.zero_platinum",
+      "product_name": "Zero Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "au.bankwest.mastercard.zero_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.95799c09ac21"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AUD",
       "condition_summary": "0% de tarifa de transação internacional para compra na emissão Mastercard com fatura AUD. Calcular a conversão, se houver, usando o câmbio aplicável.",
       "confirmed_since": "2025-12-03",
       "fallback_notice": null,
@@ -192,6 +225,107 @@
       "scheduled_revisions": [],
       "source_ids": [
         "src.c1809cbcd8c3"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AUD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "au.ing",
+      "market_iso": "AU",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "au.ing.orange_one_low_rate",
+      "product_name": "Orange One Low Rate",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "au.ing.visa.orange_one_low_rate.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.521a8ca46deb",
+        "src.cd550011e8ed"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AUD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "au.ing",
+      "market_iso": "AU",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "au.ing.orange_one_rewards_platinum",
+      "product_name": "Orange One Rewards Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "au.ing.visa.orange_one_rewards_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.521a8ca46deb",
+        "src.cd550011e8ed"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "AUD",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "au.latitude",
+      "market_iso": "AU",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "au.latitude.28_platinum",
+      "product_name": "28° Platinum",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "au.latitude.mastercard.28_platinum.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.30c496462ad6"
       ],
       "status": "verified",
       "tax_rule_ids": [],

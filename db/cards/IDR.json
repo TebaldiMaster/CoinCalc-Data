@@ -95,6 +95,41 @@
       "verified_at": "2026-12-21"
     }
   ],
-  "rules": [],
+  "rules": [
+    {
+      "benefit": null,
+      "billing_currency": "IDR",
+      "condition_summary": "O emissor anuncia 0% em transações internacionais. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "id.honest",
+      "market_iso": "ID",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "id.honest.honest_card",
+      "product_name": "Honest Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "id.honest.visa.honest_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.1d210ed60694",
+        "src.8c7864a991e5"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    }
+  ],
   "schema_version": 1
 }

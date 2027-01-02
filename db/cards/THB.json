@@ -83,6 +83,39 @@
     {
       "benefit": null,
       "billing_currency": "THB",
+      "condition_summary": "2,5% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.5",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "th.american_express",
+      "market_iso": "TH",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "th.american_express.the_platinum_card",
+      "product_name": "The Platinum Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "th.american_express.amex.the_platinum_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.871527718ad0"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "THB",
       "condition_summary": "Platinum, margem de proteção cambial de 2,5% em compra em moeda estrangeira. Moedas diferentes de USD passam por USD antes de THB.",
       "fallback_notice": null,
       "fx_model": {
@@ -141,6 +174,72 @@
       "source_ids": [
         "src.33924fa31ec2",
         "src.cb23c759a820"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "THB",
+      "condition_summary": "1% de risco de conversão para clientes com menos de THB 5 milhões no banco; com THB 5 milhões ou mais, a taxa é dispensada. Referência: câmbio Visa da data da operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "th.ttb",
+      "market_iso": "TH",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "th.ttb.reserve_infinite",
+      "product_name": "Reserve Infinite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "th.ttb.visa.reserve_infinite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.162c7e83b72c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "THB",
+      "condition_summary": "1% de risco de conversão para clientes com menos de THB 5 milhões no banco; com THB 5 milhões ou mais, a taxa é dispensada. Referência: câmbio Visa da data da operação.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "th.ttb",
+      "market_iso": "TH",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "th.ttb.reserve_signature",
+      "product_name": "Reserve Signature",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "th.ttb.visa.reserve_signature.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.162c7e83b72c"
       ],
       "status": "verified",
       "tax_rule_ids": [],

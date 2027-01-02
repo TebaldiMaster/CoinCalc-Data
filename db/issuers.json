@@ -160,11 +160,35 @@
     "market_iso": "AU"
   },
   {
+    "brand_name": "Bankwest",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "au.bankwest",
+    "market_iso": "AU"
+  },
+  {
     "brand_name": "CommBank",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "au.commbank",
+    "market_iso": "AU"
+  },
+  {
+    "brand_name": "ING",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "au.ing",
+    "market_iso": "AU"
+  },
+  {
+    "brand_name": "Latitude",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "au.latitude",
     "market_iso": "AU"
   },
   {
@@ -384,11 +408,35 @@
     "market_iso": "CA"
   },
   {
+    "brand_name": "Home Trust",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ca.home_trust",
+    "market_iso": "CA"
+  },
+  {
+    "brand_name": "Neo Financial",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ca.neo",
+    "market_iso": "CA"
+  },
+  {
     "brand_name": "RBC",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "ca.rbc",
+    "market_iso": "CA"
+  },
+  {
+    "brand_name": "Rogers Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ca.rogers_bank",
     "market_iso": "CA"
   },
   {
@@ -400,12 +448,44 @@
     "market_iso": "CA"
   },
   {
+    "brand_name": "Tangerine",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ca.tangerine",
+    "market_iso": "CA"
+  },
+  {
     "brand_name": "TD",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "ca.td",
     "market_iso": "CA"
+  },
+  {
+    "brand_name": "Wealthsimple",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ca.wealthsimple",
+    "market_iso": "CA"
+  },
+  {
+    "brand_name": "Bank Cler",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ch.bank_cler",
+    "market_iso": "CH"
+  },
+  {
+    "brand_name": "BEKB",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ch.bekb",
+    "market_iso": "CH"
   },
   {
     "brand_name": "Cembra",
@@ -421,6 +501,22 @@
     "fx_provider_mode": "unavailable",
     "fx_source_id": null,
     "issuer_id": "ch.cornercard",
+    "market_iso": "CH"
+  },
+  {
+    "brand_name": "Luzerner Kantonalbank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ch.lukb",
+    "market_iso": "CH"
+  },
+  {
+    "brand_name": "Migros Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ch.migros_bank",
     "market_iso": "CH"
   },
   {
@@ -680,6 +776,14 @@
     "market_iso": "DE"
   },
   {
+    "brand_name": "ING",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "de.ing",
+    "market_iso": "DE"
+  },
+  {
     "brand_name": "TF Bank",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
@@ -840,6 +944,22 @@
     "market_iso": "ES"
   },
   {
+    "brand_name": "LABORAL Kutxa",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "es.laboral_kutxa",
+    "market_iso": "ES"
+  },
+  {
+    "brand_name": "Openbank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "es.openbank",
+    "market_iso": "ES"
+  },
+  {
     "brand_name": "Sabadell",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
@@ -968,6 +1088,22 @@
     "market_iso": "GB"
   },
   {
+    "brand_name": "first direct",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "gb.first_direct",
+    "market_iso": "GB"
+  },
+  {
+    "brand_name": "Halifax",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "gb.halifax",
+    "market_iso": "GB"
+  },
+  {
     "brand_name": "HSBC",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
@@ -997,6 +1133,22 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "gb.newday",
+    "market_iso": "GB"
+  },
+  {
+    "brand_name": "Santander",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "gb.santander",
+    "market_iso": "GB"
+  },
+  {
+    "brand_name": "Virgin Money",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "gb.virgin_money",
     "market_iso": "GB"
   },
   {
@@ -1216,6 +1368,14 @@
     "market_iso": "ID"
   },
   {
+    "brand_name": "Honest",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "id.honest",
+    "market_iso": "ID"
+  },
+  {
     "brand_name": "Mandiri",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -1229,6 +1389,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "ie.aib",
+    "market_iso": "IE"
+  },
+  {
+    "brand_name": "An Post Money",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ie.an_post",
     "market_iso": "IE"
   },
   {
@@ -1293,6 +1461,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "in.axis_bank",
+    "market_iso": "IN"
+  },
+  {
+    "brand_name": "Federal Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "in.federal_bank",
     "market_iso": "IN"
   },
   {
@@ -1392,11 +1568,43 @@
     "market_iso": "JP"
   },
   {
+    "brand_name": "JCB",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.jcb",
+    "market_iso": "JP"
+  },
+  {
+    "brand_name": "Life Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.life_card",
+    "market_iso": "JP"
+  },
+  {
+    "brand_name": "MUFG Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.mufg_card",
+    "market_iso": "JP"
+  },
+  {
     "brand_name": "NTT Docomo (d Card)",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "jp.ntt_docomo_d_card",
+    "market_iso": "JP"
+  },
+  {
+    "brand_name": "Orico",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.orico",
     "market_iso": "JP"
   },
   {
@@ -1416,11 +1624,27 @@
     "market_iso": "JP"
   },
   {
+    "brand_name": "Saison Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.saison_card",
+    "market_iso": "JP"
+  },
+  {
     "brand_name": "Sumitomo Mitsui Card",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "jp.sumitomo_mitsui_card",
+    "market_iso": "JP"
+  },
+  {
+    "brand_name": "View Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "jp.view_card",
     "market_iso": "JP"
   },
   {
@@ -1445,6 +1669,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "kr.lotte_card",
+    "market_iso": "KR"
+  },
+  {
+    "brand_name": "NH NongHyup Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "kr.nh_nonghyup_card",
     "market_iso": "KR"
   },
   {
@@ -1640,6 +1872,14 @@
     "market_iso": "MT"
   },
   {
+    "brand_name": "American Express",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "mx.american_express",
+    "market_iso": "MX"
+  },
+  {
     "brand_name": "Banamex",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -1669,6 +1909,14 @@
     "fx_provider_mode": "unavailable",
     "fx_source_id": null,
     "issuer_id": "mx.bbva",
+    "market_iso": "MX"
+  },
+  {
+    "brand_name": "Klar",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "mx.klar",
     "market_iso": "MX"
   },
   {
@@ -1704,6 +1952,30 @@
     "market_iso": "MX"
   },
   {
+    "brand_name": "Affin Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.affin",
+    "market_iso": "MY"
+  },
+  {
+    "brand_name": "Alliance Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.alliance_bank",
+    "market_iso": "MY"
+  },
+  {
+    "brand_name": "AmBank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.ambank",
+    "market_iso": "MY"
+  },
+  {
     "brand_name": "CIMB",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -1720,11 +1992,27 @@
     "market_iso": "MY"
   },
   {
+    "brand_name": "HSBC",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.hsbc",
+    "market_iso": "MY"
+  },
+  {
     "brand_name": "Maybank",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "my.maybank",
+    "market_iso": "MY"
+  },
+  {
+    "brand_name": "OCBC",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.ocbc",
     "market_iso": "MY"
   },
   {
@@ -1744,11 +2032,35 @@
     "market_iso": "MY"
   },
   {
+    "brand_name": "Standard Chartered",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "my.standard_chartered",
+    "market_iso": "MY"
+  },
+  {
     "brand_name": "American Express",
     "fallback_policy": "none",
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "nl.american_express",
+    "market_iso": "NL"
+  },
+  {
+    "brand_name": "ANWB",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "nl.anwb",
+    "market_iso": "NL"
+  },
+  {
+    "brand_name": "bunq",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "nl.bunq",
     "market_iso": "NL"
   },
   {
@@ -1936,6 +2248,14 @@
     "market_iso": "PE"
   },
   {
+    "brand_name": "iO",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "pe.io",
+    "market_iso": "PE"
+  },
+  {
     "brand_name": "Scotiabank",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -1957,6 +2277,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "ph.bpi",
+    "market_iso": "PH"
+  },
+  {
+    "brand_name": "EastWest",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "ph.eastwest",
     "market_iso": "PH"
   },
   {
@@ -2080,6 +2408,14 @@
     "market_iso": "PT"
   },
   {
+    "brand_name": "Banco Basa",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "py.basa",
+    "market_iso": "PY"
+  },
+  {
     "brand_name": "Continental",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -2117,6 +2453,14 @@
     "fx_provider_mode": "unavailable",
     "fx_source_id": null,
     "issuer_id": "py.sudameris",
+    "market_iso": "PY"
+  },
+  {
+    "brand_name": "ueno bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "py.ueno",
     "market_iso": "PY"
   },
   {
@@ -2424,6 +2768,14 @@
     "market_iso": "SV"
   },
   {
+    "brand_name": "American Express",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "th.american_express",
+    "market_iso": "TH"
+  },
+  {
     "brand_name": "Bangkok Bank",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -2461,6 +2813,14 @@
     "fx_provider_mode": "unavailable",
     "fx_source_id": null,
     "issuer_id": "th.ktc",
+    "market_iso": "TH"
+  },
+  {
+    "brand_name": "ttb",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "th.ttb",
     "market_iso": "TH"
   },
   {
@@ -2544,6 +2904,22 @@
     "market_iso": "TW"
   },
   {
+    "brand_name": "Far Eastern International Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "tw.far_eastern",
+    "market_iso": "TW"
+  },
+  {
+    "brand_name": "Mega Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "tw.mega",
+    "market_iso": "TW"
+  },
+  {
     "brand_name": "Taipei Fubon",
     "fallback_policy": "manual_other_only",
     "fx_provider_mode": "unavailable",
@@ -2565,6 +2941,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "us.american_express",
+    "market_iso": "US"
+  },
+  {
+    "brand_name": "Apple Card",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "us.apple_card",
     "market_iso": "US"
   },
   {
@@ -2605,6 +2989,30 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "us.discover",
+    "market_iso": "US"
+  },
+  {
+    "brand_name": "Fidelity",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "us.fidelity",
+    "market_iso": "US"
+  },
+  {
+    "brand_name": "Navy Federal",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "us.navy_federal",
+    "market_iso": "US"
+  },
+  {
+    "brand_name": "U.S. Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "us.us_bank",
     "market_iso": "US"
   },
   {
@@ -2677,6 +3085,14 @@
     "fx_provider_mode": "network_rate",
     "fx_source_id": null,
     "issuer_id": "za.capitec",
+    "market_iso": "ZA"
+  },
+  {
+    "brand_name": "Discovery Bank",
+    "fallback_policy": "none",
+    "fx_provider_mode": "network_rate",
+    "fx_source_id": null,
+    "issuer_id": "za.discovery_bank",
     "market_iso": "ZA"
   },
   {

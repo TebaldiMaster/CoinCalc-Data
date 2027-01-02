@@ -56,6 +56,73 @@
     {
       "benefit": null,
       "billing_currency": "GBP",
+      "condition_summary": "2,99% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.99",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.first_direct",
+      "market_iso": "GB",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.first_direct.gold",
+      "product_name": "Gold",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.first_direct.visa.gold.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.3e0c89a38a0b",
+        "src.da0330e4db84"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.halifax",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.halifax.clarity",
+      "product_name": "Clarity",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.halifax.mastercard.clarity.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.13634f99aec0"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
       "condition_summary": "2,99% sobre compras em moeda diferente de GBP.",
       "fallback_notice": null,
       "fx_model": {
@@ -189,6 +256,171 @@
       "valid_from": null,
       "valid_until": null,
       "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.santander",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.santander.all_in_one",
+      "product_name": "All in One",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.santander.mastercard.all_in_one.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4b19e7e4154f"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.santander",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.santander.world_elite",
+      "product_name": "World Elite",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.santander.mastercard.world_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.92c47728e47c"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.virgin_money",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.virgin_money.everyday_cashback",
+      "product_name": "Everyday Cashback",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.virgin_money.mastercard.everyday_cashback.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9598a075a342"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "2,99% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Euro, coroa sueca e leu romeno dentro do EEE não pagam a taxa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.99",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.virgin_money",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.virgin_money.mastercard_tarifa_padrao",
+      "product_name": "Mastercard (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.virgin_money.mastercard.mastercard_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9598a075a342"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "GBP",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "gb.virgin_money",
+      "market_iso": "GB",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "gb.virgin_money.travel",
+      "product_name": "Travel",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "gb.virgin_money.mastercard.travel.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9598a075a342"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
     }
   ],
   "schema_version": 1

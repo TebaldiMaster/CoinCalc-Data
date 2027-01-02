@@ -110,6 +110,270 @@
     {
       "benefit": null,
       "billing_currency": "JPY",
+      "condition_summary": "1,60% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.jcb",
+      "market_iso": "JP",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.jcb.jcb_card",
+      "product_name": "JCB Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.jcb.jcb.jcb_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.2d538c85a1c0"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.life_card",
+      "market_iso": "JP",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.life_card.life_card",
+      "product_name": "Life Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.life_card.jcb.life_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.d5dbd630f3eb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.life_card",
+      "market_iso": "JP",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.life_card.life_card",
+      "product_name": "Life Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.life_card.mastercard.life_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.d5dbd630f3eb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.life_card",
+      "market_iso": "JP",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.life_card.life_card",
+      "product_name": "Life Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.life_card.visa.life_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.d5dbd630f3eb"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "4,30% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "4.30",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.mufg_card",
+      "market_iso": "JP",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.mufg_card.mufg_card",
+      "product_name": "MUFG Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.mufg_card.amex.mufg_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6183b9137764"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2026-11-16",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "4,34% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "4.34",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.mufg_card",
+      "market_iso": "JP",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.mufg_card.mufg_card",
+      "product_name": "MUFG Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.mufg_card.jcb.mufg_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6183b9137764"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2026-11-16",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "4,50% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "4.50",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.mufg_card",
+      "market_iso": "JP",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.mufg_card.mufg_card",
+      "product_name": "MUFG Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.mufg_card.mastercard.mufg_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6183b9137764"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2026-11-16",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "4,50% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "4.50",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.mufg_card",
+      "market_iso": "JP",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.mufg_card.mufg_card",
+      "product_name": "MUFG Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.mufg_card.visa.mufg_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.6183b9137764"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": "2026-11-16",
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
       "condition_summary": "3,85% incluindo tributo sobre o câmbio de processamento da rede para JPY.",
       "fallback_notice": null,
       "fx_model": {
@@ -168,6 +432,72 @@
       "source_ids": [
         "src.4b4c3e0f8868",
         "src.c3bea874c302"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.orico",
+      "market_iso": "JP",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.orico.orico_card",
+      "product_name": "Orico Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.orico.mastercard.orico_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.126a07ea0dad"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.orico",
+      "market_iso": "JP",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.orico.orico_card",
+      "product_name": "Orico Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.orico.visa.orico_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.126a07ea0dad"
       ],
       "status": "verified",
       "tax_rule_ids": [],
@@ -416,6 +746,166 @@
     {
       "benefit": null,
       "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY. Sobe para 4,50% nas compras processadas desde 11/02/2027.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.saison_card",
+      "market_iso": "JP",
+      "network_id": "amex",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.saison_card.saison_card",
+      "product_name": "Saison Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.saison_card.amex.saison_card.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "4.50",
+          "note": "Credit Saison notice of 11 November 2026: purchases processed from 11 February 2027",
+          "revision": 2,
+          "valid_from": "2027-02-11"
+        }
+      ],
+      "source_ids": [
+        "src.064f7698e3ec"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-02-10",
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY. Sobe para 4,50% nas compras processadas desde 11/02/2027.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.saison_card",
+      "market_iso": "JP",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.saison_card.saison_card",
+      "product_name": "Saison Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.saison_card.jcb.saison_card.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "4.50",
+          "note": "Credit Saison notice of 11 November 2026: purchases processed from 11 February 2027",
+          "revision": 2,
+          "valid_from": "2027-02-11"
+        }
+      ],
+      "source_ids": [
+        "src.064f7698e3ec"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-02-10",
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY. Sobe para 4,50% nas compras processadas desde 11/02/2027.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.saison_card",
+      "market_iso": "JP",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.saison_card.saison_card",
+      "product_name": "Saison Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.saison_card.mastercard.saison_card.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "4.50",
+          "note": "Credit Saison notice of 11 November 2026: purchases processed from 11 February 2027",
+          "revision": 2,
+          "valid_from": "2027-02-11"
+        }
+      ],
+      "source_ids": [
+        "src.064f7698e3ec"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-02-10",
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY. Sobe para 4,50% nas compras processadas desde 11/02/2027.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.saison_card",
+      "market_iso": "JP",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.saison_card.saison_card",
+      "product_name": "Saison Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.saison_card.visa.saison_card.credit",
+      "scheduled_revisions": [
+        {
+          "markup_pct": "4.50",
+          "note": "Credit Saison notice of 11 November 2026: purchases processed from 11 February 2027",
+          "revision": 2,
+          "valid_from": "2027-02-11"
+        }
+      ],
+      "source_ids": [
+        "src.064f7698e3ec"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": "2027-02-10",
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
       "condition_summary": "3,63% já com tributo, aplicado à taxa de conversão da rede na compra em moeda estrangeira.",
       "fallback_notice": null,
       "fx_model": {
@@ -439,6 +929,105 @@
       "scheduled_revisions": [],
       "source_ids": [
         "src.4c15ad0d5bc4"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "1,60% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "1.60",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.view_card",
+      "market_iso": "JP",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.view_card.view_card",
+      "product_name": "View Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.view_card.jcb.view_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.11f4e921e7cf"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.view_card",
+      "market_iso": "JP",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.view_card.view_card",
+      "product_name": "View Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.view_card.mastercard.view_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.11f4e921e7cf"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "JPY",
+      "condition_summary": "3,85% com imposto sobre o câmbio de processamento da bandeira para JPY.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "3.85",
+        "quote_timing": "settlement_date"
+      },
+      "issuer_id": "jp.view_card",
+      "market_iso": "JP",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "jp.view_card.view_card",
+      "product_name": "View Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "jp.view_card.visa.view_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.11f4e921e7cf"
       ],
       "status": "verified",
       "tax_rule_ids": [],

@@ -205,6 +205,138 @@
     {
       "benefit": null,
       "billing_currency": "KRW",
+      "condition_summary": "A base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do NH NongHyup Bank na data de recepção. Somar 0,25% do emissor e 1% da bandeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "1.25",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "kr.nh_nonghyup_card",
+      "market_iso": "KR",
+      "network_id": "jcb",
+      "operation": "credit_spot_purchase",
+      "product_id": "kr.nh_nonghyup_card.jcb_tarifa_padrao",
+      "product_name": "JCB (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "kr.nh_nonghyup_card.jcb.jcb_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9d03d8291969"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "KRW",
+      "condition_summary": "A base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do NH NongHyup Bank na data de recepção. Somar 0,25% do emissor e 1% da bandeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "1.25",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "kr.nh_nonghyup_card",
+      "market_iso": "KR",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "kr.nh_nonghyup_card.mastercard_tarifa_padrao",
+      "product_name": "Mastercard (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "kr.nh_nonghyup_card.mastercard.mastercard_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9d03d8291969"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "KRW",
+      "condition_summary": "A base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do NH NongHyup Bank na data de recepção. Somar 0,25% do emissor e 0,6% da bandeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "0.85",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "kr.nh_nonghyup_card",
+      "market_iso": "KR",
+      "network_id": "unionpay",
+      "operation": "credit_spot_purchase",
+      "product_id": "kr.nh_nonghyup_card.unionpay_tarifa_padrao",
+      "product_name": "UnionPay (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "kr.nh_nonghyup_card.unionpay.unionpay_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9d03d8291969"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "KRW",
+      "condition_summary": "A base em USD é convertida a KRW pelo primeiro câmbio de venda para transferências do NH NongHyup Bank na data de recepção. Somar 0,25% do emissor e 1% da bandeira.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "issuer_daily_series",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": "USD",
+        "markup_mode": "added",
+        "markup_pct": "1.25",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "kr.nh_nonghyup_card",
+      "market_iso": "KR",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "kr.nh_nonghyup_card.visa_tarifa_padrao",
+      "product_name": "Visa (tarifa padrão)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "kr.nh_nonghyup_card.visa.visa_tarifa_padrao.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.9d03d8291969"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "KRW",
       "condition_summary": "Desde 31/07/2026, compras no exterior: 0,20% da Samsung Card, mais 1,10% Visa, 1,00% Mastercard ou 0,80% UnionPay. Aplicar as parcelas à base em USD e converter a KRW pela taxa de venda para transferências aplicável.",
       "fallback_notice": null,
       "fx_model": {

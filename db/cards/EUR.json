@@ -2006,6 +2006,39 @@
     {
       "benefit": null,
       "billing_currency": "EUR",
+      "condition_summary": "0,5% sobre o valor em euros (Auslandseinsatzentgelt). Nas moedas do EEE, a conversão usa a referência do BCE; nas demais, o câmbio da Visa.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.50",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "de.ing",
+      "market_iso": "DE",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "de.ing.ing_kreditkarte",
+      "product_name": "ING Kreditkarte",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "de.ing.visa.ing_kreditkarte.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.4d5f7e685c30"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
       "condition_summary": "Sem adicional do emissor para compra no exterior. Conversão ao câmbio Mastercard.",
       "fallback_notice": null,
       "fx_model": {
@@ -2462,6 +2495,72 @@
       "source_ids": [
         "src.7560698cda5e",
         "src.e6b5133063f6"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "Cartão para clientes jovens, sem comissão de câmbio em compras. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "es.laboral_kutxa",
+      "market_iso": "ES",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "es.laboral_kutxa.visa_credito_go",
+      "product_name": "Visa Crédito GO!",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "es.laboral_kutxa.visa.visa_credito_go.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.e00cf75b8302"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "O Openbank não cobra comissão de câmbio, com ou sem Travel+. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "es.openbank",
+      "market_iso": "ES",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "es.openbank.open_credit",
+      "product_name": "Open Credit",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "es.openbank.visa.open_credit.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.c4b071fe3801"
       ],
       "status": "verified",
       "tax_rule_ids": [],
@@ -4497,6 +4596,74 @@
     {
       "benefit": null,
       "billing_currency": "EUR",
+      "condition_summary": "2,65% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Cartões emitidos pelo Bankinter.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ie.an_post",
+      "market_iso": "IE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ie.an_post.classic",
+      "product_name": "Classic",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ie.an_post.mastercard.classic.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.16b1e27ab2fd",
+        "src.c5bcbee64925"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "2,65% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Cartões emitidos pelo Bankinter.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.65",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "ie.an_post",
+      "market_iso": "IE",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "ie.an_post.flex",
+      "product_name": "Flex",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "ie.an_post.mastercard.flex.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.16b1e27ab2fd",
+        "src.c5bcbee64925"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de câmbio de 2,65% sobre o valor da transação, com conversão pela cotação de referência Mastercard. A comissão de saque é separada.",
       "confirmed_since": "2022-12-08",
       "fallback_notice": null,
@@ -5010,6 +5177,39 @@
     {
       "benefit": null,
       "billing_currency": "EUR",
+      "condition_summary": "2% sobre operações fora do euro, com mínimo de EUR 0,50 por operação. O mínimo não entra no cálculo: compras abaixo de EUR 25 custam mais que o estimado.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "it.intesa_sanpaolo",
+      "market_iso": "IT",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "it.intesa_sanpaolo.xme_credit_card",
+      "product_name": "XME Credit Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "it.intesa_sanpaolo.mastercard.xme_credit_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.42f246d8d4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
       "condition_summary": "Compra em moeda diferente de EUR: comissão de conversão de 2% sobre o importe pago. A cotação e eventual custo da rede seguem as regras Visa ou Mastercard e o documento de síntese da emissão.",
       "confirmed_since": "2022-12-06",
       "fallback_notice": null,
@@ -5080,6 +5280,39 @@
       "valid_from": null,
       "valid_until": null,
       "verified_at": "2026-12-21"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "2% sobre operações fora do euro, com mínimo de EUR 0,50 por operação. O mínimo não entra no cálculo: compras abaixo de EUR 25 custam mais que o estimado.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "it.intesa_sanpaolo",
+      "market_iso": "IT",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "it.intesa_sanpaolo.xme_credit_card",
+      "product_name": "XME Credit Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "it.intesa_sanpaolo.visa.xme_credit_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.42f246d8d4f9"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
     },
     {
       "benefit": null,
@@ -6550,6 +6783,110 @@
       "source_ids": [
         "src.5f1f183a1866",
         "src.c8c615e17f88"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "2% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Cartões emitidos pela ICS.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "nl.anwb",
+      "market_iso": "NL",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "nl.anwb.visa_gold_card",
+      "product_name": "Visa Gold Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "nl.anwb.visa.visa_gold_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.241fd2aa5143",
+        "src.d6ca0d035296",
+        "src.e70f904b72c7"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "2% sobre a compra em moeda estrangeira convertida pela bandeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias. Cartões emitidos pela ICS.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "2.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "nl.anwb",
+      "market_iso": "NL",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "nl.anwb.visa_silver_card",
+      "product_name": "Visa Silver Card",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "nl.anwb.visa.visa_silver_card.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.241fd2aa5143",
+        "src.d6ca0d035296",
+        "src.e70f904b72c7"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "EUR",
+      "condition_summary": "Câmbio da Mastercard mais 0,5%, também no fim de semana, sem limite nos planos Core, Pro e Elite. No plano gratuito há franquia anual e outra taxa. O valor é debitado do saldo bunq; o limite de crédito é opcional.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "added",
+        "markup_pct": "0.50",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "nl.bunq",
+      "market_iso": "NL",
+      "network_id": "mastercard",
+      "operation": "credit_spot_purchase",
+      "product_id": "nl.bunq.credit_card_core_pro_e_elite",
+      "product_name": "Credit Card (Core, Pro e Elite)",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "nl.bunq.mastercard.credit_card_core_pro_e_elite.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.093513b8037b",
+        "src.5913f70c6f3d"
       ],
       "status": "verified",
       "tax_rule_ids": [],

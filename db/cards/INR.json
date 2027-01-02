@@ -56,6 +56,39 @@
     {
       "benefit": null,
       "billing_currency": "INR",
+      "condition_summary": "O emissor não cobra comissão em compras em moeda estrangeira. Usar o câmbio da bandeira na data de processamento. Saque e conversão no estabelecimento (DCC) têm regras próprias.",
+      "fallback_notice": null,
+      "fx_model": {
+        "base_rate_kind": "network",
+        "fixed_fee_amount": null,
+        "fixed_fee_currency": null,
+        "intermediate_currency": null,
+        "markup_mode": "zero",
+        "markup_pct": "0.00",
+        "quote_timing": "purchase_date"
+      },
+      "issuer_id": "in.federal_bank",
+      "market_iso": "IN",
+      "network_id": "visa",
+      "operation": "credit_spot_purchase",
+      "product_id": "in.federal_bank.scapia",
+      "product_name": "Scapia",
+      "reuse_permission": "factual_parameters_only",
+      "revision": 1,
+      "rule_id": "in.federal_bank.visa.scapia.credit",
+      "scheduled_revisions": [],
+      "source_ids": [
+        "src.e1c9e3750ed7"
+      ],
+      "status": "verified",
+      "tax_rule_ids": [],
+      "valid_from": null,
+      "valid_until": null,
+      "verified_at": "2027-01-02"
+    },
+    {
+      "benefit": null,
+      "billing_currency": "INR",
       "condition_summary": "Adicional cambial de 2% sobre compras em moeda estrangeira. Usar câmbio na data de liquidação. Separar GST aplicável e confirmar as condições de outras edições, inclusive Metal.",
       "confirmed_since": "2026-02-05",
       "fallback_notice": null,

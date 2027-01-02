@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 - Reviewed the whole card catalog on 2027-01-02 (`docs/review-2027-01.md`). Corrected BAC Panama (3.15%), easybank Gold in Germany (0% since 2026-12-21), the start date of the new Absa tariff (2027-01-05) and the end of the Caixa Geral de Depósitos campaign (2027-01-15). Replaced the sources that had moved.
+- Added 131 card rules and 52 issuers confirmed on official sources, for 771 rules and 320 issuers. Indonesia has its first rule, and Spain, Ireland, Malaysia, the Netherlands, South Africa, Switzerland and Taiwan now have five issuers or more.
+- Corrected Nedbank American Express Gold (2.50% since 2027-01-01) and kept the 2% in its history.
 - Activated publication (`05.25`): `release_channel` is now `stable`.
 - Fixed the reading of Caixa's Open Finance data. The feed trusts only the ICP-Brasil v10 root, whose SHA-256 fingerprint matches the copy published by ITI.
 - Stopped the daily reading of Caixa's card rate: its server answers 403 to GitHub. Like Bradesco and Santander, Caixa now has a declared fallback, so apps do not report a permanent failure.
